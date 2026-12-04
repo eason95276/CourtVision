@@ -1,449 +1,32 @@
 {
   "schema_version": "courtvision-public-schedule-v1",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T13:20:35.945481+00:00",
+  "generated_at": "2026-12-04T08:35:10.812229+00:00",
   "coverage_dates": [
-    "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "complete": true,
   "source_urls": [
-    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202",
     "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
     "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204",
-    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205",
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206"
   ],
   "games": [
     {
-      "id": "espn:401910076",
-      "tipoff": "2026-12-03T00:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612765,
-        "name": "Detroit Pistons",
-        "name_zh": "活塞",
-        "abbreviation": "DET",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-        "accent": "#C8102E",
-        "score": 97
-      },
-      "away": {
-        "id": 1610612763,
-        "name": "Memphis Grizzlies",
-        "name_zh": "灰熊",
-        "abbreviation": "MEM",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-        "accent": "#5D76A9",
-        "score": 89
-      },
-      "venue": "Little Caesars Arena",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910077",
-      "tipoff": "2026-12-03T00:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612755,
-        "name": "Philadelphia 76ers",
-        "name_zh": "76人",
-        "abbreviation": "PHI",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-        "accent": "#006BB6",
-        "score": 119
-      },
-      "away": {
-        "id": 1610612743,
-        "name": "Denver Nuggets",
-        "name_zh": "掘金",
-        "abbreviation": "DEN",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-        "accent": "#0E2240",
-        "score": 103
-      },
-      "venue": "Xfinity Mobile Arena",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910078",
-      "tipoff": "2026-12-03T00:30:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612738,
-        "name": "Boston Celtics",
-        "name_zh": "凯尔特人",
-        "abbreviation": "BOS",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-        "accent": "#007A33",
-        "score": 105
-      },
-      "away": {
-        "id": 1610612766,
-        "name": "Charlotte Hornets",
-        "name_zh": "黄蜂",
-        "abbreviation": "CHA",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-        "accent": "#1D1160",
-        "score": 99
-      },
-      "venue": "TD Garden",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910079",
-      "tipoff": "2026-12-03T01:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612742,
-        "name": "Dallas Mavericks",
-        "name_zh": "独行侠",
-        "abbreviation": "DAL",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-        "accent": "#00538C",
-        "score": 96
-      },
-      "away": {
-        "id": 1610612753,
-        "name": "Orlando Magic",
-        "name_zh": "魔术",
-        "abbreviation": "ORL",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-        "accent": "#0077C0",
-        "score": 104
-      },
-      "venue": "American Airlines Center",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910080",
-      "tipoff": "2026-12-03T01:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612749,
-        "name": "Milwaukee Bucks",
-        "name_zh": "雄鹿",
-        "abbreviation": "MIL",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-        "accent": "#00471B",
-        "score": 114
-      },
-      "away": {
-        "id": 1610612752,
-        "name": "New York Knicks",
-        "name_zh": "尼克斯",
-        "abbreviation": "NY",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-        "accent": "#F58426",
-        "score": 103
-      },
-      "venue": "Fiserv Forum",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910081",
-      "tipoff": "2026-12-03T01:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612740,
-        "name": "New Orleans Pelicans",
-        "name_zh": "鹈鹕",
-        "abbreviation": "NO",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-        "accent": "#0C2340",
-        "score": 123
-      },
-      "away": {
-        "id": 1610612747,
-        "name": "Los Angeles Lakers",
-        "name_zh": "湖人",
-        "abbreviation": "LAL",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-        "accent": "#552583",
-        "score": 129
-      },
-      "venue": "Smoothie King Center",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910082",
-      "tipoff": "2026-12-03T01:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612760,
-        "name": "Oklahoma City Thunder",
-        "name_zh": "雷霆",
-        "abbreviation": "OKC",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-        "accent": "#007AC1",
-        "score": 111
-      },
-      "away": {
-        "id": 1610612751,
-        "name": "Brooklyn Nets",
-        "name_zh": "篮网",
-        "abbreviation": "BKN",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-        "accent": "#A7A9AC",
-        "score": 119
-      },
-      "venue": "Paycom Center",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910085",
-      "tipoff": "2026-12-03T01:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612737,
-        "name": "Atlanta Hawks",
-        "name_zh": "老鹰",
-        "abbreviation": "ATL",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-        "accent": "#E03A3E",
-        "score": 119
-      },
-      "away": {
-        "id": 1610612754,
-        "name": "Indiana Pacers",
-        "name_zh": "步行者",
-        "abbreviation": "IND",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-        "accent": "#FDBB30",
-        "score": 127
-      },
-      "venue": "State Farm Arena",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910088",
-      "tipoff": "2026-12-03T01:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612759,
-        "name": "San Antonio Spurs",
-        "name_zh": "马刺",
-        "abbreviation": "SA",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-        "accent": "#C4CED4",
-        "score": 120
-      },
-      "away": {
-        "id": 1610612761,
-        "name": "Toronto Raptors",
-        "name_zh": "猛龙",
-        "abbreviation": "TOR",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-        "accent": "#CE1141",
-        "score": 109
-      },
-      "venue": "Frost Bank Center",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910083",
-      "tipoff": "2026-12-03T02:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612756,
-        "name": "Phoenix Suns",
-        "name_zh": "太阳",
-        "abbreviation": "PHX",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-        "accent": "#E56020",
-        "score": 116
-      },
-      "away": {
-        "id": 1610612758,
-        "name": "Sacramento Kings",
-        "name_zh": "国王",
-        "abbreviation": "SAC",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-        "accent": "#5A2D81",
-        "score": 101
-      },
-      "venue": "Mortgage Matchup Center",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401910084",
-      "tipoff": "2026-12-03T03:30:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612746,
-        "name": "LA Clippers",
-        "name_zh": "快船",
-        "abbreviation": "LAC",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-        "accent": "#C8102E",
-        "score": 122
-      },
-      "away": {
-        "id": 1610612750,
-        "name": "Minnesota Timberwolves",
-        "name_zh": "森林狼",
-        "abbreviation": "MIN",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-        "accent": "#0C2340",
-        "score": 124
-      },
-      "venue": "Intuit Dome",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-03",
-      "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
       "id": "espn:401910086",
       "tipoff": "2026-12-04T00:30:00+00:00",
-      "status": "scheduled",
+      "status": "final",
       "home": {
         "id": 1610612748,
         "name": "Miami Heat",
         "name_zh": "热火",
         "abbreviation": "MIA",
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-        "accent": "#98002E"
+        "accent": "#98002E",
+        "score": 125
       },
       "away": {
         "id": 1610612764,
@@ -451,7 +34,8 @@
         "name_zh": "奇才",
         "abbreviation": "WSH",
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-        "accent": "#002B5C"
+        "accent": "#002B5C",
+        "score": 121
       },
       "venue": "Kaseya Center",
       "neutral_site": false,
@@ -464,7 +48,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-04",
       "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
+        "schedule_captured_at": "2026-12-04T08:35:10.812229+00:00"
       },
       "missing": [],
       "postgame": null
@@ -472,14 +56,15 @@
     {
       "id": "espn:401910087",
       "tipoff": "2026-12-04T01:00:00+00:00",
-      "status": "scheduled",
+      "status": "final",
       "home": {
         "id": 1610612741,
         "name": "Chicago Bulls",
         "name_zh": "公牛",
         "abbreviation": "CHI",
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-        "accent": "#CE1141"
+        "accent": "#CE1141",
+        "score": 104
       },
       "away": {
         "id": 1610612739,
@@ -487,7 +72,8 @@
         "name_zh": "骑士",
         "abbreviation": "CLE",
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-        "accent": "#860038"
+        "accent": "#860038",
+        "score": 116
       },
       "venue": "United Center",
       "neutral_site": false,
@@ -500,7 +86,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-04",
       "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
+        "schedule_captured_at": "2026-12-04T08:35:10.812229+00:00"
       },
       "missing": [],
       "postgame": null
@@ -508,14 +94,15 @@
     {
       "id": "espn:401910089",
       "tipoff": "2026-12-04T03:00:00+00:00",
-      "status": "scheduled",
+      "status": "final",
       "home": {
         "id": 1610612757,
         "name": "Portland Trail Blazers",
         "name_zh": "开拓者",
         "abbreviation": "POR",
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-        "accent": "#E03A3E"
+        "accent": "#E03A3E",
+        "score": 118
       },
       "away": {
         "id": 1610612762,
@@ -523,7 +110,8 @@
         "name_zh": "爵士",
         "abbreviation": "UTAH",
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-        "accent": "#F9A01B"
+        "accent": "#F9A01B",
+        "score": 109
       },
       "venue": "Moda Center",
       "neutral_site": false,
@@ -536,7 +124,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-04",
       "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
+        "schedule_captured_at": "2026-12-04T08:35:10.812229+00:00"
       },
       "missing": [],
       "postgame": null
@@ -572,7 +160,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-05",
       "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
+        "schedule_captured_at": "2026-12-04T08:35:10.812229+00:00"
       },
       "missing": [],
       "postgame": null
@@ -608,7 +196,79 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-05",
       "source": {
-        "schedule_captured_at": "2026-12-03T13:20:35.945481+00:00"
+        "schedule_captured_at": "2026-12-04T08:35:10.812229+00:00"
+      },
+      "missing": [],
+      "postgame": null
+    },
+    {
+      "id": "espn:401909452",
+      "tipoff": "2026-12-06T00:30:00+00:00",
+      "status": "scheduled",
+      "home": {
+        "id": 1610612765,
+        "name": "Detroit Pistons",
+        "name_zh": "活塞",
+        "abbreviation": "DET",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+        "accent": "#C8102E"
+      },
+      "away": {
+        "id": 1610612738,
+        "name": "Boston Celtics",
+        "name_zh": "凯尔特人",
+        "abbreviation": "BOS",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+        "accent": "#007A33"
+      },
+      "venue": "Little Caesars Arena",
+      "neutral_site": false,
+      "game_type": "regular_season",
+      "season": 2027,
+      "schedule_catalog_fact": true,
+      "homepage_visible": true,
+      "registered_game": false,
+      "report_selected": false,
+      "report_generation_status": null,
+      "beijing_date": "2026-12-06",
+      "source": {
+        "schedule_captured_at": "2026-12-04T08:35:10.812229+00:00"
+      },
+      "missing": [],
+      "postgame": null
+    },
+    {
+      "id": "espn:401909453",
+      "tipoff": "2026-12-06T03:00:00+00:00",
+      "status": "scheduled",
+      "home": {
+        "id": 1610612757,
+        "name": "Portland Trail Blazers",
+        "name_zh": "开拓者",
+        "abbreviation": "POR",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+        "accent": "#E03A3E"
+      },
+      "away": {
+        "id": 1610612763,
+        "name": "Memphis Grizzlies",
+        "name_zh": "灰熊",
+        "abbreviation": "MEM",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+        "accent": "#5D76A9"
+      },
+      "venue": "Moda Center",
+      "neutral_site": false,
+      "game_type": "regular_season",
+      "season": 2027,
+      "schedule_catalog_fact": true,
+      "homepage_visible": true,
+      "registered_game": false,
+      "report_selected": false,
+      "report_generation_status": null,
+      "beijing_date": "2026-12-06",
+      "source": {
+        "schedule_captured_at": "2026-12-04T08:35:10.812229+00:00"
       },
       "missing": [],
       "postgame": null
