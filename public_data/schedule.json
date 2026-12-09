@@ -1,96 +1,20 @@
 {
   "schema_version": "courtvision-public-schedule-v1",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T05:42:03.305596+00:00",
+  "generated_at": "2026-12-09T20:53:27.670506+00:00",
   "coverage_dates": [
-    "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "complete": true,
   "source_urls": [
-    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261208",
     "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261209",
     "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210",
-    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211"
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211",
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212"
   ],
   "games": [
-    {
-      "id": "espn:401937079",
-      "tipoff": "2026-12-09T00:00:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612737,
-        "name": "Atlanta Hawks",
-        "name_zh": "老鹰",
-        "abbreviation": "ATL",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-        "accent": "#E03A3E",
-        "score": 97
-      },
-      "away": {
-        "id": 1610612738,
-        "name": "Boston Celtics",
-        "name_zh": "凯尔特人",
-        "abbreviation": "BOS",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-        "accent": "#007A33",
-        "score": 111
-      },
-      "venue": "State Farm Arena",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-09",
-      "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
-    {
-      "id": "espn:401937080",
-      "tipoff": "2026-12-09T02:30:00+00:00",
-      "status": "final",
-      "home": {
-        "id": 1610612763,
-        "name": "Memphis Grizzlies",
-        "name_zh": "灰熊",
-        "abbreviation": "MEM",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-        "accent": "#5D76A9",
-        "score": 91
-      },
-      "away": {
-        "id": 1610612759,
-        "name": "San Antonio Spurs",
-        "name_zh": "马刺",
-        "abbreviation": "SA",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-        "accent": "#C4CED4",
-        "score": 109
-      },
-      "venue": "FedExForum",
-      "neutral_site": false,
-      "game_type": "regular_season",
-      "season": 2027,
-      "schedule_catalog_fact": true,
-      "homepage_visible": true,
-      "registered_game": false,
-      "report_selected": false,
-      "report_generation_status": null,
-      "beijing_date": "2026-12-09",
-      "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
-      },
-      "missing": [],
-      "postgame": null
-    },
     {
       "id": "espn:401937107",
       "tipoff": "2026-12-11T00:00:00+00:00",
@@ -122,7 +46,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -158,7 +82,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -194,7 +118,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -230,7 +154,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -266,7 +190,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -302,7 +226,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -338,7 +262,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -374,7 +298,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -410,7 +334,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -446,7 +370,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -482,7 +406,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -518,7 +442,7 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
@@ -554,7 +478,43 @@
       "report_generation_status": null,
       "beijing_date": "2026-12-11",
       "source": {
-        "schedule_captured_at": "2026-12-09T05:42:03.305596+00:00"
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
+      },
+      "missing": [],
+      "postgame": null
+    },
+    {
+      "id": "espn:401909456",
+      "tipoff": "2026-12-12T01:00:00+00:00",
+      "status": "scheduled",
+      "home": {
+        "id": 1610612738,
+        "name": "Boston Celtics",
+        "name_zh": "凯尔特人",
+        "abbreviation": "BOS",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+        "accent": "#007A33"
+      },
+      "away": {
+        "id": 1610612759,
+        "name": "San Antonio Spurs",
+        "name_zh": "马刺",
+        "abbreviation": "SA",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+        "accent": "#C4CED4"
+      },
+      "venue": "Hinkle Fieldhouse",
+      "neutral_site": true,
+      "game_type": "regular_season",
+      "season": 2027,
+      "schedule_catalog_fact": true,
+      "homepage_visible": true,
+      "registered_game": false,
+      "report_selected": false,
+      "report_generation_status": null,
+      "beijing_date": "2026-12-12",
+      "source": {
+        "schedule_captured_at": "2026-12-09T20:53:27.670506+00:00"
       },
       "missing": [],
       "postgame": null
