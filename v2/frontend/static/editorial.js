@@ -70,6 +70,7 @@ gameCard = function (game, index) {
 
 const originalRenderGames = renderGames;
 renderGames = function () {
+  if (state.data?.public_archive) return renderEdition();
   originalRenderGames();
   const cards = [...byId("games-grid").children];
   const focused =
@@ -132,14 +133,13 @@ renderDetail = function (game) {
   document.querySelector(".factors-section .section-title p").textContent =
     "赛前数据线索";
   if (typeof renderBroadcastDetail === "function") renderBroadcastDetail(game);
+  if (state.data?.public_archive) renderScoreComparison(game);
 };
 
 const originalRoute = route;
 route = function () {
   if (!state.data) return;
-  const target = location.hash.startsWith("#game/")
-    ? decodeURIComponent(location.hash.slice(6))
-    : null;
+  const target = decodeGameRoute(location.hash);
   const previous = state.activeGame?.id;
   if (!target && previous) openedGameId = previous;
   const sourceScope = previous
@@ -152,7 +152,7 @@ route = function () {
     document.title = document.title.replace('看见比分之外。', '看见比分之外');
     if (!state.activeGame) {
       renderGames();
-      const card = [...document.querySelectorAll(".game-card")].find(
+      const card = [...document.querySelectorAll(".game-card, #edition [data-game-id]")].find(
         (card) => card.dataset.gameId === openedGameId,
       );
       window.scrollTo({ top: state.homeScroll, behavior: "instant" });
@@ -179,6 +179,7 @@ function readingHeader(game, options = {}) {
   const mode = options.mode === "postgame" ? "postgame" : "pregame";
   const frozen = options.prediction || activePrediction(game);
   sheet.dataset.readerMode = mode;
+  if (state.data?.public_archive) syncPressHeader(game, mode);
   sheet.dataset.awayAbbr = game.away.abbreviation;
   sheet.dataset.homeAbbr = game.home.abbreviation;
   sheet.dataset.matchLabel = `${game.away.abbreviation}  /  ${game.home.abbreviation}`;
@@ -220,6 +221,7 @@ const originalOpenSheet = openSheet;
 openSheet = function (options = {}) {
   if (!byId("ai-sheet").hidden) return;
   const trigger = document.activeElement;
+  if (state.data?.public_archive) byId("sheet-content").className="sheet-content";
   clearSharedElements();
   readingHeader(state.activeGame, options);
   continueScene(() => {
@@ -294,7 +296,7 @@ document.addEventListener("DOMContentLoaded", () => {
   } catch (_) {
     seen = true;
   }
-  if (motionPreference.matches || seen) {
+  if (window.COURTVISION_PUBLIC || motionPreference.matches || seen) {
     intro.hidden = true;
     document.body.classList.add("intro-complete");
     return;

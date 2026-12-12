@@ -9,15 +9,17 @@
     />
     <meta name="color-scheme" content="dark" />
     <title>第25秒 · 看见比分之外</title>
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="clock25.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="product.css" />
     <link rel="stylesheet" href="editorial.css" />
     <link rel="stylesheet" href="final.css" />
     <link rel="stylesheet" href="broadcast.css" />
+    <link rel="stylesheet" href="edition.css" />
+    <link rel="stylesheet" href="press.css" />
   </head>
   <body class="broadcast-edition">
     <a class="skip-link" href="#main">跳到主要内容</a>
-    <div class="brand-intro" id="brand-intro" aria-hidden="true">
+    <div class="brand-intro" id="brand-intro" aria-hidden="true" hidden>
       <div class="intro-number"><span>24</span><span>25</span></div>
       <strong>第25秒</strong>
       <p>看见比分之外</p>
@@ -97,6 +99,40 @@
         </section>
       </section>
 
+      <section id="edition" hidden aria-label="第25秒比赛与复盘">
+        <div id="court-today">
+          <div class="court-head">
+            <h1>比赛日</h1><span id="court-date"></span>
+            <span id="court-sync"></span>
+          </div>
+          <div class="court-board">
+            <section id="court-feature" aria-label="焦点比赛"></section>
+            <section class="court-schedule" aria-label="近期赛程">
+              <div class="court-bar"><h2>赛程</h2><div id="court-days"></div></div>
+              <div id="court-list"></div>
+            </section>
+          </div>
+        </div>
+        <section id="court-reports">
+          <div class="court-bar"><h2 id="court-heading">近期复盘</h2>
+            <a href="#archive" id="court-all">全部比赛</a>
+            <div id="court-filters" hidden>
+              <input id="court-search" type="search" aria-label="搜索球队" placeholder="搜索球队名或缩写" maxlength="48">
+              <select id="court-season" aria-label="赛事类型">
+                <option value="all">全部赛事</option><option value="regular_season">常规赛</option><option value="preseason">季前赛</option>
+              </select>
+              <select id="court-stage" aria-label="分析阶段">
+                <option value="all">全部版本</option><option value="FINAL_PREGAME">临场版</option><option value="EARLY_PREVIEW">初始版</option>
+              </select>
+              <button id="court-clear" type="button">重置</button>
+            </div>
+          </div>
+          <div id="court-metrics" hidden></div>
+          <div id="court-message" role="status"></div>
+          <div id="court-grid"></div>
+        </section>
+      </section>
+
       <section
         class="view"
         id="detail-view"
@@ -127,6 +163,7 @@
               <h1 id="detail-title" class="cover-headline"></h1>
               <p id="cover-dek" class="cover-dek"></p>
               <button id="cover-dek-toggle" class="cover-dek-toggle" type="button" aria-controls="cover-dek" aria-expanded="false" hidden>展开导读</button>
+              <button id="cover-recap" type="button" hidden>阅读赛后复盘</button>
               <button class="ai-action" id="ai-analysis" type="button">
                 <span class="analyst-symbol" aria-hidden="true">24 → 25</span>
                 <span><strong>阅读第25秒分析</strong><small>进入本场完整分析</small></span>
@@ -174,6 +211,9 @@
           <div id="hero-market" class="hero-market"></div>
           <div id="hero-market-source" class="market-reference-source" hidden></div>
         </article>
+        <section id="court-compare" hidden aria-label="赛前与赛果对照"></section>
+        <section id="court-splits" hidden aria-label="分节比分"></section>
+        <section id="court-related" hidden aria-label="双方历史档案"></section>
         <aside id="baseline-note" class="baseline-note" hidden></aside>
 
         <section
@@ -263,7 +303,8 @@
 
       <section id="app-error" class="empty-state app-error" hidden role="alert">
         <strong>页面数据没有加载成功</strong>
-        <p>请通过本地服务器打开页面，并重新刷新。</p>
+        <p>暂时无法获取数据，请稍后重试。</p>
+        <button type="button" id="court-retry">重新加载</button>
       </section>
     </main>
     <footer class="site-footer">
@@ -313,5 +354,7 @@
     <script src="app.js" defer></script>
     <script src="editorial.js" defer></script>
     <script src="broadcast.js" defer></script>
+    <script src="edition.js" defer></script>
+    <script src="press.js" defer></script>
   </body>
 </html>

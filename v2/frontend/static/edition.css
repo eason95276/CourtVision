@@ -1,0 +1,222 @@
+/* Matchday reading edition */
+.court-site {
+  --ice:#f3f2eb; --ink:#111314; --muted:#aaaead; --edge:#333737;
+  --paper:#1b1e1f; --ball:#ffc15b; --blue:#82ccdc;
+  background:var(--ink); color:var(--ice); font-family:var(--body);
+}
+.court-site .atmosphere,.court-site .brand-intro,.court-site [hidden]{display:none!important}
+.court-site .topbar {
+  display:flex;align-items:center;justify-content:space-between;background:var(--ink);
+  border-bottom:1px solid var(--edge);height:76px;gap:26px;z-index:20;
+}
+.court-site .brand {display:flex;align-items:center;gap:12px}
+.court-site .brand-mark {
+  width:auto;height:auto;padding:0;color:var(--ball);font:700 27px/1 "CV Clock",monospace;
+  background:none;border:0;box-shadow:none;text-shadow:none;
+}
+.court-site .brand > strong {font-size:20px;color:var(--ice);letter-spacing:1px}
+.court-site .brand-slogan {font-size:12px;color:var(--muted)}
+.court-site #court-nav {display:flex;align-self:stretch;gap:32px;margin-right:auto;margin-left:22px}
+#court-nav a {display:grid;place-items:center;text-decoration:none;color:var(--muted);font-size:15px;font-weight:600;border-bottom:2px solid transparent;padding-top:2px}
+#court-nav [aria-current],#court-nav a:hover {color:var(--ice);border-color:var(--ball)}
+.court-site .topbar-actions {margin:0}
+.court-site .team-picker {font-size:13px;color:var(--muted)}
+.court-site .team-picker select {background:var(--paper);color:var(--ice);min-height:38px;max-width:145px;border-radius:4px;border:1px solid var(--edge)}
+.court-site main {padding:24px 0 54px;width:min(1240px,92%);margin:auto}
+#edition {display:block;min-height:65vh}
+#edition * {box-sizing:border-box}
+#edition :is(a,button),#court-compare button,#court-retry {cursor:pointer;text-decoration:none;color:inherit}
+#edition :is(h1,h2,p) {margin:0;letter-spacing:0;line-height:1.35}
+.court-site :focus-visible {outline:3px solid var(--blue);outline-offset:3px}
+.court-head,.court-bar,.court-lineup,.court-tag,.court-score,.court-row,.court-fixture,.court-pair>span,#court-days,#court-filters {display:flex;align-items:center}
+.court-head {gap:16px;margin-bottom:16px}
+#edition .court-head h1 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#court-date,#court-sync,#court-message {font-size:13px;color:var(--muted)}
+#court-sync {margin-left:auto;font-size:12px}
+.court-board {display:grid;grid-template-columns:minmax(0,2.45fr) minmax(285px,1fr);gap:30px;border-top:2px solid #888a85}
+#court-feature,.court-schedule,.court-story {min-width:0}
+#edition .court-cover {display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:30px;height:100%;padding:32px 0}
+#edition .court-cover.no-chart {grid-template-columns:1fr}
+.court-cover-content {display:flex;flex-direction:column;align-items:start;gap:18px}
+.court-tag {gap:15px;font-size:13px;color:var(--muted)}
+.court-tag b {color:var(--ball);letter-spacing:.08em}
+#edition .court-cover h2 {font-size:clamp(30px,3.05vw,45px);line-height:1.24;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+.court-cover:hover h2,.court-story:hover p {color:var(--ball)}
+.court-score {gap:14px;font-size:16px}
+.court-score b {font:normal 31px/1 var(--data);letter-spacing:.5px}
+#edition .court-cover p {font-size:16px;line-height:1.8;color:#c6c9c8;text-wrap:pretty}
+.court-read {color:var(--ball);font-weight:600;font-size:14px}
+.period-heading {font-size:13px;color:var(--muted)}
+.period-panel {min-width:0}
+.period-panel table {width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.period-panel :is(th,td) {font-size:15px;line-height:2;border:0;border-top:1px solid var(--edge);text-align:right;font-weight:400}
+.period-panel th:first-child {text-align:left;width:26%}
+.period-panel thead th {font-size:12px;color:var(--muted)}
+.period-panel tbody td:last-child {font-weight:800}
+.period-panel tbody tr:first-child th {color:var(--ball)}
+.period-panel tbody tr:last-child th {color:var(--blue)}
+.score-flow {display:block;width:100%;margin:9px 0;font-family:Arial,sans-serif}
+.court-site svg:is(.mini-flow,.score-flow) {width:100%;height:auto;stroke:none;stroke-width:1}
+.court-site .postgame-reader-article p.line-edit {font-size:14px;line-height:1.65;color:var(--muted);border-left:2px solid var(--ball);padding-left:14px}
+.court-site .postgame-reader-article h1 {max-width:none;text-wrap:balance;font-size:clamp(26px,3.1vw,42px);letter-spacing:-.02em}
+.court-site .postgame-score-title {text-wrap:balance;font-size:clamp(21px,1.65vw,25px)}
+.court-site .team-logo-wrap:not(.is-loaded) img {opacity:0}
+.court-site .team-logo-wrap.is-loaded .logo-fallback {display:none}
+#court-compare .court-open,#court-retry {display:inline-flex;align-items:center;border:0;background:var(--ball);color:#141821;font-size:14px;font-weight:700;padding:0 18px;min-height:44px;border-radius:5px}
+.court-bar {justify-content:space-between;gap:12px}
+.court-schedule {display:flex;flex-direction:column;border-left:1px solid var(--edge);padding-left:26px;margin:24px 0}
+.court-schedule .court-bar {padding-bottom:12px;border-bottom:1px solid var(--edge)}
+#edition h2 {font-size:21px;color:var(--ice)}
+#court-days {gap:8px}
+#edition button,#court-filters :is(input,select) {font:inherit;border-radius:4px;padding:8px 9px;background:transparent;border:0;color:var(--muted);font-size:14px}
+#edition button[aria-pressed=true] {color:var(--ball);font-weight:700}
+#court-list {flex:1 0 0;min-height:275px;overflow:auto;scrollbar-width:thin;scrollbar-color:#495152 transparent}
+.court-fixture {gap:22px;min-height:94px;padding:10px 0}
+.court-fixture+.court-fixture {border-top:1px solid var(--edge)}
+.court-time {display:grid;gap:5px;justify-items:center;min-width:55px}
+.court-time b {font:27px/1 var(--data);letter-spacing:1px}
+.court-time small,.court-pair small,.court-row small {color:var(--muted);font-size:12px}
+.court-pair {flex:1;display:grid;gap:7px}
+.court-pair>span {gap:10px;font-size:15px}
+.court-pair strong {margin-left:auto}
+.court-arrow {color:var(--muted);font:26px/1 Arial}
+#edition .court-fixture:hover .court-arrow {color:var(--ball)}
+#edition .team-logo-wrap.card {width:28px;height:28px;min-width:28px;border-radius:50%;display:grid;place-items:center;background:#e8ecf3;box-shadow:none;padding:2px;overflow:hidden}
+#edition .team-logo-wrap img {width:100%;height:100%;object-fit:contain;position:absolute;inset:0;filter:none}
+#edition .logo-fallback {color:#19304a;font:bold 10px Arial}
+#edition .is-loaded .logo-fallback,#edition .is-fallback .team-logo {display:none}
+#court-reports {border-top:2px solid #888a85}
+#court-today[hidden]+#court-reports {border:0}
+#court-reports>.court-bar {padding:21px 0 15px}
+#edition #court-all {font-size:14px;color:var(--muted);border-bottom:1px solid currentColor}
+#court-grid {display:block}
+.court-story {display:grid;grid-template-columns:68px 210px 1fr 140px;gap:28px;align-items:center;border-top:1px solid var(--edge);padding:13px 0}
+.court-lineup {display:grid;gap:6px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.court-lineup b {font-weight:400;font-size:12px}
+.court-row {gap:10px}
+.court-row+.court-row {margin-top:4px}
+.court-row strong {font-size:15px}
+.court-row b {margin-left:auto;font:24px/1 var(--data);color:var(--muted)}
+.court-row b.won {color:var(--ice)}
+#edition .court-story p {font-size:17px;line-height:1.55;padding-left:20px}
+#edition .court-story:hover p {color:var(--ball)}
+.mini-flow {display:block;width:100%;max-height:45px}
+#court-filters {gap:9px;flex-wrap:wrap}
+#court-filters :is(input,select),#court-filters #court-clear {background:var(--paper);border:1px solid var(--edge);color:var(--ice);min-height:41px}
+#court-filters input {max-width:210px}
+#court-message:not(:empty) {line-height:1.7;margin:14px 0 20px}
+#court-compare,#court-metrics {display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:22px 0;border-block:1px solid var(--edge)}
+#court-compare {grid-template-columns:repeat(4,1fr) auto;margin:22px 0}
+#court-splits .period-panel {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0 45px;margin:30px 0}
+#court-splits table {grid-area:1 / 2 / 3 / 3}
+#court-splits .score-flow {max-height:180px}
+:is(#court-compare,#court-metrics) span {font-size:13px;color:var(--muted)}
+:is(#court-compare,#court-metrics) strong {display:block;font-size:23px;color:var(--ice);margin-top:6px}
+#court-compare .court-open {margin:auto}
+#edition .court-quiet {color:var(--muted);font-size:15px;padding:30px 0}
+.court-site .site-footer {color:var(--muted)}
+@media(max-width:1100px){
+ .court-site .brand-slogan {display:none}
+ .court-board {grid-template-columns:minmax(0,1fr) 260px;gap:22px}
+ .court-schedule {padding-left:18px}
+ #edition .court-cover {gap:18px}
+ #edition .court-cover h2 {font-size:clamp(25px,2.84vw,32px)}
+ .court-story {grid-template-columns:52px 180px 1fr 110px;gap:18px}
+}
+@media(max-width:940px){
+ .court-site .topbar {height:auto;flex-wrap:wrap;padding:12px 4% 0;gap:12px}
+ .court-site #court-nav {order:3;width:100%;gap:25px;height:43px;margin:0}
+ .court-site .topbar-actions {margin-left:auto}
+ .court-board {display:flex;flex-direction:column;gap:0}
+ .court-schedule {margin:0 0 20px;padding:0;border:0;border-top:1px solid var(--edge);padding-top:12px}
+ #court-list {flex:auto;max-height:315px;min-height:0}
+ #court-reports>.court-bar {align-items:start;flex-wrap:wrap}
+ #court-compare,#court-metrics {grid-template-columns:1fr 1fr;gap:14px}
+ #court-compare button {grid-column:1/-1;width:100%;justify-content:center}
+ .court-story {grid-template-columns:50px 166px 1fr;gap:14px}
+ .mini-flow {display:none}
+ #edition .court-story p {font-size:15px;padding-left:4px}
+}
+@media(max-width:640px){
+ .court-site .brand>strong {font-size:18px}
+ .court-site .brand-mark {font-size:23px}
+ .court-site .team-picker {font-size:0;gap:0}
+ .court-site .team-picker select {font-size:13px}
+ .court-site main {padding-top:18px}
+ .court-head {gap:8px;flex-wrap:wrap;margin-bottom:15px}
+ #court-sync {font-size:11px}
+ #edition .court-cover {grid-template-columns:1fr;padding:20px 0}
+ .court-cover-content {gap:10px}
+ #edition .court-cover h2 {font-size:clamp(27px,7.5vw,34px)}
+ #edition .court-cover p {font-size:15px}
+ .court-score {font-size:14px;gap:10px}
+ .court-score b {font-size:26px}
+ .court-story {grid-template-columns:42px 1fr;gap:8px 15px}
+ #edition .court-story p {grid-column:1/-1;padding:0}
+ #court-filters input {max-width:none;width:100%}
+ #court-filters {gap:6px;width:100%}
+ #court-filters :is(button,select) {flex:1;padding:7px 4px!important}
+ :is(#court-compare,#court-metrics) strong {font-size:18px}
+ #court-splits .period-panel {display:block}
+ .score-flow {max-height:136px}
+ #edition button {min-height:38px}
+}
+#edition .court-next {display:grid;text-align:left;width:100%;gap:16px;padding:18px 0;border-top:1px solid var(--edge);border-radius:0}
+.court-next b {color:var(--blue);font-size:13px}
+.court-next span {display:flex;align-items:center;gap:29px;font:23px/1 var(--data)}
+.court-next strong {font:600 14px/1.4 var(--body);color:var(--ice)}
+.court-next:hover strong {color:var(--blue)}
+.court-trend {grid-column:1/-1;border-top:1px solid var(--edge);padding-top:17px}
+.court-trend p {font-size:13px;color:var(--muted)}
+.court-trend>div {display:flex;flex-wrap:wrap;margin-top:13px;gap:6px}
+#edition .court-mark {display:grid;place-items:center;flex:1 0 30px;max-width:55px;min-height:33px;background:#173a54;color:#8fdbff;border-radius:5px;font:700 17px/1 Arial}
+#edition .court-mark[data-hit=false] {background:#462f2e;color:#ffac7a}
+#edition .court-mark:hover {box-shadow:0 0 0 2px currentColor}
+.court-site .topbar {z-index:20}
+.court-site .match-hero {--clock:var(--ball);--warm:#ffae7c}
+.court-site #detail-view::before {display:none}
+.court-site .match-hero .cover-opposition {background:none;border:0;border-radius:0}
+.court-site .cover-opposition :is(.opposition-label,.opposition-caption) {display:none}
+.court-site #detail-title.cover-headline {font-size:clamp(28px,3.35vw,48px);letter-spacing:-.02em}
+.court-site #cover-recap, .court-site #cover-recap:not([hidden]) + #ai-analysis {
+  display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;
+  width:auto;min-width:0;min-height:44px;margin:20px 16px 0 0;padding:0 14px;border:0;
+  background:var(--ball);color:var(--ink);border-radius:4px;font-size:15px;font-weight:700;
+}
+.court-site #cover-recap:not([hidden]) + #ai-analysis {padding:0;background:none;gap:5px;margin-right:0}
+.court-site #cover-recap:not([hidden]) + #ai-analysis :is(small,.analyst-symbol) {display:none}
+.court-site #cover-recap:not([hidden]) + #ai-analysis :is(strong,svg) {color:var(--ice)}
+.court-site #cover-recap:hover {background:var(--ice)}
+.court-site .match-environment {pointer-events:none;z-index:-1}
+.court-site .topbar {isolation:isolate}
+
+.court-site .match-hero .cover-grid {padding-block:24px}
+.court-site .cover-opposition {padding-block:20px}
+.court-site .match-hero .cover-scoreline {margin-top:14px;padding-top:12px}
+.court-site .cover-opposition .team-stage .team-logo-wrap.stage {width:68px;height:68px}
+.court-site .cover-opposition .team-stage .team-logo {max-width:100%;max-height:100%}
+.court-site .match-hero .hero-market strong {font-size:15px}
+.court-site .match-hero .hero-market {margin-block:4px}
+.court-site .match-hero #detail-title.cover-headline {font-size:clamp(29px,3.4vw,52px)}
+.court-site .team-picker select {cursor:pointer}
+@media(max-width:700px){
+ .court-site .cover-opposition .team-stage .team-logo-wrap.stage {width:36px;height:36px}
+ .court-site .cover-opposition {padding-block:12px}
+ .court-site .match-hero .cover-grid {padding-block:16px}
+}
+.court-site .match-hero .ai-action {border-radius:8px}
+.court-site .match-hero .hero-market {font-size:15px}
+.court-facts-only :is(.forecast-strip,#ai-analysis,#hero-market,#hero-market-source) {display:none!important}
+#court-related {padding:24px 0;border-top:1px solid var(--edge)}
+#court-related h2 {font-size:22px;margin:0}
+#court-related p,#court-related small,.court-previous span {font-size:13px;color:var(--muted)}
+.court-related-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.court-related-grid>div {background:var(--paper);border:1px solid var(--edge);border-radius:12px;padding:18px 22px}
+.court-related-grid h3 {margin:0 0 12px;color:var(--blue)}
+.court-previous {display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--ice);font-size:14px;min-height:48px;border-top:1px solid var(--edge);text-decoration:none}
+.court-previous:hover b {color:var(--ball)}
+.court-site #court-compare {margin-top:15px}
+.court-site .is-fallback .logo-fallback {opacity:1}
+@media(max-width:600px){
+  .court-site #court-list {max-height:346px}
+}

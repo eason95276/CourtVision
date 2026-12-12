@@ -562,6 +562,7 @@ function renderGames() {
 
 function renderHome() {
   if (!state.data) return;
+  if (state.data.public_archive) return renderEdition();
   setupDateFilters();
   renderGames();
   const title = byId("home-games-title");
@@ -848,6 +849,12 @@ function renderPregameStory(story = null, status = "idle") {
     title.textContent = story?.title ? analystCopy(story.title) : `${game.away.name_zh}对阵${game.home.name_zh}`;
     dek.textContent = story?.statement ? analystCopy(story.statement) : "本场尚无已发布的完整分析，先查看已确认的比赛资料。";
     byId("cover-eyebrow").textContent = hasVisibleScore(game) ? "赛前焦点 · 回看当时的判断" : story ? "本场焦点" : "比赛资料";
+    const recap = state.data?.public_archive && game.postgame?.status === "available" && scoreNote(game);
+    if (recap) {
+      title.textContent = recap.headline;
+      dek.textContent = recap.deck || game.postgame.summary || "";
+      byId("cover-eyebrow").textContent = "终场复盘";
+    }
     if (typeof updateCoverReading === "function") updateCoverReading();
     note.hidden = true;
     note.replaceChildren();
@@ -2167,7 +2174,9 @@ function showView(name) {
   const home = byId("home-view");
   const detail = byId("detail-view");
   const homeActive = name === "home";
-  home.hidden = !homeActive;
+  home.hidden = !homeActive || state.data.public_archive;
+  byId("edition").hidden = !homeActive || !state.data.public_archive;
+  byId("app-error").hidden = true;
   detail.hidden = homeActive;
   home.classList.toggle("is-active", homeActive);
   detail.classList.toggle("is-active", !homeActive);
@@ -2178,7 +2187,8 @@ function route() {
   if (!byId("ai-sheet").hidden) closeSheet();
   const raw = location.hash || "#home";
   if (raw.startsWith("#game/")) {
-    const gameId = decodeURIComponent(raw.slice(6));
+    const gameId = decodeGameRoute(raw);
+    if (!gameId) { location.replace("#home"); return; }
     const game = state.data.games.find((item) => item.id === gameId);
     if (game && !game.public_summary) {
       if (!state.activeGame) state.homeScroll = window.scrollY;
@@ -2188,13 +2198,16 @@ function route() {
       byId("back-home").focus({ preventScroll: true });
       return;
     }
+    if (!state.activeGame) state.homeScroll = window.scrollY;
     state.activeGame = null;
     showView("home");
     loadGameById(gameId).catch(() => {
+      if (location.hash !== raw) return;
       const error = byId("app-error");
       error.querySelector("strong").textContent = "没有找到这场比赛";
       error.querySelector("p").textContent = "比赛详情暂时无法读取，请返回今天或明天的赛程。";
       error.hidden = false;
+      byId("edition").hidden = true;
     });
     return;
   }
@@ -2223,12 +2236,18 @@ async function loadGameById(gameId) {
     if (existing >= 0) state.data.games[existing] = payload.game;
     else state.data.games.push(payload.game);
     if (payload.prediction) acceptPredictionSelection(gameId, payload.prediction);
-    if (decodeURIComponent((location.hash || "").slice(6)) === gameId) route();
+    if (decodeGameRoute(location.hash) === gameId) route();
     return payload.game;
   })();
   state.gameLoads.set(gameId, loading);
   try { return await loading; }
   finally { state.gameLoads.delete(gameId); }
+}
+
+function decodeGameRoute(hash) {
+  if (!hash.startsWith("#game/")) return null;
+  try { return decodeURIComponent(hash.slice(6)); }
+  catch { return null; }
 }
 
 function sheetState(title, message, loading = false) {
@@ -2262,6 +2281,7 @@ function openSheet() {
 }
 
 function closeSheet() {
+  postgameReadId++;
   byId("ai-sheet").hidden = true;
   byId("main").inert = false;
   document.querySelector(".topbar").inert = false;
@@ -2662,6 +2682,7 @@ function renderJudgment(payload) {
       sourceBlock.append(link);
     });
   container.append(sourceBlock);
+  if (state.data?.public_archive) layoutReading(state.activeGame, "pregame");
   renderPublicMarketReference(payload.public_market_reference);
   renderKeyPlayers(state.activeGame, judgment.player_analysis || [], "success");
 }
@@ -2721,7 +2742,8 @@ async function requestAiAnalysis(forceRefresh = false) {
         facts.games.push(freshGame);
       }
     }
-    if (state.activeGame?.id !== gameId) return;
+    if (state.activeGame?.id !== gameId || (state.data?.public_archive &&
+        document.querySelector(".analysis-sheet").dataset.readerMode === "postgame")) return;
     if (Number(freshGame.schedule_revision ?? 1) !== Number(state.activeGame.schedule_revision ?? 1)) {
       state.currentAnalyses.delete(gameId);
       state.factViews.delete(gameId);
@@ -2748,7 +2770,7 @@ async function requestAiAnalysis(forceRefresh = false) {
       renderPredictionDisplay(state.activeGame);
       renderGames();
       renderJudgment(selected);
-      button.querySelector("strong").textContent = "继续阅读第25秒分析";
+      button.querySelector("strong").textContent = state.data?.public_archive && scoreNote(state.activeGame) ? "回看赛前分析" : "继续阅读第25秒分析";
     }
   } catch (error) {
     if (state.activeGame?.id === gameId) {
@@ -2806,6 +2828,9 @@ function renderPostgameReader(postgame, game) {
   const basicReview = postgame.review_level === "basic";
   rail.append(text("p", basicReview ? "赛后基础复核" : "第25秒赛后复盘", "verdict-label"));
   rail.append(text("h3", postgame.score?.text || postgame.title, "postgame-score-title"));
+  if (state.data?.edition?.[game?.id]?.rescheduled) {
+    rail.append(text("p", "本场开赛时间有调整，原赛前判断不计入预测统计。", "postgame-short-review"));
+  }
 
   const prediction = postgame.prediction || {};
   const forecastBlock = document.createElement("section");
@@ -2870,15 +2895,25 @@ function renderPostgameReader(postgame, game) {
     marketBlock.append(text("p", "这场没有可用的赛前公开盘口参考。"));
   }
   rail.append(marketBlock);
-  const railReview = postgame.settlement_summary || postgame.short_review || "";
+  const entry = state.data?.edition?.[game?.id]?.line;
+  const note = entry && entry.version === postgame.version_id ? entry : null;
+  const railReview = note?.recap ? note.deck : postgame.settlement_summary || postgame.short_review || "";
   rail.append(text("p", railReview, "postgame-short-review"));
 
   const article = document.createElement("article");
   article.className = "postgame-reader-article analysis-block";
   article.append(text("p", basicReview ? "基础复核 · 暂无完整分析文章" : "终场复盘", "postgame-article-kicker"));
-  article.append(text("h1", postgame.title || "这场比赛怎么打成这样"));
+  article.append(text("h1", note?.headline || postgame.title || "这场比赛怎么打成这样"));
   if (basicReview) article.append(text("p", "这里只核对赛果和赛前判断；球员表现与胜负原因等待正式复盘。"));
-  String(postgame.article || "")
+  let articleText = String(postgame.article || "");
+  if (note?.recap) {
+    articleText = note.recap.paragraphs.join("\n\n");
+    article.append(text("p", "数据校订 · " + note.recap.correction, "line-edit"));
+  } else if (note?.edit && articleText.includes(note.edit[0])) {
+    articleText = articleText.replace(note.edit[0], () => note.edit[1]);
+    article.append(text("p", "比分校订 · 原文“" + note.edit[0] + "”已按分节得分更正为“" + note.edit[1] + "”。", "line-edit"));
+  }
+  articleText
     .split(/\n\s*\n/)
     .map((paragraph) => paragraph.trim())
     .filter(Boolean)
@@ -2905,6 +2940,7 @@ function renderPostgameReader(postgame, game) {
   }
 
   content.append(rail, article, sources);
+  if (state.data?.public_archive) layoutReading(game, "postgame");
   content.setAttribute("aria-busy", "false");
   if (typeof readingHeader === "function") readingHeader(game, { mode: "postgame", prediction });
   byId("sheet-title").textContent = basicReview ? "赛后基础复核" : "第25秒赛后复盘";
@@ -2917,6 +2953,7 @@ function showPostgameReaderState(title, message, loading = false) {
   content.setAttribute("aria-busy", String(loading));
 }
 
+let postgameReadId = 0;
 function setupInteractions() {
   window.addEventListener("hashchange", route);
   byId("ai-analysis").addEventListener("click", () => requestAiAnalysis(false));
@@ -2926,6 +2963,7 @@ function setupInteractions() {
     const gameId = game.id;
     const expectedPostgameVersion = game.postgame.version_id;
     openSheet({ mode: "postgame" });
+    const requestId = ++postgameReadId;
     byId("sheet-title").textContent = "第25秒赛后复盘";
     showPostgameReaderState("正在读取赛后复盘", "正在载入已保存的比赛复盘。", true);
     try {
@@ -2937,9 +2975,10 @@ function setupInteractions() {
           payload.postgame.version_id !== expectedPostgameVersion) {
         throw new Error("postgame_identity_or_version_changed");
       }
+      if (requestId !== postgameReadId) return;
       renderPostgameReader(payload.postgame, state.activeGame);
     } catch {
-      if (state.activeGame?.id === gameId && !byId("ai-sheet").hidden) {
+      if (requestId === postgameReadId && state.activeGame?.id === gameId && !byId("ai-sheet").hidden) {
         showPostgameReaderState("赛后复盘暂不可用", "这篇复盘暂时无法读取，请稍后重试。");
         byId("sheet-title").textContent = "第25秒赛后复盘";
       }
@@ -3018,13 +3057,25 @@ async function refreshScheduleWindow() {
   const priorActive = activeId ? state.data.games.find((game) => game.id === activeId) : null;
   try {
     const next = await fetchScheduleWindow();
+    if ((state.activeGame?.id || null) !== activeId) return;
     if (!Array.isArray(next.games) || !Array.isArray(next.teams) || !next.schedule_window) return;
-    if (next.public_revision && next.public_revision === state.data.public_revision) return;
+    if (next.public_revision && next.public_revision === state.data.public_revision) {
+      if (!activeId && state.data.public_archive && editionState.page === "home") {
+        const list = byId("court-list");
+        const offset = list.scrollTop;
+        if (!byId("court-today").contains(document.activeElement)) {
+          drawSchedule();
+          list.scrollTop = offset;
+        }
+      }
+      return;
+    }
     if (next.public_archive && activeId) {
       const response = await fetch(`/api/game?game_id=${encodeURIComponent(activeId)}`, { cache: "no-store" });
       const detail = await response.json();
       const index = next.games.findIndex(item => item.id === activeId);
-      if (response.ok && detail.game?.id === activeId && index >= 0) next.games[index] = detail.game;
+      if (!response.ok || detail.game?.id !== activeId || index < 0 || state.activeGame?.id !== activeId) return;
+      next.games[index] = detail.game;
     }
     for (const oldGame of state.data.games) {
       const replacement = next.games.find((game) => game.id === oldGame.id);
@@ -3042,6 +3093,7 @@ async function refreshScheduleWindow() {
       state.data.games.push(priorActive);
     }
     await loadCurrentAnalyses();
+    if ((state.activeGame?.id || null) !== activeId) return;
     renderHome();
     if (activeId) {
       state.activeGame = state.data.games.find((game) => game.id === activeId) || priorActive;
@@ -3055,6 +3107,7 @@ async function refreshScheduleWindow() {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
+  byId("court-retry").addEventListener("click", () => location.reload());
   setupInteractions();
   try {
     state.data = await fetchScheduleWindow();
