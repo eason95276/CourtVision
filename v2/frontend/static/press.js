@@ -158,10 +158,14 @@ function layoutReading(game,mode) {
     content.prepend(header);
   } else header.querySelector(".reader-kicker")?.remove();
   const kicker=text("div","","issue-line");
-  kicker.append(text("strong",post?"赛后复盘":"赛前分析"),
+  kicker.append(text("strong",post?"赛后复盘":publishedStage(game)==="EARLY_PREVIEW"?"赛前初稿":"赛前分析"),
     text("span",game.away.name_zh+"  /  "+game.home.name_zh),
     text("span",displayDate(game.tipoff,false)), text("span","约 "+Math.ceil(chars/400)+" 分钟"));
   header.prepend(kicker);
+  if (!post && game.archive_entry) {
+    const version = state.currentAnalyses.get(game.id);
+    header.append(text("p","北京时间 "+displayDate(version.generated_at)+" 生成 · 赛后收录，未作临场更新","archive-timing"));
+  }
   content.classList.add("print-story");
   if (!post) {
     const verdict=content.querySelector(".analyst-verdict");

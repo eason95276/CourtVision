@@ -19,6 +19,9 @@ def instant(raw):
 
 def comparison(record):
     game = record['game']
+    if game.get('archive_entry', {}).get('kind') == 'pregame_draft':
+        # Made before tip, first shared with readers after the final.
+        return None
     version = record['prediction'].get('version')
     if not version or game['status'] not in ('final', 'post', 'completed', 'finished'):
         return None
@@ -70,6 +73,20 @@ def prepare(directory, notes=None):
                                for side in ('home','away'))):
             raise ValueError(f'Mismatched prediction {gid}')
         card = row.get('home_record')
+        archive = game.get('archive_entry')
+        if archive:
+            if (not card or card['game'].get('archive_entry') != archive or not version
+                    or archive.get('kind') != 'pregame_draft' or version['stage'] != 'EARLY_PREVIEW'
+                    or archive['version_id'] != version['version_id'] or game['status'] != 'final'
+                    or 'espn:' + archive['provider_event_id'] != gid
+                    or not all(instant(version[k]) < instant(game['tipoff'])
+                               for k in ('generated_at', 'input_cutoff_at', 'published_at'))):
+                raise ValueError(f'Invalid archived draft {gid}')
+            if archive.get('observed_tipoff'):
+                played = instant(archive['observed_tipoff'])
+                if (not 0 < (played-instant(game['tipoff'])).total_seconds() <= 1800
+                        or not 0 <= (instant(archive['first_play'])-played).total_seconds() < 60):
+                    raise ValueError(f'Unverified actual start {gid}')
         if card:
             for side in ('home', 'away'):
                 if any(card['game'][side].get(k) != game[side].get(k) for k in ('id','score')):

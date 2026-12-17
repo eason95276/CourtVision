@@ -68,5 +68,24 @@ const call=async path=>(await context.window.fetch('https://example.test'+path))
   schedule.games.push({...finalGame, tipoff:'2026-10-21T02:00:00Z'});
   tick+=31000;
   assert.equal((await call('/api/schedule-window')).edition.corrected.line,undefined);
+  const id='espn:1234', originalStart='2026-10-21T01:30:00Z', start='2026-10-21T01:47:00Z';
+  const archived={...finalGame,id,tipoff:originalStart,archive_entry:{
+    kind:'pregame_draft',version_id:'draft',provider_event_id:'1234',
+    observed_tipoff:start,first_play:'2026-10-21T01:47:38Z'}};
+  const v={stage:'EARLY_PREVIEW',version_id:'draft',game_identity:{scheduled_tipoff:originalStart}};
+  index.games.push({game_id:id,home_record:{game:archived,prediction:{version_id:'draft',version:v}}});
+  const finalFact={...finalGame,id,tipoff:start};
+  schedule.games.push(finalFact);
+  async function mergedFact(fact) {
+    schedule.games[schedule.games.length-1]=fact;
+    tick+=31000;
+    return (await call('/api/current-analyses')).predictions[id];
+  }
+  assert.equal((await mergedFact(finalFact)).version_id,'draft');
+  for (const override of [{status:'scheduled'}, {home:{id:3,score:100}},
+    {away:{id:2,score:111}}, {tipoff:'2026-10-21T01:48:00Z'}]) {
+    assert.equal((await mergedFact({...finalFact,...override})).status,'schedule_changed');
+  }
+  assert.equal(archived.tipoff,originalStart);
   console.log('Public schedule: Beijing rollover, all fixtures, selected-only pending, immutable reports and no writes passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

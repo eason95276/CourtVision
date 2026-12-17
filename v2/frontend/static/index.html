@@ -100,29 +100,24 @@
       </section>
 
       <section id="edition" hidden aria-label="第25秒比赛与复盘">
-        <div id="court-today">
-          <div class="court-head">
-            <h1>比赛日</h1><span id="court-date"></span>
+        <section id="court-today" aria-labelledby="matchday-title">
+          <div class="schedule-heading">
+            <h1 id="matchday-title">比赛日</h1>
+            <span id="court-date">北京时间</span>
             <span id="court-sync"></span>
           </div>
-          <div class="court-board">
-            <section id="court-feature" aria-label="焦点比赛"></section>
-            <section class="court-schedule" aria-label="近期赛程">
-              <div class="court-bar"><h2>赛程</h2><div id="court-days"></div></div>
-              <div id="court-list"></div>
-            </section>
-          </div>
-        </div>
-        <section id="court-reports">
-          <div class="court-bar"><h2 id="court-heading">近期复盘</h2>
-            <a href="#archive" id="court-all">全部比赛</a>
+          <div id="court-days" role="group" aria-label="比赛日期"></div>
+          <div id="court-list" aria-live="polite" aria-label="比赛列表"></div>
+        </section>
+        <section id="court-reports" hidden aria-labelledby="court-heading">
+          <div class="court-bar"><h2 id="court-heading">比赛档案</h2>
             <div id="court-filters" hidden>
               <input id="court-search" type="search" aria-label="搜索球队" placeholder="搜索球队名或缩写" maxlength="48">
               <select id="court-season" aria-label="赛事类型">
                 <option value="all">全部赛事</option><option value="regular_season">常规赛</option><option value="preseason">季前赛</option>
               </select>
               <select id="court-stage" aria-label="分析阶段">
-                <option value="all">全部版本</option><option value="FINAL_PREGAME">临场版</option><option value="EARLY_PREVIEW">初始版</option>
+                <option value="all">全部版本</option><option value="FINAL_PREGAME">临场版</option><option value="EARLY_PREVIEW">赛前初稿</option>
               </select>
               <button id="court-clear" type="button">重置</button>
             </div>

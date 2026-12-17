@@ -57,6 +57,10 @@ class PublicRelease(unittest.TestCase):
                 self.assertEqual(row['postgame']['postgame']['game_id'], row['game']['id'])
 
     def test_private_fields_removed(self):
+        from publish_game import game_projection
+        sample = {'season_form': {'teams': {}, 'comparison_options': ['internal']}}
+        self.assertEqual(game_projection(sample)['season_form'], {'teams': {}})
+        self.assertIn('comparison_options', sample['season_form'])
         self.assertEqual(clean({'password': 'secret', 'raw_response': 'private', 'home': {'path': 'private', 'name': 'team'}}), {'home': {'name': 'team'}})
         self.assertNotIn('localhost', json.dumps(self.rows))
         self.assertNotRegex(json.dumps(self.rows), '[A-Z]:[\\\\/]+Users')

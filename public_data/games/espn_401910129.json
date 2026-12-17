@@ -1,0 +1,1896 @@
+{
+  "contract_version": "courtvision-public-v1",
+  "game": {
+    "away": {
+      "abbreviation": "LAL",
+      "accent": "#552583",
+      "espn_team_id": "13",
+      "id": 1610612747,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+      "name": "Los Angeles Lakers",
+      "name_zh": "湖人",
+      "score": 121
+    },
+    "game_type": "regular_season",
+    "home": {
+      "abbreviation": "MIN",
+      "accent": "#0C2340",
+      "espn_team_id": "16",
+      "id": 1610612750,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+      "name": "Minnesota Timberwolves",
+      "name_zh": "森林狼",
+      "score": 118
+    },
+    "id": "espn:401910129",
+    "neutral_site": false,
+    "registered_game": true,
+    "schedule_revision": 1,
+    "season": 2027,
+    "season_start": 2026,
+    "source": {
+      "schedule_captured_at": "2026-12-16T16:05:36.222154+00:00"
+    },
+    "status": "final",
+    "tipoff": "2026-12-17T02:30:00+00:00",
+    "venue": "Target Center",
+    "postgame": null,
+    "technical": {
+      "cutoff": "2026-12-16T16:30:27.493974+00:00",
+      "source_label": "赛前初稿 · 赛后收录"
+    },
+    "missing": [],
+    "roster_context": {
+      "teams": {}
+    },
+    "homepage_visible": true,
+    "archive_entry": {
+      "kind": "pregame_draft",
+      "version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+      "provider_event_id": "401910129",
+      "observed_tipoff": "2026-12-17T02:47Z",
+      "first_play": "2026-12-17T02:47:38Z"
+    }
+  },
+  "prediction": {
+    "status": "locked",
+    "game_id": "espn:401910129",
+    "version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+    "state_revision": 4,
+    "locked_at": "2026-12-17T09:54:58.464582+00:00",
+    "schedule_revision": 1,
+    "version": {
+      "analysis_contract_version": "two-stage-forecast-v1",
+      "base_input_hash": "35ab589741ae408865659de85da9900ca9dcf7b6f7b0a78b0613484ab80628f1",
+      "editorial_material": [
+        {
+          "pregame_plan": {
+            "key_matchup": "LaMelo Ball's pace-and-create attack vs the Reaves/Grimes backcourt and Kessler rim protection.",
+            "lineups": [
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Bones Hyland",
+                  "Terrence Shannon Jr.",
+                  "Zyon Pullin",
+                  "Jaylen Clark",
+                  "Cody Williams"
+                ],
+                "evidence_ids": [
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798",
+                  "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7"
+                ],
+                "players": [
+                  "LaMelo Ball",
+                  "Ayo Dosunmu",
+                  "Jaden McDaniels",
+                  "Jonathan Kuminga",
+                  "Rudy Gobert"
+                ],
+                "rationale": "No confirmed starters. Projecting from last game's usage: Edwards (knee), DiVincenzo (Achilles), Zikarsky (G League) are out; Clark, Beringer and Shannon Jr. are questionable.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Ziaire Williams",
+                  "Jaden Hardy",
+                  "Jarred Vanderbilt",
+                  "Kevon Looney",
+                  "Matisse Thybulle"
+                ],
+                "evidence_ids": [
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798",
+                  "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266"
+                ],
+                "players": [
+                  "Austin Reaves",
+                  "Quentin Grimes",
+                  "Collin Sexton",
+                  "Jake LaRavia",
+                  "Walker Kessler"
+                ],
+                "rationale": "No confirmed starters. Doncic (calf) is questionable after missing two games; projecting Reaves/Grimes/Sexton/LaRavia/Kessler from Monday's win without Doncic.",
+                "side": "away"
+              }
+            ],
+            "player_usage": [
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+                ],
+                "minutes_max": 36,
+                "minutes_min": 30,
+                "player_name": "LaMelo Ball",
+                "rationale": "Primary creator with Edwards out; 29 points in 30 minutes last game.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+                ],
+                "minutes_max": 40,
+                "minutes_min": 34,
+                "player_name": "Jaden McDaniels",
+                "rationale": "39 minutes last game; top wing defender and key secondary scorer.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b"
+                ],
+                "minutes_max": 34,
+                "minutes_min": 26,
+                "player_name": "Rudy Gobert",
+                "rationale": "Anchors rim protection and rebounding against Kessler.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266"
+                ],
+                "minutes_max": 40,
+                "minutes_min": 34,
+                "player_name": "Austin Reaves",
+                "rationale": "31 points/10 assists in 36 minutes Monday; lead creator if Doncic sits.",
+                "side": "away"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+                ],
+                "minutes_max": 40,
+                "minutes_min": 32,
+                "player_name": "Quentin Grimes",
+                "rationale": "40 minutes last game; primary wing scorer and secondary creator.",
+                "side": "away"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+                ],
+                "minutes_max": 36,
+                "minutes_min": 30,
+                "player_name": "Walker Kessler",
+                "rationale": "34-minute double-double last game; anchors the Lakers' interior defense.",
+                "side": "away"
+              }
+            ],
+            "uncertainty": [
+              "Luka Doncic is questionable (calf contusion); if he plays he likely enters the starting backcourt and shifts Reaves/Sexton roles.",
+              "Minnesota's Jaylen Clark, Joan Beringer and Terrence Shannon Jr. are questionable, affecting wing and backcourt depth."
+            ]
+          }
+        }
+      ],
+      "game_id": "espn:401910129",
+      "game_identity": {
+        "away_team_id": 1610612747,
+        "game_id": "espn:401910129",
+        "home_team_id": 1610612750,
+        "scheduled_tipoff": "2026-12-17T02:30:00+00:00"
+      },
+      "generated_at": "2026-12-16T16:30:54.633582+00:00",
+      "input_cutoff_at": "2026-12-16T16:30:27.493974+00:00",
+      "input_snapshot": {
+        "away": {
+          "abbreviation": "LAL",
+          "accent": "#552583",
+          "espn_team_id": "13",
+          "id": 1610612747,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+          "name": "Los Angeles Lakers",
+          "name_zh": "湖人"
+        },
+        "home": {
+          "abbreviation": "MIN",
+          "accent": "#0C2340",
+          "espn_team_id": "16",
+          "id": 1610612750,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+          "name": "Minnesota Timberwolves",
+          "name_zh": "森林狼"
+        },
+        "id": "espn:401910129",
+        "matchup_history": {
+          "away_team_id": 1610612747,
+          "context_hash": "45b6143bc09605177389e97790fbad9d283f8e8b7f1201dafa6a275e9f6ccfd2",
+          "cutoff": "2026-12-16T16:24:53.188278+00:00",
+          "game_id": "espn:401910129",
+          "home_team_id": 1610612750,
+          "matchup_relevance": "medium",
+          "meeting_count": 62,
+          "meetings": [
+            {
+              "away_score": 87,
+              "away_team_id": 1610612747,
+              "game_id": "0022401210",
+              "home_margin": 10,
+              "home_score": 97,
+              "home_team_id": 1610612750,
+              "is_playoffs": false,
+              "played_at": "2024-12-13T20:00:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612750
+            },
+            {
+              "away_score": 102,
+              "away_team_id": 1610612750,
+              "game_id": "0022400849",
+              "home_margin": 9,
+              "home_score": 111,
+              "home_team_id": 1610612747,
+              "is_playoffs": false,
+              "played_at": "2025-02-27T22:30:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612747
+            },
+            {
+              "away_score": 117,
+              "away_team_id": 1610612750,
+              "game_id": "0042400161",
+              "home_margin": -22,
+              "home_score": 95,
+              "home_team_id": 1610612747,
+              "is_playoffs": true,
+              "played_at": "2025-04-19T20:30:00",
+              "season_start": 2024,
+              "series_key": "2024:004240016",
+              "winner_team_id": 1610612750
+            },
+            {
+              "away_score": 85,
+              "away_team_id": 1610612750,
+              "game_id": "0042400162",
+              "home_margin": 9,
+              "home_score": 94,
+              "home_team_id": 1610612747,
+              "is_playoffs": true,
+              "played_at": "2025-04-22T22:00:00",
+              "season_start": 2024,
+              "series_key": "2024:004240016",
+              "winner_team_id": 1610612747
+            },
+            {
+              "away_score": 104,
+              "away_team_id": 1610612747,
+              "game_id": "0042400163",
+              "home_margin": 12,
+              "home_score": 116,
+              "home_team_id": 1610612750,
+              "is_playoffs": true,
+              "played_at": "2025-04-25T21:30:00",
+              "season_start": 2024,
+              "series_key": "2024:004240016",
+              "winner_team_id": 1610612750
+            },
+            {
+              "away_score": 113,
+              "away_team_id": 1610612747,
+              "game_id": "0042400164",
+              "home_margin": 3,
+              "home_score": 116,
+              "home_team_id": 1610612750,
+              "is_playoffs": true,
+              "played_at": "2025-04-27T15:30:00",
+              "season_start": 2024,
+              "series_key": "2024:004240016",
+              "winner_team_id": 1610612750
+            },
+            {
+              "away_score": 103,
+              "away_team_id": 1610612750,
+              "game_id": "0042400165",
+              "home_margin": -7,
+              "home_score": 96,
+              "home_team_id": 1610612747,
+              "is_playoffs": true,
+              "played_at": "2025-04-30T22:00:00",
+              "season_start": 2024,
+              "series_key": "2024:004240016",
+              "winner_team_id": 1610612750
+            },
+            {
+              "away_score": 110,
+              "away_team_id": 1610612750,
+              "game_id": "0022500019",
+              "home_margin": 18,
+              "home_score": 128,
+              "home_team_id": 1610612747,
+              "is_playoffs": false,
+              "played_at": "2025-10-24T22:00:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612747
+            },
+            {
+              "away_score": 116,
+              "away_team_id": 1610612747,
+              "game_id": "0022500136",
+              "home_margin": -1,
+              "home_score": 115,
+              "home_team_id": 1610612750,
+              "is_playoffs": false,
+              "played_at": "2025-10-29T21:30:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612747
+            },
+            {
+              "away_score": 106,
+              "away_team_id": 1610612750,
+              "game_id": "0022500946",
+              "home_margin": 14,
+              "home_score": 120,
+              "home_team_id": 1610612747,
+              "is_playoffs": false,
+              "played_at": "2026-03-10T23:00:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612747
+            }
+          ],
+          "most_recent_meeting": {
+            "away_score": 106,
+            "away_team_id": 1610612750,
+            "game_id": "0022500946",
+            "home_margin": 14,
+            "home_score": 120,
+            "home_team_id": 1610612747,
+            "is_playoffs": false,
+            "played_at": "2026-03-10T23:00:00",
+            "season_start": 2025,
+            "series_key": null,
+            "winner_team_id": 1610612747
+          },
+          "numeric_model_usage": false,
+          "relevance_reasons": [
+            "multiple_recent_regular_season_meetings"
+          ],
+          "series_summary": null,
+          "source_semantics": "local historical games strictly before cutoff; team statistics when available",
+          "status": "available"
+        },
+        "official_injury_report": {
+          "captured_at": "2026-12-16T16:16:52.645202+00:00",
+          "coverage": "complete",
+          "game_id": "espn:401910129",
+          "parser_version": "nba-official-injury-live-v3",
+          "records": [
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Bronny James",
+              "reason": "Injury/Illness - Illness",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612747
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Luka Doncic",
+              "reason": "Injury/Illness - Right Calf Contusion",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612747
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Quentin Grimes",
+              "reason": "Injury/Illness - Right Finger Splint",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "available",
+              "team_id": 1610612747
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Anthony Edwards",
+              "reason": "Injury/Illness - Right Knee Arthroscopy",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612750
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Donte Di Vincenzo",
+              "reason": "Injury/Illness - Right Achilles Tendon Repair/Surgery",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612750
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Jaylen Clark",
+              "reason": "Injury/Illness - Right Hamstring Strain",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612750
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Joan Beringer",
+              "reason": "Injury/Illness - Left Knee Sprain",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612750
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Rocco Zikarsky",
+              "reason": "G League - Two-Way",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612750
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910129",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Terrence Shannon Jr",
+              "reason": "Injury/Illness - Left Wrist Contusion",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612750
+            }
+          ],
+          "report_date": "2026-12-16",
+          "report_id": "8d26dd5d2d21d86a7d9f0bbfa8d4837e0700b08074c33e8553f2ff162b941ac6",
+          "report_time": "11:15",
+          "source_published_at": "2026-12-16T16:15:00+00:00",
+          "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+          "status": "published"
+        },
+        "roster_context": {
+          "teams": {
+            "away": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-16T16:05:51.125932+00:00",
+                "players": [
+                  {
+                    "name": "Cameron Carr",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Carson Cooper",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Luka Doncic",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Quentin Grimes",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Jaden Hardy",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Bronny James",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Arthur Kaluma",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Walker Kessler",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Jake LaRavia",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Kevon Looney",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Sandro Mamukelashvili",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Chris Manon",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "AK Okereke",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Austin Reaves",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Collin Sexton",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Adou Thiero",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Matisse Thybulle",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Jarred Vanderbilt",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "name": "Ziaire Williams",
+                    "player_id": null,
+                    "team_id": 1610612747
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-16T16:05:51.125932+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-16T16:05:51.125932+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "48ca518bab244b36727dfa6762e25dab47a7bd1219dd65ae067860fa6698a954",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/lal/los-angeles-lakers"
+                },
+                "status": "available",
+                "team_id": 1610612747
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612747
+            },
+            "home": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-16T16:05:50.866710+00:00",
+                "players": [
+                  {
+                    "name": "LaMelo Ball",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Joan Beringer",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Johni Broome",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Jaylen Clark",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Donte DiVincenzo",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Ayo Dosunmu",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Anthony Edwards",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Isaiah Evans",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Rudy Gobert",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Bones Hyland",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Jonathan Kuminga",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Trey Lyles",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Jaden McDaniels",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Zyon Pullin",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Terrence Shannon Jr.",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Cody Williams",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "name": "Rocco Zikarsky",
+                    "player_id": null,
+                    "team_id": 1610612750
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-16T16:05:50.866710+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-16T16:05:50.866710+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "4af4506f7bfcb2de55d59e43698ceaef9ad2ac85e6f68c349e5e561400071bfa",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/min/minnesota-timberwolves"
+                },
+                "status": "available",
+                "team_id": 1610612750
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612750
+            }
+          }
+        },
+        "schedule_revision": 1,
+        "season_form": {
+          "competition_scope": "regular_season; previous-season windows retain their original labels",
+          "context_hash": "0677637fe7cbc1e6988dc9afabe5bced3a25e2a59b9b635f0d018f7b65f5241a",
+          "cutoff": "2026-12-16T16:24:53.188278+00:00",
+          "game_id": "espn:401910129",
+          "numeric_model_usage": false,
+          "season_start": 2026,
+          "source": "captured_results_before_cutoff",
+          "status": "available",
+          "teams": {
+            "away": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910114",
+                  "espn:401937115",
+                  "espn:401937101",
+                  "espn:401910081",
+                  "espn:401910064"
+                ],
+                "games": 5,
+                "points_against_per_game": 113.8,
+                "points_for_per_game": 116.2,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910114",
+                  "espn:401937115",
+                  "espn:401937101",
+                  "espn:401910081",
+                  "espn:401910064"
+                ],
+                "games": 5,
+                "points_against_per_game": 113.8,
+                "points_for_per_game": 116.2,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910114",
+                  "espn:401937115",
+                  "espn:401937101",
+                  "espn:401910081",
+                  "espn:401910064"
+                ],
+                "games": 5,
+                "points_against_per_game": 113.8,
+                "points_for_per_game": 116.2,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_season_game_ids": [
+                "espn:401910064",
+                "espn:401910081",
+                "espn:401910114",
+                "espn:401937101",
+                "espn:401937115"
+              ],
+              "current_season_games": 5,
+              "last_result": {
+                "away_team_name": "New Orleans Pelicans",
+                "captured_at": "2026-12-16T16:08:54.881458+00:00",
+                "game_id": "espn:401910114",
+                "home_team_name": "Los Angeles Lakers",
+                "key_player_results": [
+                  {
+                    "assists": 10,
+                    "full_name": "Austin Reaves",
+                    "minutes": 36.0,
+                    "points": 31,
+                    "rebounds": 3,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "assists": 5,
+                    "full_name": "Quentin Grimes",
+                    "minutes": 40.0,
+                    "points": 19,
+                    "rebounds": 8,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "assists": 3,
+                    "full_name": "Jake LaRavia",
+                    "minutes": 29.0,
+                    "points": 15,
+                    "rebounds": 8,
+                    "team_id": 1610612747
+                  },
+                  {
+                    "assists": 2,
+                    "full_name": "Walker Kessler",
+                    "minutes": 34.0,
+                    "points": 10,
+                    "rebounds": 10,
+                    "team_id": 1610612747
+                  }
+                ],
+                "opponent_name": "New Orleans Pelicans",
+                "opponent_score": 103,
+                "opponent_team_id": 1610612740,
+                "played_at": "2026-12-15T03:00:00+00:00",
+                "result_id": "ab5a4ac8f1c2d9a46f473054a4548c99dbe3ecbdadab06be2ff58d9bf78d3140",
+                "source_payload_sha256": "f04731b9bca44f03fa52146623e1fea3fc98f6f4ae4610f280bac3499aaac3fb",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910114",
+                "team_score": 111,
+                "team_side": "home",
+                "won": true
+              },
+              "previous_last10": {
+                "first_game_date": "2026-04-18T20:30:00",
+                "game_ids": [
+                  "0042500171",
+                  "0042500172",
+                  "0042500173",
+                  "0042500174",
+                  "0042500175",
+                  "0042500176",
+                  "0042500221",
+                  "0042500222",
+                  "0042500223",
+                  "0042500224"
+                ],
+                "games": 10,
+                "last_game_date": "2026-05-11T22:30:00",
+                "point_margin_per_game": -4.9,
+                "points_against_per_game": 107.1,
+                "points_for_per_game": 102.2,
+                "rebounds_per_game": 39.4,
+                "status": "available",
+                "three_pct": 0.3851851851851852,
+                "turnovers_per_game": 17.0,
+                "win_rate": 0.4
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [
+                  "0042500171",
+                  "0042500172",
+                  "0042500173",
+                  "0042500174",
+                  "0042500175",
+                  "0042500176",
+                  "0042500221",
+                  "0042500222",
+                  "0042500223",
+                  "0042500224"
+                ],
+                "last_observed_round": 2,
+                "observed_games": 10,
+                "observed_losses": 6,
+                "observed_wins": 4,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "available"
+              },
+              "previous_season_games": 92,
+              "recent_games": [
+                {
+                  "away_team_name": "New Orleans Pelicans",
+                  "captured_at": "2026-12-16T16:08:54.881458+00:00",
+                  "game_id": "espn:401910114",
+                  "home_team_name": "Los Angeles Lakers",
+                  "key_player_results": [
+                    {
+                      "assists": 10,
+                      "full_name": "Austin Reaves",
+                      "minutes": 36.0,
+                      "points": 31,
+                      "rebounds": 3,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 5,
+                      "full_name": "Quentin Grimes",
+                      "minutes": 40.0,
+                      "points": 19,
+                      "rebounds": 8,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Jake LaRavia",
+                      "minutes": 29.0,
+                      "points": 15,
+                      "rebounds": 8,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Walker Kessler",
+                      "minutes": 34.0,
+                      "points": 10,
+                      "rebounds": 10,
+                      "team_id": 1610612747
+                    }
+                  ],
+                  "opponent_name": "New Orleans Pelicans",
+                  "opponent_score": 103,
+                  "opponent_team_id": 1610612740,
+                  "played_at": "2026-12-15T03:00:00+00:00",
+                  "result_id": "ab5a4ac8f1c2d9a46f473054a4548c99dbe3ecbdadab06be2ff58d9bf78d3140",
+                  "source_payload_sha256": "f04731b9bca44f03fa52146623e1fea3fc98f6f4ae4610f280bac3499aaac3fb",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910114",
+                  "team_score": 111,
+                  "team_side": "home",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Utah Jazz",
+                  "captured_at": "2026-12-16T16:08:55.110182+00:00",
+                  "game_id": "espn:401937115",
+                  "home_team_name": "Los Angeles Lakers",
+                  "key_player_results": [
+                    {
+                      "assists": 7,
+                      "full_name": "Austin Reaves",
+                      "minutes": 35.0,
+                      "points": 34,
+                      "rebounds": 3,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Quentin Grimes",
+                      "minutes": 39.0,
+                      "points": 24,
+                      "rebounds": 2,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Collin Sexton",
+                      "minutes": 20.0,
+                      "points": 16,
+                      "rebounds": 3,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Walker Kessler",
+                      "minutes": 35.0,
+                      "points": 12,
+                      "rebounds": 12,
+                      "team_id": 1610612747
+                    }
+                  ],
+                  "opponent_name": "Utah Jazz",
+                  "opponent_score": 120,
+                  "opponent_team_id": 1610612762,
+                  "played_at": "2026-12-11T03:00:00+00:00",
+                  "result_id": "f9cfa820f991a8b0764f1731bfe686959a60efa9df3aba046777dfec906b042b",
+                  "source_payload_sha256": "052ab9dc57beef4f18ca1e939ffb5ccbec9f044a3d55c187640940413d3f1b9c",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937115",
+                  "team_score": 119,
+                  "team_side": "home",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Los Angeles Lakers",
+                  "captured_at": "2026-12-16T16:08:55.045297+00:00",
+                  "game_id": "espn:401937101",
+                  "home_team_name": "Oklahoma City Thunder",
+                  "key_player_results": [
+                    {
+                      "assists": 8,
+                      "full_name": "Luka Doncic",
+                      "minutes": 37.0,
+                      "points": 27,
+                      "rebounds": 10,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 6,
+                      "full_name": "Austin Reaves",
+                      "minutes": 39.0,
+                      "points": 26,
+                      "rebounds": 5,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Ziaire Williams",
+                      "minutes": 26.0,
+                      "points": 17,
+                      "rebounds": 3,
+                      "team_id": 1610612747
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Quentin Grimes",
+                      "minutes": 21.0,
+                      "points": 14,
+                      "rebounds": 1,
+                      "team_id": 1610612747
+                    }
+                  ],
+                  "opponent_name": "Oklahoma City Thunder",
+                  "opponent_score": 113,
+                  "opponent_team_id": 1610612760,
+                  "played_at": "2026-12-07T00:00:00+00:00",
+                  "result_id": "bee2593b53b58dd8ffd8c3ef1757275f4b5a635cd392a45742f9f08e39c7254f",
+                  "source_payload_sha256": "2be51eaca055e1ea6e379bb91b1acb263010d7bf5c359dc58b25fea7f4a7c3c2",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937101",
+                  "team_score": 117,
+                  "team_side": "away",
+                  "won": true
+                }
+              ],
+              "regular_season_game_number": null,
+              "team_id": 1610612747
+            },
+            "home": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910113",
+                  "espn:401910095",
+                  "espn:401937116",
+                  "espn:401937100",
+                  "espn:401910084"
+                ],
+                "games": 5,
+                "points_against_per_game": 113.8,
+                "points_for_per_game": 117.0,
+                "status": "available",
+                "win_rate": 0.8
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910113",
+                  "espn:401910095",
+                  "espn:401937116",
+                  "espn:401937100",
+                  "espn:401910084"
+                ],
+                "games": 5,
+                "points_against_per_game": 113.8,
+                "points_for_per_game": 117.0,
+                "status": "available",
+                "win_rate": 0.8
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910113",
+                  "espn:401910095",
+                  "espn:401937116",
+                  "espn:401937100",
+                  "espn:401910084"
+                ],
+                "games": 5,
+                "points_against_per_game": 113.8,
+                "points_for_per_game": 117.0,
+                "status": "available",
+                "win_rate": 0.8
+              },
+              "current_season_game_ids": [
+                "espn:401910084",
+                "espn:401910095",
+                "espn:401910113",
+                "espn:401937100",
+                "espn:401937116"
+              ],
+              "current_season_games": 5,
+              "last_result": {
+                "away_team_name": "Minnesota Timberwolves",
+                "captured_at": "2026-12-16T16:08:54.509847+00:00",
+                "game_id": "espn:401910113",
+                "home_team_name": "Utah Jazz",
+                "key_player_results": [
+                  {
+                    "assists": 7,
+                    "full_name": "LaMelo Ball",
+                    "minutes": 30.0,
+                    "points": 29,
+                    "rebounds": 4,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "assists": 7,
+                    "full_name": "Jaden McDaniels",
+                    "minutes": 39.0,
+                    "points": 21,
+                    "rebounds": 13,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "assists": 5,
+                    "full_name": "Bones Hyland",
+                    "minutes": 25.0,
+                    "points": 20,
+                    "rebounds": 8,
+                    "team_id": 1610612750
+                  },
+                  {
+                    "assists": 2,
+                    "full_name": "Ayo Dosunmu",
+                    "minutes": 36.0,
+                    "points": 18,
+                    "rebounds": 4,
+                    "team_id": 1610612750
+                  }
+                ],
+                "opponent_name": "Utah Jazz",
+                "opponent_score": 115,
+                "opponent_team_id": 1610612762,
+                "played_at": "2026-12-15T02:00:00+00:00",
+                "result_id": "dbc69a15ef4e4e6523cc73bab279d1a0b296daf2b44090d86769bf40fde0a444",
+                "source_payload_sha256": "ba4bce9d78ee9cbeb024a7308a86150bb97e32c5a279771a61d6fdd70dd6f417",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910113",
+                "team_score": 119,
+                "team_side": "away",
+                "won": true
+              },
+              "previous_last10": {
+                "first_game_date": "2026-04-23T21:30:00",
+                "game_ids": [
+                  "0042500163",
+                  "0042500164",
+                  "0042500165",
+                  "0042500166",
+                  "0042500231",
+                  "0042500232",
+                  "0042500233",
+                  "0042500234",
+                  "0042500235",
+                  "0042500236"
+                ],
+                "games": 10,
+                "last_game_date": "2026-05-15T21:30:00",
+                "point_margin_per_game": -6.4,
+                "points_against_per_game": 113.9,
+                "points_for_per_game": 107.5,
+                "rebounds_per_game": 45.4,
+                "status": "available",
+                "three_pct": 0.3300653594771242,
+                "turnovers_per_game": 13.3,
+                "win_rate": 0.5
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [
+                  "0042500161",
+                  "0042500162",
+                  "0042500163",
+                  "0042500164",
+                  "0042500165",
+                  "0042500166",
+                  "0042500231",
+                  "0042500232",
+                  "0042500233",
+                  "0042500234",
+                  "0042500235",
+                  "0042500236"
+                ],
+                "last_observed_round": 2,
+                "observed_games": 12,
+                "observed_losses": 6,
+                "observed_wins": 6,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "available"
+              },
+              "previous_season_games": 94,
+              "recent_games": [
+                {
+                  "away_team_name": "Minnesota Timberwolves",
+                  "captured_at": "2026-12-16T16:08:54.509847+00:00",
+                  "game_id": "espn:401910113",
+                  "home_team_name": "Utah Jazz",
+                  "key_player_results": [
+                    {
+                      "assists": 7,
+                      "full_name": "LaMelo Ball",
+                      "minutes": 30.0,
+                      "points": 29,
+                      "rebounds": 4,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 7,
+                      "full_name": "Jaden McDaniels",
+                      "minutes": 39.0,
+                      "points": 21,
+                      "rebounds": 13,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 5,
+                      "full_name": "Bones Hyland",
+                      "minutes": 25.0,
+                      "points": 20,
+                      "rebounds": 8,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Ayo Dosunmu",
+                      "minutes": 36.0,
+                      "points": 18,
+                      "rebounds": 4,
+                      "team_id": 1610612750
+                    }
+                  ],
+                  "opponent_name": "Utah Jazz",
+                  "opponent_score": 115,
+                  "opponent_team_id": 1610612762,
+                  "played_at": "2026-12-15T02:00:00+00:00",
+                  "result_id": "dbc69a15ef4e4e6523cc73bab279d1a0b296daf2b44090d86769bf40fde0a444",
+                  "source_payload_sha256": "ba4bce9d78ee9cbeb024a7308a86150bb97e32c5a279771a61d6fdd70dd6f417",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910113",
+                  "team_score": 119,
+                  "team_side": "away",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Minnesota Timberwolves",
+                  "captured_at": "2026-12-16T16:08:54.446282+00:00",
+                  "game_id": "espn:401910095",
+                  "home_team_name": "Phoenix Suns",
+                  "key_player_results": [
+                    {
+                      "assists": 6,
+                      "full_name": "Bones Hyland",
+                      "minutes": 34.0,
+                      "points": 28,
+                      "rebounds": 5,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Jonathan Kuminga",
+                      "minutes": 35.0,
+                      "points": 25,
+                      "rebounds": 6,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Zyon Pullin",
+                      "minutes": 25.0,
+                      "points": 25,
+                      "rebounds": 1,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 8,
+                      "full_name": "Ayo Dosunmu",
+                      "minutes": 36.0,
+                      "points": 23,
+                      "rebounds": 2,
+                      "team_id": 1610612750
+                    }
+                  ],
+                  "opponent_name": "Phoenix Suns",
+                  "opponent_score": 119,
+                  "opponent_team_id": 1610612756,
+                  "played_at": "2026-12-13T02:00:00+00:00",
+                  "result_id": "cca809cea16c02d1dcda8e9acdad153b3817b20f800869f44bddf9e24eff9908",
+                  "source_payload_sha256": "475929e51bc014dc5e9b740a807ab36c6d9f2c2f8f5202b6d168f3d997cbe6a9",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910095",
+                  "team_score": 131,
+                  "team_side": "away",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Minnesota Timberwolves",
+                  "captured_at": "2026-12-16T16:08:54.674163+00:00",
+                  "game_id": "espn:401937116",
+                  "home_team_name": "Sacramento Kings",
+                  "key_player_results": [
+                    {
+                      "assists": 2,
+                      "full_name": "Ayo Dosunmu",
+                      "minutes": 35.0,
+                      "points": 21,
+                      "rebounds": 5,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 1,
+                      "full_name": "Bones Hyland",
+                      "minutes": 25.0,
+                      "points": 21,
+                      "rebounds": 3,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Terrence Shannon Jr.",
+                      "minutes": 24.0,
+                      "points": 13,
+                      "rebounds": 0,
+                      "team_id": 1610612750
+                    },
+                    {
+                      "assists": 1,
+                      "full_name": "Zyon Pullin",
+                      "minutes": 17.0,
+                      "points": 12,
+                      "rebounds": 3,
+                      "team_id": 1610612750
+                    }
+                  ],
+                  "opponent_name": "Sacramento Kings",
+                  "opponent_score": 109,
+                  "opponent_team_id": 1610612758,
+                  "played_at": "2026-12-11T03:00:00+00:00",
+                  "result_id": "b30fea3d25f28cfea3edfe8d615a3833797c3981bb2cad0ecc817fe025dd0c38",
+                  "source_payload_sha256": "6d9007a211bb10d4f89a850eeb72ac5627631ecdd5689c8c9d1ccf2bc7685fbf",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937116",
+                  "team_score": 106,
+                  "team_side": "away",
+                  "won": false
+                }
+              ],
+              "regular_season_game_number": null,
+              "team_id": 1610612750
+            }
+          }
+        },
+        "technical": {
+          "cutoff": "2026-12-16T16:24:53.188278+00:00",
+          "fact_context_cutoff": "2026-12-16T16:24:53.188278+00:00",
+          "source_label": "开发期赛前预测快照"
+        },
+        "tipoff": "2026-12-17T02:30:00+00:00",
+        "player_display_names": [
+          {
+            "canonical_name_en": "LaMelo Ball",
+            "display_name_zh": "拉梅洛·鲍尔"
+          },
+          {
+            "canonical_name_en": "Joan Beringer",
+            "display_name_zh": "琼·贝林格"
+          },
+          {
+            "canonical_name_en": "Johni Broome",
+            "display_name_zh": "约翰尼·布鲁姆"
+          },
+          {
+            "canonical_name_en": "Jaylen Clark",
+            "display_name_zh": "杰伦·克拉克"
+          },
+          {
+            "canonical_name_en": "Donte DiVincenzo",
+            "display_name_zh": "唐特·迪文琴佐"
+          },
+          {
+            "canonical_name_en": "Ayo Dosunmu",
+            "display_name_zh": "阿约·多孙穆"
+          },
+          {
+            "canonical_name_en": "Anthony Edwards",
+            "display_name_zh": "安东尼·爱德华兹"
+          },
+          {
+            "canonical_name_en": "Isaiah Evans",
+            "display_name_zh": "以赛亚·埃文斯"
+          },
+          {
+            "canonical_name_en": "Rudy Gobert",
+            "display_name_zh": "鲁迪·戈贝尔"
+          },
+          {
+            "canonical_name_en": "Bones Hyland",
+            "display_name_zh": "博恩斯·海兰德"
+          },
+          {
+            "canonical_name_en": "Jonathan Kuminga",
+            "display_name_zh": "乔纳森·库明加"
+          },
+          {
+            "canonical_name_en": "Trey Lyles",
+            "display_name_zh": "特雷·莱尔斯"
+          },
+          {
+            "canonical_name_en": "Jaden McDaniels",
+            "display_name_zh": "杰登·麦克丹尼尔斯"
+          },
+          {
+            "canonical_name_en": "Zyon Pullin",
+            "display_name_zh": "锡安·普林"
+          },
+          {
+            "canonical_name_en": "Terrence Shannon Jr.",
+            "display_name_zh": "特伦斯·香农二世"
+          },
+          {
+            "canonical_name_en": "Cody Williams",
+            "display_name_zh": "科迪·威廉姆斯"
+          },
+          {
+            "canonical_name_en": "Rocco Zikarsky",
+            "display_name_zh": "罗科·齐卡尔斯基"
+          },
+          {
+            "canonical_name_en": "Cameron Carr",
+            "display_name_zh": "卡梅伦·卡尔"
+          },
+          {
+            "canonical_name_en": "Carson Cooper",
+            "display_name_zh": "卡森·库珀"
+          },
+          {
+            "canonical_name_en": "Luka Doncic",
+            "display_name_zh": "卢卡·东契奇"
+          },
+          {
+            "canonical_name_en": "Quentin Grimes",
+            "display_name_zh": "昆汀·格莱姆斯"
+          },
+          {
+            "canonical_name_en": "Jaden Hardy",
+            "display_name_zh": "杰登·哈迪"
+          },
+          {
+            "canonical_name_en": "Bronny James",
+            "display_name_zh": "布朗尼·詹姆斯"
+          },
+          {
+            "canonical_name_en": "Arthur Kaluma",
+            "display_name_zh": "阿瑟·卡卢马"
+          },
+          {
+            "canonical_name_en": "Walker Kessler",
+            "display_name_zh": "沃克·凯斯勒"
+          },
+          {
+            "canonical_name_en": "Jake LaRavia",
+            "display_name_zh": "杰克·拉拉维亚"
+          },
+          {
+            "canonical_name_en": "Kevon Looney",
+            "display_name_zh": "凯文·卢尼"
+          },
+          {
+            "canonical_name_en": "Sandro Mamukelashvili",
+            "display_name_zh": "桑德罗·马穆克拉什维利"
+          },
+          {
+            "canonical_name_en": "Chris Manon",
+            "display_name_zh": "克里斯·马农"
+          },
+          {
+            "canonical_name_en": "AK Okereke",
+            "display_name_zh": "AK·奥克雷克"
+          },
+          {
+            "canonical_name_en": "Austin Reaves",
+            "display_name_zh": "奥斯汀·里夫斯"
+          },
+          {
+            "canonical_name_en": "Collin Sexton",
+            "display_name_zh": "科林·塞克斯顿"
+          },
+          {
+            "canonical_name_en": "Adou Thiero",
+            "display_name_zh": "阿杜·蒂耶罗"
+          },
+          {
+            "canonical_name_en": "Matisse Thybulle",
+            "display_name_zh": "马蒂斯·赛布尔"
+          },
+          {
+            "canonical_name_en": "Jarred Vanderbilt",
+            "display_name_zh": "贾里德·范德比尔特"
+          },
+          {
+            "canonical_name_en": "Ziaire Williams",
+            "display_name_zh": "齐亚伊尔·威廉姆斯"
+          }
+        ]
+      },
+      "judgment": {
+        "analysis_article": "森林狼主场迎战湖人，但这场比赛的看点被伤病名单改写了大半。爱德华兹确认缺阵，迪文琴佐同样打不了，森林狼的进攻发起和侧翼深度同时被削；湖人那边东契奇因小腿挫伤出战成疑，即便上场也未必是满血版本。两边都少了最稳的那张牌，比赛反而更考验第二持球点的成色。\n\n我最想看的是拉梅洛·鲍尔怎么扛起森林狼的进攻。上一场客场赢爵士，他30分钟拿了29分7助攻，挡拆后的急停跳投和突破分球都在线（该数据为2026-27赛季已核实比赛样本）。但湖人外线有里夫斯和格莱姆斯轮番贴防，内线还有凯斯勒蹲坑护框——鲍尔叫掩护后如果往里走，凯斯勒的协防会逼他提前出球；如果选择外弹投篮，格莱姆斯的追防不会给他太多空位。森林狼需要麦克丹尼尔斯在弱侧提供第二层威胁，他上一场39分钟拿21分13篮板7助攻，攻防两端都是球队最稳的支点。\n\n湖人这边，里夫斯上一场对鹈鹕31分10助攻，在东契奇状态未定的情况下，他仍是湖人最可靠的主控选择。他的挡拆节奏不快，但很会利用掩护后的缝隙——凯斯勒提上做墙，里夫斯要么自己中距离急停，要么把球吊给顺下的凯斯勒。森林狼的戈贝尔护框能力还在，但凯斯勒上一场34分钟10分10篮板，前场篮板和二次进攻能给湖人续上回合。格莱姆斯上一场40分钟拿19分8篮板5助攻，他的无球跑动和接球投是湖人拉开空间的关键。\n\n我选湖人赢球，让3.5分也站湖人这边。理由不在天赋对比，而在第二持球点的可靠性：里夫斯和格莱姆斯过去两场在没有东契奇的情况下已经跑顺了配合，而森林狼除了鲍尔之外，海兰德和道苏姆更多是终结型后卫，组织串联的稳定性差一档。比赛大概率会打得快——两队本赛季已核实的比赛里得分都在116分上下，转换回合不会少。但到了第四节最后五分钟，湖人有人能稳稳把球运到前场、叫挡拆、找到错位，森林狼则可能陷入鲍尔被夹击后其他人处理球的窘境。\n\n总分我偏大224.5。两边都缺了最好的外线防守人之一（迪文琴佐和可能缺阵的东契奇在防守端各有短板），比赛节奏又偏快，回合数不会低。但这条判断的把握不如让分——如果湖人外线手感冰凉、森林狼靠戈贝尔的护框把比赛拖进阵地战，小分也有可能。\n\n真正能让我改主意的是东契奇。如果他赛前决定出战且状态正常，湖人的半场进攻会多一个无解的错位点，赢球把握会更大；反过来，如果鲍尔和麦克丹尼尔斯把森林狼的进攻撑到117分以上，而湖人外线集体失准，森林狼主场偷走胜利也不意外。开球前先看东契奇穿不穿球衣，再看鲍尔面对夹击时出球有多快。",
+        "analysis_article_evidence_ids": [
+          "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+          "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+          "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+          "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+          "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+        ],
+        "confidence": "medium",
+        "core_question": "With Anthony Edwards out and Luka Doncic's status uncertain, which team's secondary creation is more reliable in a likely high-scoring game?",
+        "final_prediction": {
+          "evidence_ids": [
+            "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+            "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+            "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+            "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+            "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+          ],
+          "expected_margin": 2.0,
+          "expected_total": 226.5,
+          "win_probability": 0.54,
+          "winner_side": "away"
+        },
+        "game_script": "A fast, guard-driven game: Minnesota pushes pace behind Ball and Dosunmu while the Lakers run through Reaves (and Doncic if available) with Kessler protecting the rim. Both teams have been scoring around 117 ppg, so this should stay high-scoring with multiple lead changes. In a close fourth quarter, the Lakers' more proven closing options and Minnesota's thin wing rotation without Edwards and DiVincenzo should give Los Angeles the final-possession edge.",
+        "key_matchup_variables": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7"
+            ],
+            "statement": "LaMelo Ball vs Lakers' Reaves/Grimes backcourt and pick-and-roll coverage：With Edwards out, Ball is Minnesota's primary engine and shot creator; the Lakers' guards must slow his pull-up shooting and passing. Ball can keep Minnesota competitive, but without a reliable secondary star he faces heavy on-ball pressure that limits late-game efficiency."
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "statement": "Austin Reaves vs Jaden McDaniels' wing defense：If Doncic sits, Reaves is the Lakers' main creator (31 points and double-digit assists Monday); McDaniels is Minnesota's best perimeter defender. McDaniels can make Reaves work for his offense, but Reaves' craft and the Lakers' spacing provide a dependable late-game option."
+          }
+        ],
+        "model_risk": "如果If Luka Doncic plays at near-full capacity, the Lakers gain their primary half-court creator and the away lean strengthens.，则Raise the Lakers' win probability and widen the expected margin.；如果If Doncic sits and Ball/McDaniels sustain Minnesota's ~117-ppg home scoring, Minnesota becomes the more likely winner.，则Flip the winner to home.",
+        "player_analysis": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "LaMelo Ball",
+            "statement": "爱德华兹缺阵后森林狼唯一的顶级持球创造点，上一场30分钟29分7助攻。湖人会对他上夹击，他的出球速度和投篮选择决定森林狼进攻上限。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "Jaden McDaniels",
+            "statement": "森林狼侧翼攻防核心，上一场39分钟21分13篮板7助攻。他既要承担对里夫斯的主防任务，又要在鲍尔被夹击时提供第二层持球威胁。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b"
+            ],
+            "player_name": "Rudy Gobert",
+            "statement": "森林狼护框和篮板锚点，对位凯斯勒。他的蹲坑防守能限制湖人突破，但也会被里夫斯的中距离和凯斯勒的前场篮板考验。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "Ayo Dosunmu",
+            "statement": "上一场36分钟18分4篮板2助攻，是森林狼后场重要的无球终结点和转换推进器。爱德华兹缺阵后他的持球比重可能增加。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "Bones Hyland",
+            "statement": "上一场25分钟20分8篮板5助攻，替补席上的即时得分点。森林狼需要他在鲍尔休息时维持进攻火力。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "Austin Reaves",
+            "statement": "湖人后场的主要持球点，上一场31分10助攻。面对麦克丹尼尔斯的侧翼防守，他的挡拆中距离和吊球选择是湖人半场进攻的晴雨表。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "Quentin Grimes",
+            "statement": "上一场40分钟19分8篮板5助攻，湖人外线主要得分点和第二持球人。他的无球跑动和接球投为里夫斯拉开空间。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "Walker Kessler",
+            "statement": "湖人内线防守锚点，上一场34分钟10分10篮板。他对位戈贝尔时的护框和篮板保护，以及挡拆顺下后的终结，是湖人内线对抗的关键。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7"
+            ],
+            "player_name": "Luka Doncic",
+            "statement": "本场出战状态尚未确认。若上场，他的错位单打和挡拆组织会大幅提升湖人半场进攻上限；若缺阵，里夫斯和格莱姆斯需延续上一场配合。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "player_name": "Jake LaRavia",
+            "statement": "湖人锋线重要的空间点和换防资源。他的三分回应和防守弹性影响湖人轮换深度。"
+          }
+        ],
+        "pregame_story": {
+          "classification": "subjective_analysis",
+          "evidence_ids": [
+            "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+            "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+            "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+            "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+            "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+          ],
+          "statement": "爱德华兹缺阵，东契奇出战成疑，两队后场核心的成色将直接决定这场对攻战的走向。",
+          "title": "狼队缺牙迎湖人\n里夫斯独挑大梁"
+        },
+        "roster_analysis": [],
+        "subjective_rationale": "爱德华兹缺阵，东契奇出战成疑，两队后场核心的成色将直接决定这场对攻战的走向。",
+        "supporting_evidence": [],
+        "uncertainty": [],
+        "unresolved_uncertainty": [],
+        "watch_themes": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+              "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "statement": "爱德华兹缺阵后，鲍尔是森林狼唯一稳定的持球创造点。湖人用里夫斯/格莱姆斯贴防、凯斯勒协防逼他出球，鲍尔能否在夹击到来前找到弱侧队友，决定森林狼进攻会不会断电。",
+            "title": "鲍尔破夹击"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+              "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "statement": "东契奇出战成疑，里夫斯大概率继续主控。他上一场贡献31分并送出多次助攻，但面对麦克丹尼尔斯的侧翼防守和戈贝尔的护框，挡拆后的中距离和吊球选择会直接影响湖人半场进攻效率。",
+            "title": "里夫斯主控成色"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+              "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+              "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+              "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+              "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+            ],
+            "statement": "小腿挫伤让东契奇出战成疑。他若上场，湖人半场进攻多一个错位强点，赢球把握和让分覆盖概率都会提升；若缺阵，湖人需要里夫斯和格莱姆斯延续上一场的配合。",
+            "title": "东契奇赛前决定"
+          }
+        ],
+        "winner_lean": "away"
+      },
+      "public_market_reference": {
+        "away_moneyline": 130.0,
+        "away_spread": 3.5,
+        "captured_at": "2026-12-16T16:29:24.677290+00:00",
+        "eligible_prediction_input": false,
+        "expected_home_margin": 3.5,
+        "game_identity": {
+          "away_team": "Los Angeles Lakers",
+          "away_team_id": 1610612747,
+          "game_id": "espn:401910129",
+          "game_type": "regular_season",
+          "home_team": "Minnesota Timberwolves",
+          "home_team_id": 1610612750,
+          "registered_game": true,
+          "scheduled_tipoff": "2026-12-17T02:30Z"
+        },
+        "home_moneyline": -155.0,
+        "home_spread": -3.5,
+        "observed_at": "2026-12-16T16:29:24.677290+00:00",
+        "published_at": null,
+        "source_tier": 1,
+        "source_title": "Draft Kings current odds",
+        "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910129/competitions/401910129/odds",
+        "sportsbook": "Draft Kings",
+        "status": "available",
+        "time_semantics": "observed current sportsbook quote; publication time unknown",
+        "total": 224.5,
+        "usage": "qualified_market_for_ai_review"
+      },
+      "published_at": "2026-12-16T16:30:57.672464+00:00",
+      "schedule_revision": 1,
+      "sources": [
+        {
+          "captured_at": "2026-12-16T16:18:47.263787+00:00",
+          "id": "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+          "published_at": null,
+          "title": "Los Angeles Lakers vs. Minnesota Timberwolves Live Score and Stats - December 16, 2026 Gametracker - CBS Sports Close Menu All Sports Menu SportsSoccer CoinsStacked Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast Northeast CBS Eye CBS Logo PlayMonitorUnfilled SportsNcaafb SportsSoccer PlayMonitorUnfilled LogoFantasyF DollarSignCircleUnfilled Northeast ArrowForward Close Menu User Menu ArrowForward LogoFantasyF Close LogoParamountPlus",
+          "url": "https://www.cbssports.com/nba/gametracker/NBA_20261216_LAL@MIN/"
+        },
+        {
+          "captured_at": "2026-12-16T16:18:15.118835+00:00",
+          "id": "74da7401d579a76d94c3fc87e19f0ea1649fbda53c0c13010012b4af0d5bebd2",
+          "published_at": "2026-12-13T23:58:48+00:00",
+          "title": "Ziaire Williams Makes Lakers’ Championship Expectations Clear Share on Facebook Share on X Share on X Share on Facebook Share on X",
+          "url": "https://www.si.com/nba/lakers/onsi/ziaire-williams-makes-lakers-championship-expectations-clear"
+        },
+        {
+          "captured_at": "2026-12-16T16:18:15.118835+00:00",
+          "id": "5ad7bbb8f09628b0d0399040f79693b191490c0800aed5a0a40702d4f7a102a2",
+          "published_at": "2026-12-13T23:58:48+00:00",
+          "title": "Ziaire Williams Makes Lakers’ Championship Expectations Clear Share on Facebook Share on X Share on X Share on Facebook Share on X",
+          "url": "https://www.si.com/nba/lakers/onsi/ziaire-williams-makes-lakers-championship-expectations-clear"
+        },
+        {
+          "captured_at": "2026-12-16T16:18:15.118835+00:00",
+          "id": "9d872e1514268d45fb0129f34d6d6a42650096ebcd181e33f479f0a2341c0b53",
+          "published_at": "2026-12-13T23:58:48+00:00",
+          "title": "Ziaire Williams Makes Lakers’ Championship Expectations Clear Share on Facebook Share on X Share on X Share on Facebook Share on X",
+          "url": "https://www.si.com/nba/lakers/onsi/ziaire-williams-makes-lakers-championship-expectations-clear"
+        },
+        {
+          "captured_at": "2026-12-16T16:29:24.677290+00:00",
+          "id": "64db2239be6226037b3b0fb2ff4f06aaf816905502001c4ef838f29ba1d2fd00",
+          "published_at": null,
+          "source_type": "qualified_market_snapshot",
+          "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910129/competitions/401910129/odds"
+        }
+      ],
+      "stage": "EARLY_PREVIEW",
+      "version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+      "payload_sha256": "528c501f56f79689a3b72cc71f0298e6b0ba2607d26e17059fd097b64d49e541",
+      "analyst_context": {
+        "objective_evidence": [
+          {
+            "id": "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612747,
+              "temporal_scope": "current_pregame",
+              "quote": "Austin Reaves / Quentin Grimes"
+            }
+          },
+          {
+            "id": "74da7401d579a76d94c3fc87e19f0ea1649fbda53c0c13010012b4af0d5bebd2",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612750,
+              "temporal_scope": "current_pregame",
+              "quote": "LaMelo Ball"
+            }
+          },
+          {
+            "id": "5ad7bbb8f09628b0d0399040f79693b191490c0800aed5a0a40702d4f7a102a2",
+            "section": "web_context",
+            "value": {
+              "claim_type": "season_background",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612747,
+              "temporal_scope": "current_season_background",
+              "quote": "Austin Reaves / Luka Doncic"
+            }
+          },
+          {
+            "id": "9d872e1514268d45fb0129f34d6d6a42650096ebcd181e33f479f0a2341c0b53",
+            "section": "web_context",
+            "value": {
+              "claim_type": "season_background",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612747,
+              "temporal_scope": "current_season_background",
+              "quote": "Ziaire Williams"
+            }
+          },
+          {
+            "id": "64db2239be6226037b3b0fb2ff4f06aaf816905502001c4ef838f29ba1d2fd00",
+            "section": "web_context",
+            "value": {
+              "claim_type": "market_reference",
+              "eligible_for_fact": true,
+              "quote": ""
+            }
+          }
+        ]
+      }
+    },
+    "public_contract": "courtvision-public-v1"
+  },
+  "postgame": {
+    "status": "unavailable",
+    "postgame": null
+  },
+  "market": {
+    "game_id": "espn:401910129",
+    "status": "available",
+    "public_market_reference": {
+      "away_moneyline": 130.0,
+      "away_spread": 3.5,
+      "captured_at": "2026-12-16T16:29:24.677290+00:00",
+      "eligible_prediction_input": false,
+      "expected_home_margin": 3.5,
+      "game_identity": {
+        "away_team": "Los Angeles Lakers",
+        "away_team_id": 1610612747,
+        "game_id": "espn:401910129",
+        "game_type": "regular_season",
+        "home_team": "Minnesota Timberwolves",
+        "home_team_id": 1610612750,
+        "registered_game": true,
+        "scheduled_tipoff": "2026-12-17T02:30Z"
+      },
+      "home_moneyline": -155.0,
+      "home_spread": -3.5,
+      "observed_at": "2026-12-16T16:29:24.677290+00:00",
+      "published_at": null,
+      "source_tier": 1,
+      "source_title": "Draft Kings current odds",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910129/competitions/401910129/odds",
+      "sportsbook": "Draft Kings",
+      "status": "available",
+      "time_semantics": "observed current sportsbook quote; publication time unknown",
+      "total": 224.5,
+      "usage": "qualified_market_for_ai_review"
+    },
+    "refreshing": false
+  },
+  "publication": {
+    "exported_at": "2026-12-17T10:35:16.319540+00:00",
+    "source_prediction_version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+    "source_prediction_payload_sha256": "528c501f56f79689a3b72cc71f0298e6b0ba2607d26e17059fd097b64d49e541",
+    "mode": "saved-read-only-projection"
+  },
+  "public_sha256": "3fed1ce9ae60669470eff697066c542f85c44bb4f3310a89fee4b11ca5d9ea10"
+}

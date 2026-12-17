@@ -43,7 +43,6 @@ def build(output):
             text += '\n/* Public read-only release, no internal diagnostics. */\n.technical-details{display:none}\n'
         (out / name).write_text(text, encoding='utf-8')
     shutil.copy2(ROOT / 'web/static-data.js', out / 'static-data.js')
-    shutil.copy2(ROOT / 'v2/frontend/static/release-point.png', out / 'release-point.png')
     index = out / 'index.html'
     html = index.read_text(encoding='utf-8')
     for asset in list(out.glob('*.js')) + list(out.glob('*.css')):

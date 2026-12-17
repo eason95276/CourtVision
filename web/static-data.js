@@ -88,6 +88,24 @@
     let prediction = old.prediction || {status:fact.report_selected && !['failed','preview_failed'].includes(fact.report_generation_status)?'pending':'unavailable',
       game_id:fact.id,version_id:null,version:null,state_revision:0};
     const frozenTip = prediction.version?.game_identity?.scheduled_tipoff || old.game?.tipoff;
+    // Keep the frozen schedule for a verified archived draft. This exception
+    // applies only to the recorded final game, never an upcoming reschedule.
+    const entry = old.game?.archive_entry;
+    if (entry?.kind === 'pregame_draft' && entry.observed_tipoff &&
+        old.game.id === fact.id && fact.id === 'espn:' + entry.provider_event_id &&
+        prediction.version?.stage === 'EARLY_PREVIEW' && entry.version_id === prediction.version_id &&
+        prediction.version_id === prediction.version.version_id &&
+        old.game.status === 'final' && fact.status === 'final' &&
+        ['home','away'].every(side => fact[side].id === old.game[side].id &&
+          Number.isFinite(fact[side].score) && fact[side].score === old.game[side].score) &&
+        Date.parse(fact.tipoff) === Date.parse(entry.observed_tipoff) &&
+        Date.parse(frozenTip) === Date.parse(old.game.tipoff) &&
+        Date.parse(fact.tipoff) > Date.parse(frozenTip) &&
+        Date.parse(fact.tipoff) - Date.parse(frozenTip) <= 1800000 &&
+        Date.parse(entry.first_play) >= Date.parse(fact.tipoff) &&
+        Date.parse(entry.first_play) - Date.parse(fact.tipoff) < 60000) {
+      fact = {...fact,tipoff:frozenTip};
+    }
     if (old.game && (Date.parse(frozenTip) !== Date.parse(fact.tipoff) ||
         old.game.home.id !== fact.home.id || old.game.away.id !== fact.away.id)) {
       return { ...withFacts(null, fact), prediction: {status:'schedule_changed',game_id:fact.id,version_id:null,version:null} };

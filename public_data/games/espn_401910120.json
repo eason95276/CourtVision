@@ -1,0 +1,1904 @@
+{
+  "contract_version": "courtvision-public-v1",
+  "game": {
+    "away": {
+      "abbreviation": "GS",
+      "accent": "#1D428A",
+      "espn_team_id": "9",
+      "id": 1610612744,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "name": "Golden State Warriors",
+      "name_zh": "勇士",
+      "score": 106
+    },
+    "game_type": "regular_season",
+    "home": {
+      "abbreviation": "IND",
+      "accent": "#FDBB30",
+      "espn_team_id": "11",
+      "id": 1610612754,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "name": "Indiana Pacers",
+      "name_zh": "步行者",
+      "score": 129
+    },
+    "id": "espn:401910120",
+    "neutral_site": false,
+    "registered_game": true,
+    "schedule_revision": 1,
+    "season": 2027,
+    "season_start": 2026,
+    "source": {
+      "schedule_captured_at": "2026-12-16T16:05:36.222154+00:00"
+    },
+    "status": "final",
+    "tipoff": "2026-12-17T00:00:00+00:00",
+    "venue": "Gainbridge Fieldhouse",
+    "postgame": null,
+    "technical": {
+      "cutoff": "2026-12-16T16:31:19.612107+00:00",
+      "source_label": "赛前初稿 · 赛后收录"
+    },
+    "missing": [],
+    "roster_context": {
+      "teams": {}
+    },
+    "homepage_visible": true,
+    "archive_entry": {
+      "kind": "pregame_draft",
+      "version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+      "provider_event_id": "401910120"
+    }
+  },
+  "prediction": {
+    "status": "locked",
+    "game_id": "espn:401910120",
+    "version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+    "state_revision": 4,
+    "locked_at": "2026-12-17T09:54:46.886360+00:00",
+    "schedule_revision": 1,
+    "version": {
+      "analysis_contract_version": "two-stage-forecast-v1",
+      "base_input_hash": "bc90e3e00a0875ed2140cef16e0156afe7d9d6e11ac02aceaa94935b5c429e67",
+      "editorial_material": [
+        {
+          "pregame_plan": {
+            "key_matchup": "库里对哈利伯顿的持球与投射，以及Siakam/Zubac对Lendeborg/Draymond的前场对位。",
+            "lineups": [
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Kelly Oubre Jr.",
+                  "T.J. McConnell",
+                  "Ben Sheppard",
+                  "Obi Toppin",
+                  "Jarace Walker"
+                ],
+                "evidence_ids": [
+                  "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+                  "b5b100aa401c6d7733dc3f9240a007a102ab63c35a7b60d5cb6e46d084d75ff4",
+                  "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762"
+                ],
+                "players": [
+                  "Tyrese Haliburton",
+                  "Andrew Nembhard",
+                  "Aaron Nesmith",
+                  "Pascal Siakam",
+                  "Ivica Zubac"
+                ],
+                "rationale": "来源点名前场Siakam/Zubac与库里-哈利伯顿对位；哈利伯顿为主控，Nesmith/Nembhard是近期主要后场与侧翼。",
+                "side": "home"
+              },
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Moses Moody",
+                  "De'Anthony Melton",
+                  "Charles Bassey",
+                  "Kristaps Porzingis",
+                  "Gary Payton II"
+                ],
+                "evidence_ids": [
+                  "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+                  "b5b100aa401c6d7733dc3f9240a007a102ab63c35a7b60d5cb6e46d084d75ff4",
+                  "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f"
+                ],
+                "players": [
+                  "Stephen Curry",
+                  "Brandin Podziemski",
+                  "Jimmy Butler III",
+                  "Yaxel Lendeborg",
+                  "Draymond Green"
+                ],
+                "rationale": "来源点名前场Lendeborg/Draymond；库里领衔后场，Podziemski与Butler为预期首发，Moody/Melton为主要轮换。",
+                "side": "away"
+              }
+            ],
+            "player_usage": [
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "3d5704b29f4b55511396d95c65a0c9da0cfcc70ff49fc3b70d38c075b00bcb6c",
+                  "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+                  "f846ae64273132baaedda040202501dd72638108a327eb92d78f3a66b7a81f55"
+                ],
+                "minutes_max": 32,
+                "minutes_min": 24,
+                "player_name": "Tyrese Haliburton",
+                "rationale": "跟腱伤后近期已有出场记录，但本场实际负荷上限未确认。",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+                  "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762"
+                ],
+                "minutes_max": 36,
+                "minutes_min": 30,
+                "player_name": "Stephen Curry",
+                "rationale": "近期27至33分钟且无确认限时，预计承担常规主攻负荷。",
+                "side": "away"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+                  "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603"
+                ],
+                "minutes_max": 34,
+                "minutes_min": 26,
+                "player_name": "Ivica Zubac",
+                "rationale": "近期24至36分钟，是内线篮板与护框核心。",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+                  "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603"
+                ],
+                "minutes_max": 36,
+                "minutes_min": 28,
+                "player_name": "Yaxel Lendeborg",
+                "rationale": "近期33至36分钟，是前场两端的关键首发。",
+                "side": "away"
+              }
+            ],
+            "uncertainty": [
+              "双方完整首发未获官方确认，只有来源预测的前场对位。",
+              "哈利伯顿实际比赛负荷仍未确认。",
+              "勇士内线轮换Porzingis、Horford、Bassey的使用方式未知。",
+              "步行者侧翼首发在Nesmith与Oubre之间未确认。"
+            ]
+          }
+        }
+      ],
+      "game_id": "espn:401910120",
+      "game_identity": {
+        "away_team_id": 1610612744,
+        "game_id": "espn:401910120",
+        "home_team_id": 1610612754,
+        "scheduled_tipoff": "2026-12-17T00:00:00+00:00"
+      },
+      "generated_at": "2026-12-16T16:31:24.433406+00:00",
+      "input_cutoff_at": "2026-12-16T16:31:19.612107+00:00",
+      "input_snapshot": {
+        "away": {
+          "abbreviation": "GS",
+          "accent": "#1D428A",
+          "espn_team_id": "9",
+          "id": 1610612744,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+          "name": "Golden State Warriors",
+          "name_zh": "勇士"
+        },
+        "home": {
+          "abbreviation": "IND",
+          "accent": "#FDBB30",
+          "espn_team_id": "11",
+          "id": 1610612754,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "name": "Indiana Pacers",
+          "name_zh": "步行者"
+        },
+        "id": "espn:401910120",
+        "matchup_history": {
+          "away_team_id": 1610612744,
+          "context_hash": "2d4b30c95a2dbdee600986e184788e5322129241828559e7775943313a88aa97",
+          "cutoff": "2026-12-16T16:31:07.873999+00:00",
+          "game_id": "espn:401910120",
+          "home_team_id": 1610612754,
+          "matchup_relevance": "medium",
+          "meeting_count": 31,
+          "meetings": [
+            {
+              "away_score": 102,
+              "away_team_id": 1610612744,
+              "game_id": "0022100405",
+              "home_margin": -2,
+              "home_score": 100,
+              "home_team_id": 1610612754,
+              "is_playoffs": false,
+              "played_at": "2021-12-13T19:00:00",
+              "season_start": 2021,
+              "series_key": null,
+              "winner_team_id": 1610612744
+            },
+            {
+              "away_score": 121,
+              "away_team_id": 1610612754,
+              "game_id": "0022100683",
+              "home_margin": -4,
+              "home_score": 117,
+              "home_team_id": 1610612744,
+              "is_playoffs": false,
+              "played_at": "2022-01-20T22:00:00",
+              "season_start": 2021,
+              "series_key": null,
+              "winner_team_id": 1610612754
+            },
+            {
+              "away_score": 112,
+              "away_team_id": 1610612754,
+              "game_id": "0022200359",
+              "home_margin": -8,
+              "home_score": 104,
+              "home_team_id": 1610612744,
+              "is_playoffs": false,
+              "played_at": "2022-12-05T22:00:00",
+              "season_start": 2022,
+              "series_key": null,
+              "winner_team_id": 1610612754
+            },
+            {
+              "away_score": 119,
+              "away_team_id": 1610612744,
+              "game_id": "0022200415",
+              "home_margin": 6,
+              "home_score": 125,
+              "home_team_id": 1610612754,
+              "is_playoffs": false,
+              "played_at": "2022-12-14T19:00:00",
+              "season_start": 2022,
+              "series_key": null,
+              "winner_team_id": 1610612754
+            },
+            {
+              "away_score": 131,
+              "away_team_id": 1610612744,
+              "game_id": "0022300733",
+              "home_margin": -22,
+              "home_score": 109,
+              "home_team_id": 1610612754,
+              "is_playoffs": false,
+              "played_at": "2024-02-08T19:00:00",
+              "season_start": 2023,
+              "series_key": null,
+              "winner_team_id": 1610612744
+            },
+            {
+              "away_score": 123,
+              "away_team_id": 1610612754,
+              "game_id": "0022301016",
+              "home_margin": -12,
+              "home_score": 111,
+              "home_team_id": 1610612744,
+              "is_playoffs": false,
+              "played_at": "2024-03-22T22:00:00",
+              "season_start": 2023,
+              "series_key": null,
+              "winner_team_id": 1610612754
+            },
+            {
+              "away_score": 111,
+              "away_team_id": 1610612754,
+              "game_id": "0022400403",
+              "home_margin": -6,
+              "home_score": 105,
+              "home_team_id": 1610612744,
+              "is_playoffs": false,
+              "played_at": "2024-12-23T22:00:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612754
+            },
+            {
+              "away_score": 96,
+              "away_team_id": 1610612744,
+              "game_id": "0022400525",
+              "home_margin": 12,
+              "home_score": 108,
+              "home_team_id": 1610612754,
+              "is_playoffs": false,
+              "played_at": "2025-01-10T19:00:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612754
+            },
+            {
+              "away_score": 109,
+              "away_team_id": 1610612744,
+              "game_id": "0022500144",
+              "home_margin": 5,
+              "home_score": 114,
+              "home_team_id": 1610612754,
+              "is_playoffs": false,
+              "played_at": "2025-11-01T19:00:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612754
+            },
+            {
+              "away_score": 83,
+              "away_team_id": 1610612754,
+              "game_id": "0022500196",
+              "home_margin": 31,
+              "home_score": 114,
+              "home_team_id": 1610612744,
+              "is_playoffs": false,
+              "played_at": "2025-11-09T20:30:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612744
+            }
+          ],
+          "most_recent_meeting": {
+            "away_score": 83,
+            "away_team_id": 1610612754,
+            "game_id": "0022500196",
+            "home_margin": 31,
+            "home_score": 114,
+            "home_team_id": 1610612744,
+            "is_playoffs": false,
+            "played_at": "2025-11-09T20:30:00",
+            "season_start": 2025,
+            "series_key": null,
+            "winner_team_id": 1610612744
+          },
+          "numeric_model_usage": false,
+          "relevance_reasons": [
+            "multiple_recent_regular_season_meetings"
+          ],
+          "series_summary": null,
+          "source_semantics": "local historical games strictly before cutoff; team statistics when available",
+          "status": "available"
+        },
+        "official_injury_report": {
+          "captured_at": "2026-12-16T16:31:06.836982+00:00",
+          "coverage": "complete",
+          "game_id": "espn:401910120",
+          "parser_version": "nba-official-injury-live-v3",
+          "records": [
+            {
+              "captured_at": "2026-12-16T16:31:06.836982+00:00",
+              "game_id": "espn:401910120",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Draymond Green",
+              "reason": "Injury/Illness - Right Shoulder Impingement",
+              "source_published_at": "2026-12-16T16:30:00+00:00",
+              "source_sha256": "4ebb306c5b20ee8ed2a8fe39c95552961d401f245ce4db5cf88848a3dd2ddc45",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_30AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612744
+            },
+            {
+              "captured_at": "2026-12-16T16:31:06.836982+00:00",
+              "game_id": "espn:401910120",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Jimmy Butler III",
+              "reason": "Injury/Illness - Right ACLRepair/ Surgery",
+              "source_published_at": "2026-12-16T16:30:00+00:00",
+              "source_sha256": "4ebb306c5b20ee8ed2a8fe39c95552961d401f245ce4db5cf88848a3dd2ddc45",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_30AM.pdf",
+              "status": "out",
+              "team_id": 1610612744
+            },
+            {
+              "captured_at": "2026-12-16T16:31:06.836982+00:00",
+              "game_id": "espn:401910120",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Kristaps Porzingis",
+              "reason": "Not With Team",
+              "source_published_at": "2026-12-16T16:30:00+00:00",
+              "source_sha256": "4ebb306c5b20ee8ed2a8fe39c95552961d401f245ce4db5cf88848a3dd2ddc45",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_30AM.pdf",
+              "status": "out",
+              "team_id": 1610612744
+            },
+            {
+              "captured_at": "2026-12-16T16:31:06.836982+00:00",
+              "game_id": "espn:401910120",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Moses Moody",
+              "reason": "Injury/Illness - Left Patellar Tendon Repair/Surgery",
+              "source_published_at": "2026-12-16T16:30:00+00:00",
+              "source_sha256": "4ebb306c5b20ee8ed2a8fe39c95552961d401f245ce4db5cf88848a3dd2ddc45",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_30AM.pdf",
+              "status": "out",
+              "team_id": 1610612744
+            },
+            {
+              "captured_at": "2026-12-16T16:31:06.836982+00:00",
+              "game_id": "espn:401910120",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Stephen Curry",
+              "reason": "Injury/Illness - Right Elbow Inflammation/Soreness",
+              "source_published_at": "2026-12-16T16:30:00+00:00",
+              "source_sha256": "4ebb306c5b20ee8ed2a8fe39c95552961d401f245ce4db5cf88848a3dd2ddc45",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_30AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612744
+            },
+            {
+              "captured_at": "2026-12-16T16:31:06.836982+00:00",
+              "game_id": "espn:401910120",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Johnny Furphy",
+              "reason": "Returnto Competition Reconditioning",
+              "source_published_at": "2026-12-16T16:30:00+00:00",
+              "source_sha256": "4ebb306c5b20ee8ed2a8fe39c95552961d401f245ce4db5cf88848a3dd2ddc45",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_30AM.pdf",
+              "status": "out",
+              "team_id": 1610612754
+            }
+          ],
+          "report_date": "2026-12-16",
+          "report_id": "a85804a0409f2ea5c8f38cc71b5820eea5b22c38b2aeef86fed7fbf9295cbc2d",
+          "report_time": "11:30",
+          "source_published_at": "2026-12-16T16:30:00+00:00",
+          "source_sha256": "4ebb306c5b20ee8ed2a8fe39c95552961d401f245ce4db5cf88848a3dd2ddc45",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_30AM.pdf",
+          "status": "published"
+        },
+        "roster_context": {
+          "teams": {
+            "away": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-16T16:05:38.538450+00:00",
+                "players": [
+                  {
+                    "name": "Charles Bassey",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Jimmy Butler III",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "LJ Cryer",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Stephen Curry",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Draymond Green",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Al Horford",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Graham Ike",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Yaxel Lendeborg",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Malevy Leons",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "De'Anthony Melton",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Moses Moody",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Georges Niang",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Gary Payton II",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Brandin Podziemski",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Kristaps Porzingis",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Will Richard",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Gui Santos",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "name": "Brandon Williams",
+                    "player_id": null,
+                    "team_id": 1610612744
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-16T16:05:38.538450+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-16T16:05:38.538450+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "7ccc78010b1660ed6d355da8a87ebdc95a147b12b7f6b7d553aa96447edbb81a",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/gs/golden-state-warriors"
+                },
+                "status": "available",
+                "team_id": 1610612744
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612744
+            },
+            "home": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-16T16:05:40.044068+00:00",
+                "players": [
+                  {
+                    "name": "Kobe Brown",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Johnny Furphy",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Tyrese Haliburton",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Jay Huff",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Quenton Jackson",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "T.J. McConnell",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Larry Nance Jr.",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Andrew Nembhard",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Aaron Nesmith",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Kelly Oubre Jr.",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Ben Sheppard",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Pascal Siakam",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Jalen Slawson",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Braden Smith",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Obi Toppin",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Jarace Walker",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "name": "Ivica Zubac",
+                    "player_id": null,
+                    "team_id": 1610612754
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-16T16:05:40.044068+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-16T16:05:40.044068+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "3424a35adb59010d3e763cddd713463ff9b3946f8b53fb36c44dfd3189058cd5",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/ind/indiana-pacers"
+                },
+                "status": "available",
+                "team_id": 1610612754
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612754
+            }
+          }
+        },
+        "schedule_revision": 1,
+        "season_form": {
+          "competition_scope": "regular_season; previous-season windows retain their original labels",
+          "context_hash": "62dfb22b9de57f85de258ee02c2dd12e076ff6852df128d91f7918fc607e4eb7",
+          "cutoff": "2026-12-16T16:31:07.873999+00:00",
+          "game_id": "espn:401910120",
+          "numeric_model_usage": false,
+          "season_start": 2026,
+          "source": "captured_results_before_cutoff",
+          "status": "available",
+          "teams": {
+            "away": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910110",
+                  "espn:401910093",
+                  "espn:401937114",
+                  "espn:401937106",
+                  "espn:401910075"
+                ],
+                "games": 5,
+                "points_against_per_game": 118.2,
+                "points_for_per_game": 123.4,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910110",
+                  "espn:401910093",
+                  "espn:401937114",
+                  "espn:401937106",
+                  "espn:401910075"
+                ],
+                "games": 5,
+                "points_against_per_game": 118.2,
+                "points_for_per_game": 123.4,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910110",
+                  "espn:401910093",
+                  "espn:401937114",
+                  "espn:401937106",
+                  "espn:401910075"
+                ],
+                "games": 5,
+                "points_against_per_game": 118.2,
+                "points_for_per_game": 123.4,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_season_game_ids": [
+                "espn:401910075",
+                "espn:401910093",
+                "espn:401910110",
+                "espn:401937106",
+                "espn:401937114"
+              ],
+              "current_season_games": 5,
+              "last_result": {
+                "away_team_name": "Golden State Warriors",
+                "captured_at": "2026-12-16T16:08:52.589099+00:00",
+                "game_id": "espn:401910110",
+                "home_team_name": "Memphis Grizzlies",
+                "key_player_results": [
+                  {
+                    "assists": 3,
+                    "full_name": "Stephen Curry",
+                    "minutes": 33.0,
+                    "points": 40,
+                    "rebounds": 4,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "assists": 0,
+                    "full_name": "Brandon Williams",
+                    "minutes": 15.0,
+                    "points": 22,
+                    "rebounds": 1,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "assists": 2,
+                    "full_name": "De'Anthony Melton",
+                    "minutes": 25.0,
+                    "points": 19,
+                    "rebounds": 2,
+                    "team_id": 1610612744
+                  },
+                  {
+                    "assists": 3,
+                    "full_name": "Yaxel Lendeborg",
+                    "minutes": 33.0,
+                    "points": 12,
+                    "rebounds": 8,
+                    "team_id": 1610612744
+                  }
+                ],
+                "opponent_name": "Memphis Grizzlies",
+                "opponent_score": 135,
+                "opponent_team_id": 1610612763,
+                "played_at": "2026-12-15T01:00:00+00:00",
+                "result_id": "0848ca40a080817c32ee0a8ba74236699d0bce240b59fe2cf7c475903bc19b73",
+                "source_payload_sha256": "ae0192f12e15e5543033f1d1959ffe26d6c5846b813415aa8df3189724360582",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910110",
+                "team_score": 129,
+                "team_side": "away",
+                "won": false
+              },
+              "previous_last10": {
+                "first_game_date": "2026-03-29T22:00:00",
+                "game_ids": [
+                  "0022501090",
+                  "0022501113",
+                  "0022501117",
+                  "0022501142",
+                  "0022501154",
+                  "0022501170",
+                  "0022501184",
+                  "0022501199",
+                  "0052500131",
+                  "0052500211"
+                ],
+                "games": 10,
+                "last_game_date": "2026-04-17T22:00:00",
+                "point_margin_per_game": -7.7,
+                "points_against_per_game": 117.3,
+                "points_for_per_game": 109.6,
+                "rebounds_per_game": 39.2,
+                "status": "available",
+                "three_pct": 0.35714285714285715,
+                "turnovers_per_game": 14.9,
+                "win_rate": 0.2
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [],
+                "last_observed_round": null,
+                "observed_games": 0,
+                "observed_losses": null,
+                "observed_wins": null,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "no_local_games"
+              },
+              "previous_season_games": 84,
+              "recent_games": [
+                {
+                  "away_team_name": "Golden State Warriors",
+                  "captured_at": "2026-12-16T16:08:52.589099+00:00",
+                  "game_id": "espn:401910110",
+                  "home_team_name": "Memphis Grizzlies",
+                  "key_player_results": [
+                    {
+                      "assists": 3,
+                      "full_name": "Stephen Curry",
+                      "minutes": 33.0,
+                      "points": 40,
+                      "rebounds": 4,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 0,
+                      "full_name": "Brandon Williams",
+                      "minutes": 15.0,
+                      "points": 22,
+                      "rebounds": 1,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "De'Anthony Melton",
+                      "minutes": 25.0,
+                      "points": 19,
+                      "rebounds": 2,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Yaxel Lendeborg",
+                      "minutes": 33.0,
+                      "points": 12,
+                      "rebounds": 8,
+                      "team_id": 1610612744
+                    }
+                  ],
+                  "opponent_name": "Memphis Grizzlies",
+                  "opponent_score": 135,
+                  "opponent_team_id": 1610612763,
+                  "played_at": "2026-12-15T01:00:00+00:00",
+                  "result_id": "0848ca40a080817c32ee0a8ba74236699d0bce240b59fe2cf7c475903bc19b73",
+                  "source_payload_sha256": "ae0192f12e15e5543033f1d1959ffe26d6c5846b813415aa8df3189724360582",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910110",
+                  "team_score": 129,
+                  "team_side": "away",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Golden State Warriors",
+                  "captured_at": "2026-12-16T16:08:52.693128+00:00",
+                  "game_id": "espn:401910093",
+                  "home_team_name": "Cleveland Cavaliers",
+                  "key_player_results": [
+                    {
+                      "assists": 9,
+                      "full_name": "Yaxel Lendeborg",
+                      "minutes": 36.0,
+                      "points": 27,
+                      "rebounds": 7,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Stephen Curry",
+                      "minutes": 30.0,
+                      "points": 24,
+                      "rebounds": 4,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 6,
+                      "full_name": "Brandin Podziemski",
+                      "minutes": 37.0,
+                      "points": 24,
+                      "rebounds": 6,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Charles Bassey",
+                      "minutes": 24.0,
+                      "points": 12,
+                      "rebounds": 8,
+                      "team_id": 1610612744
+                    }
+                  ],
+                  "opponent_name": "Cleveland Cavaliers",
+                  "opponent_score": 106,
+                  "opponent_team_id": 1610612739,
+                  "played_at": "2026-12-13T01:00:00+00:00",
+                  "result_id": "cfcfcf241ad5c5e3de9bb70c7fb3795f65cd7d0696b131a880064bfbb5f259a7",
+                  "source_payload_sha256": "75aed6660efb8eed698fc374667100f4dfcde52968b80446065290c9996e3e2a",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910093",
+                  "team_score": 116,
+                  "team_side": "away",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Denver Nuggets",
+                  "captured_at": "2026-12-16T16:08:53.026652+00:00",
+                  "game_id": "espn:401937114",
+                  "home_team_name": "Golden State Warriors",
+                  "key_player_results": [
+                    {
+                      "assists": 8,
+                      "full_name": "Yaxel Lendeborg",
+                      "minutes": 33.0,
+                      "points": 25,
+                      "rebounds": 9,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 6,
+                      "full_name": "Stephen Curry",
+                      "minutes": 27.0,
+                      "points": 23,
+                      "rebounds": 1,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 7,
+                      "full_name": "Brandin Podziemski",
+                      "minutes": 33.0,
+                      "points": 23,
+                      "rebounds": 7,
+                      "team_id": 1610612744
+                    },
+                    {
+                      "assists": 6,
+                      "full_name": "Gui Santos",
+                      "minutes": 24.0,
+                      "points": 16,
+                      "rebounds": 1,
+                      "team_id": 1610612744
+                    }
+                  ],
+                  "opponent_name": "Denver Nuggets",
+                  "opponent_score": 117,
+                  "opponent_team_id": 1610612743,
+                  "played_at": "2026-12-11T03:00:00+00:00",
+                  "result_id": "313db693abee2bdfbc415e774583b784840d2b20a9e3c876c0d074b4f8b6baea",
+                  "source_payload_sha256": "55267229d0d3378fe405e83245d6397ef7edc5263f8a8c960b0da5f4bb2179b2",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937114",
+                  "team_score": 142,
+                  "team_side": "home",
+                  "won": true
+                }
+              ],
+              "regular_season_game_number": null,
+              "team_id": 1610612744
+            },
+            "home": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910100",
+                  "espn:401937109",
+                  "espn:401937103",
+                  "espn:401910085",
+                  "espn:401910068"
+                ],
+                "games": 5,
+                "points_against_per_game": 110.0,
+                "points_for_per_game": 123.2,
+                "status": "available",
+                "win_rate": 0.8
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910100",
+                  "espn:401937109",
+                  "espn:401937103",
+                  "espn:401910085",
+                  "espn:401910068"
+                ],
+                "games": 5,
+                "points_against_per_game": 110.0,
+                "points_for_per_game": 123.2,
+                "status": "available",
+                "win_rate": 0.8
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910100",
+                  "espn:401937109",
+                  "espn:401937103",
+                  "espn:401910085",
+                  "espn:401910068"
+                ],
+                "games": 5,
+                "points_against_per_game": 110.0,
+                "points_for_per_game": 123.2,
+                "status": "available",
+                "win_rate": 0.8
+              },
+              "current_season_game_ids": [
+                "espn:401910068",
+                "espn:401910085",
+                "espn:401910100",
+                "espn:401937103",
+                "espn:401937109"
+              ],
+              "current_season_games": 5,
+              "last_result": {
+                "away_team_name": "Detroit Pistons",
+                "captured_at": "2026-12-16T16:08:52.351848+00:00",
+                "game_id": "espn:401910100",
+                "home_team_name": "Indiana Pacers",
+                "key_player_results": [
+                  {
+                    "assists": 3,
+                    "full_name": "Aaron Nesmith",
+                    "minutes": 34.0,
+                    "points": 32,
+                    "rebounds": 6,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "assists": 3,
+                    "full_name": "Ivica Zubac",
+                    "minutes": 36.0,
+                    "points": 28,
+                    "rebounds": 16,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "assists": 3,
+                    "full_name": "Pascal Siakam",
+                    "minutes": 30.0,
+                    "points": 19,
+                    "rebounds": 5,
+                    "team_id": 1610612754
+                  },
+                  {
+                    "assists": 10,
+                    "full_name": "Andrew Nembhard",
+                    "minutes": 38.0,
+                    "points": 11,
+                    "rebounds": 3,
+                    "team_id": 1610612754
+                  }
+                ],
+                "opponent_name": "Detroit Pistons",
+                "opponent_score": 108,
+                "opponent_team_id": 1610612765,
+                "played_at": "2026-12-13T22:00:00+00:00",
+                "result_id": "3fa6288f9a29540e1ae21d3ce083f2ab093d8b1fe2ea688d3993fdeea58b2d12",
+                "source_payload_sha256": "d7ed9bb32d044023c5164072ab60c2ae7aa0781904ca647389db61a3f871fed5",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910100",
+                "team_score": 122,
+                "team_side": "home",
+                "won": true
+              },
+              "previous_last10": {
+                "first_game_date": "2026-03-25T19:00:00",
+                "game_ids": [
+                  "0022501052",
+                  "0022501066",
+                  "0022501083",
+                  "0022501109",
+                  "0022501120",
+                  "0022501136",
+                  "0022501152",
+                  "0022501167",
+                  "0022501175",
+                  "0022501188"
+                ],
+                "games": 10,
+                "last_game_date": "2026-04-12T18:00:00",
+                "point_margin_per_game": -1.6,
+                "points_against_per_game": 119.7,
+                "points_for_per_game": 118.1,
+                "rebounds_per_game": 43.3,
+                "status": "available",
+                "three_pct": 0.3870967741935484,
+                "turnovers_per_game": 15.3,
+                "win_rate": 0.3
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [],
+                "last_observed_round": null,
+                "observed_games": 0,
+                "observed_losses": null,
+                "observed_wins": null,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "no_local_games"
+              },
+              "previous_season_games": 82,
+              "recent_games": [
+                {
+                  "away_team_name": "Detroit Pistons",
+                  "captured_at": "2026-12-16T16:08:52.351848+00:00",
+                  "game_id": "espn:401910100",
+                  "home_team_name": "Indiana Pacers",
+                  "key_player_results": [
+                    {
+                      "assists": 3,
+                      "full_name": "Aaron Nesmith",
+                      "minutes": 34.0,
+                      "points": 32,
+                      "rebounds": 6,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Ivica Zubac",
+                      "minutes": 36.0,
+                      "points": 28,
+                      "rebounds": 16,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Pascal Siakam",
+                      "minutes": 30.0,
+                      "points": 19,
+                      "rebounds": 5,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 10,
+                      "full_name": "Andrew Nembhard",
+                      "minutes": 38.0,
+                      "points": 11,
+                      "rebounds": 3,
+                      "team_id": 1610612754
+                    }
+                  ],
+                  "opponent_name": "Detroit Pistons",
+                  "opponent_score": 108,
+                  "opponent_team_id": 1610612765,
+                  "played_at": "2026-12-13T22:00:00+00:00",
+                  "result_id": "3fa6288f9a29540e1ae21d3ce083f2ab093d8b1fe2ea688d3993fdeea58b2d12",
+                  "source_payload_sha256": "d7ed9bb32d044023c5164072ab60c2ae7aa0781904ca647389db61a3f871fed5",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910100",
+                  "team_score": 122,
+                  "team_side": "home",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Indiana Pacers",
+                  "captured_at": "2026-12-16T16:08:52.737275+00:00",
+                  "game_id": "espn:401937109",
+                  "home_team_name": "Washington Wizards",
+                  "key_player_results": [
+                    {
+                      "assists": 3,
+                      "full_name": "Pascal Siakam",
+                      "minutes": 28.0,
+                      "points": 20,
+                      "rebounds": 6,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 1,
+                      "full_name": "Ivica Zubac",
+                      "minutes": 32.0,
+                      "points": 14,
+                      "rebounds": 13,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 8,
+                      "full_name": "Tyrese Haliburton",
+                      "minutes": 26.0,
+                      "points": 14,
+                      "rebounds": 2,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 0,
+                      "full_name": "Kelly Oubre Jr.",
+                      "minutes": 33.0,
+                      "points": 14,
+                      "rebounds": 7,
+                      "team_id": 1610612754
+                    }
+                  ],
+                  "opponent_name": "Washington Wizards",
+                  "opponent_score": 106,
+                  "opponent_team_id": 1610612764,
+                  "played_at": "2026-12-11T00:00:00+00:00",
+                  "result_id": "f0d8491353f9046121edf9673174579b8362c2dbd5b4d4e2d8d91726534f2d9d",
+                  "source_payload_sha256": "78e10b16fda4935c6792a301d61ce219de26d11ea404dd06656929cce9a2ec3e",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937109",
+                  "team_score": 105,
+                  "team_side": "away",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Miami Heat",
+                  "captured_at": "2026-12-16T16:08:52.124774+00:00",
+                  "game_id": "espn:401937103",
+                  "home_team_name": "Indiana Pacers",
+                  "key_player_results": [
+                    {
+                      "assists": 4,
+                      "full_name": "Tyrese Haliburton",
+                      "minutes": 21.0,
+                      "points": 33,
+                      "rebounds": 3,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Pascal Siakam",
+                      "minutes": 25.0,
+                      "points": 22,
+                      "rebounds": 1,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Aaron Nesmith",
+                      "minutes": 30.0,
+                      "points": 17,
+                      "rebounds": 2,
+                      "team_id": 1610612754
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Ivica Zubac",
+                      "minutes": 24.0,
+                      "points": 16,
+                      "rebounds": 12,
+                      "team_id": 1610612754
+                    }
+                  ],
+                  "opponent_name": "Miami Heat",
+                  "opponent_score": 110,
+                  "opponent_team_id": 1610612748,
+                  "played_at": "2026-12-08T00:00:00+00:00",
+                  "result_id": "1ea5ccc3f5c0df6d7cc21472188455260ce1f9e5586a53f548dcacd116146a79",
+                  "source_payload_sha256": "a7198dbb32a1f9f2f3ba1322eb469ed50bb3efeed0f19b38a4187e61c71aacac",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937103",
+                  "team_score": 138,
+                  "team_side": "home",
+                  "won": true
+                }
+              ],
+              "regular_season_game_number": null,
+              "team_id": 1610612754
+            }
+          }
+        },
+        "technical": {
+          "cutoff": "2026-12-16T16:31:07.873999+00:00",
+          "fact_context_cutoff": "2026-12-16T16:31:07.873999+00:00",
+          "source_label": "开发期赛前预测快照"
+        },
+        "tipoff": "2026-12-17T00:00:00+00:00",
+        "player_display_names": [
+          {
+            "canonical_name_en": "Kobe Brown",
+            "display_name_zh": "科比·布朗"
+          },
+          {
+            "canonical_name_en": "Johnny Furphy",
+            "display_name_zh": "约翰尼·弗菲"
+          },
+          {
+            "canonical_name_en": "Tyrese Haliburton",
+            "display_name_zh": "泰瑞斯·哈利伯顿"
+          },
+          {
+            "canonical_name_en": "Jay Huff",
+            "display_name_zh": "杰伊·赫夫"
+          },
+          {
+            "canonical_name_en": "Quenton Jackson",
+            "display_name_zh": "昆顿·杰克逊"
+          },
+          {
+            "canonical_name_en": "T.J. McConnell",
+            "display_name_zh": "T.J.·麦康奈尔"
+          },
+          {
+            "canonical_name_en": "Larry Nance Jr.",
+            "display_name_zh": "小拉里·南斯"
+          },
+          {
+            "canonical_name_en": "Andrew Nembhard",
+            "display_name_zh": "安德鲁·内姆哈德"
+          },
+          {
+            "canonical_name_en": "Aaron Nesmith",
+            "display_name_zh": "阿隆·内史密斯"
+          },
+          {
+            "canonical_name_en": "Kelly Oubre Jr.",
+            "display_name_zh": "小凯利·乌布雷"
+          },
+          {
+            "canonical_name_en": "Ben Sheppard",
+            "display_name_zh": "本·谢泼德"
+          },
+          {
+            "canonical_name_en": "Pascal Siakam",
+            "display_name_zh": "帕斯卡尔·西亚卡姆"
+          },
+          {
+            "canonical_name_en": "Jalen Slawson",
+            "display_name_zh": "杰伦·斯劳森"
+          },
+          {
+            "canonical_name_en": "Braden Smith",
+            "display_name_zh": "布雷登·史密斯"
+          },
+          {
+            "canonical_name_en": "Obi Toppin",
+            "display_name_zh": "奥比·托平"
+          },
+          {
+            "canonical_name_en": "Jarace Walker",
+            "display_name_zh": "贾拉斯·沃克"
+          },
+          {
+            "canonical_name_en": "Ivica Zubac",
+            "display_name_zh": "伊维察·祖巴茨"
+          },
+          {
+            "canonical_name_en": "Charles Bassey",
+            "display_name_zh": "查尔斯·巴锡"
+          },
+          {
+            "canonical_name_en": "Jimmy Butler III",
+            "display_name_zh": "吉米·巴特勒三世"
+          },
+          {
+            "canonical_name_en": "LJ Cryer",
+            "display_name_zh": "LJ·克莱尔"
+          },
+          {
+            "canonical_name_en": "Stephen Curry",
+            "display_name_zh": "斯蒂芬·库里"
+          },
+          {
+            "canonical_name_en": "Draymond Green",
+            "display_name_zh": "德雷蒙德·格林"
+          },
+          {
+            "canonical_name_en": "Al Horford",
+            "display_name_zh": "艾尔·霍福德"
+          },
+          {
+            "canonical_name_en": "Graham Ike",
+            "display_name_zh": "格雷厄姆·艾克"
+          },
+          {
+            "canonical_name_en": "Yaxel Lendeborg",
+            "display_name_zh": "亚克塞尔·伦德伯格"
+          },
+          {
+            "canonical_name_en": "Malevy Leons",
+            "display_name_zh": "马莱维·莱昂斯"
+          },
+          {
+            "canonical_name_en": "De'Anthony Melton",
+            "display_name_zh": "德安东尼·梅尔顿"
+          },
+          {
+            "canonical_name_en": "Moses Moody",
+            "display_name_zh": "摩西·穆迪"
+          },
+          {
+            "canonical_name_en": "Georges Niang",
+            "display_name_zh": "乔治斯·尼昂"
+          },
+          {
+            "canonical_name_en": "Gary Payton II",
+            "display_name_zh": "加里·佩顿二世"
+          },
+          {
+            "canonical_name_en": "Brandin Podziemski",
+            "display_name_zh": "布兰丁·波杰姆斯基"
+          },
+          {
+            "canonical_name_en": "Kristaps Porzingis",
+            "display_name_zh": "克里斯塔普斯·波尔津吉斯"
+          },
+          {
+            "canonical_name_en": "Will Richard",
+            "display_name_zh": "威尔·理查德"
+          },
+          {
+            "canonical_name_en": "Gui Santos",
+            "display_name_zh": "吉·桑托斯"
+          },
+          {
+            "canonical_name_en": "Brandon Williams",
+            "display_name_zh": "布兰登·威廉姆斯"
+          }
+        ]
+      },
+      "judgment": {
+        "analysis_article": "步行者想用内线体量压住勇士的小阵容，勇士则指望外线火力把比赛拖进对攻。库里和格林出场存疑，这场比赛的走向取决于内线和外线的取舍。\n\n我最想看的是哈利伯顿和库里的对位。哈利伯顿拿球时步行者的进攻明显更有条理，是球队进攻组织的关键。库里上一场刚砍40分，只要他手感在线，勇士就有办法把比分咬住。两人谁先让对方防守变形，谁就能把节奏攥在手里。\n\n但让我选方向，我还是站步行者，让3.5分可以支持。\n\n我更信任的是祖巴茨和西亚卡姆的前场体量。祖巴茨上一场对活塞拿了28分16篮板，西亚卡姆也能在低位和中距离稳定取分。勇士预计用伦德伯格和格林搭档前场，体型上吃亏，篮板和禁区得分很可能被步行者反复冲击。如果勇士不收缩协防，祖巴茨就能在篮下轻松终结；如果收缩，哈利伯顿和外围射手就有空位。这个选择题，勇士每回合都得做一遍。\n\n我认为步行者更容易把优势攒成覆盖让分的分差。单次内线得分只是一两分，但前场篮板带来的二次进攻、祖巴茨造成的犯规麻烦，会慢慢把勇士的小阵容消耗掉。这也是我支持步行者的原因，能不能做到，还得看勇士的轮转回应。\n\n勇士当然有还手的办法。库里可以借掩护直接拔三分，伦德伯格和波杰姆斯基也能在转换中抢分。步行者一旦退防慢下来，库里就能赶在防守落位前出手。如果勇士用小阵容提速、控制住防守篮板，祖巴茨的内线优势就会被抵消，比赛可能转向勇士。\n\n总分我更偏大，但看得没有让分那么重。两队最近五场场均得分都在123分上下，防守都不算稳固，回合数很可能被推高。可如果勇士刻意压节奏、把比赛拖进半场磨阵地，大分就会变得吃力。开球后先看祖巴茨能不能在篮下站稳，再看库里能不能把步行者的防线拉出来。",
+        "analysis_article_evidence_ids": [
+          "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+          "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+          "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+          "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+          "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+          "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+        ],
+        "confidence": "medium",
+        "core_question": "步行者主场能否凭借近期已核实5场4胜1负和哈利伯顿的组织效率，在对攻中压过库里驱动的勇士？",
+        "final_prediction": {
+          "evidence_ids": [
+            "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+            "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+            "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+            "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+            "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+            "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+          ],
+          "expected_margin": 4.0,
+          "expected_total": 233.0,
+          "win_probability": 0.6,
+          "winner_side": "home"
+        },
+        "game_script": "预计是一场高比分、节奏偏快的对攻：步行者以哈利伯顿推节奏、祖巴茨吃内线，勇士靠库里的单打与三分维持火力。双方防守端都不算稳固，前场篮板的争夺决定谁能多拿回合。比分在多数时间胶着，末节步行者凭借主场与更平衡的进攻点稍占上风。",
+        "key_matchup_variables": [
+          {
+            "classification": "source_fact",
+            "evidence_ids": [
+              "b5b100aa401c6d7733dc3f9240a007a102ab63c35a7b60d5cb6e46d084d75ff4",
+              "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+              "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca"
+            ],
+            "statement": "Stephen Curry vs Tyrese Haliburton与步行者外围防守：两位主控决定进攻节奏与效率，任何一方状态下滑都会直接改变接近比赛的走向。 库里单点爆发让勇士紧咬比分，哈利伯顿以三分效率和组织带动整体，抵消库里的火力。"
+          },
+          {
+            "classification": "source_fact",
+            "evidence_ids": [
+              "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+              "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+            ],
+            "statement": "Pascal Siakam与Ivica Zubac vs Yaxel Lendeborg与Draymond Green：篮板、内线得分与护框决定二次机会和节奏控制。 祖巴茨的内线体量让步行者在篮板与禁区得分占优，勇士需靠小阵容速度与轮转弥补。"
+          }
+        ],
+        "model_risk": "如果哈利伯顿因跟腱恢复出现限时或明显低于正常效率，出场负荷被压缩。，则步行者主攻与空间下降，胜率和分差向勇士倾斜。；如果库里三分失准，或勇士第二得分点Lendeborg、Podziemski等集体哑火。，则勇士追赶能力不足，步行者优势扩大。",
+        "player_analysis": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "3d5704b29f4b55511396d95c65a0c9da0cfcc70ff49fc3b70d38c075b00bcb6c",
+              "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+              "b5b100aa401c6d7733dc3f9240a007a102ab63c35a7b60d5cb6e46d084d75ff4",
+              "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f"
+            ],
+            "player_name": "Tyrese Haliburton",
+            "statement": "他是步行者进攻的发动机，拿球时球队的进攻组织更有条理；跟腱伤后实际负荷未确认，若被限时会影响主队拉开分差的能力。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "Ivica Zubac",
+            "statement": "上一场对活塞28分16篮板，是步行者内线篮板与护框核心；面对勇士小阵容，他的体量是主队最直接的得分来源。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "Pascal Siakam",
+            "statement": "近期稳定贡献19至22分，能在低位和中距离取分，与祖巴茨组成前场双塔，考验勇士的协防轮转。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "Aaron Nesmith",
+            "statement": "上一场对活塞砍32分，是步行者侧翼的主要得分点；若首发，他的投射能拉开空间，让祖巴茨在内线更舒服。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "Andrew Nembhard",
+            "statement": "上一场送出10次助攻，能分担哈利伯顿的持球压力；他的防守对位库里时的挤掩护质量会影响步行者外围防线。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "3d5704b29f4b55511396d95c65a0c9da0cfcc70ff49fc3b70d38c075b00bcb6c",
+              "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+              "b5b100aa401c6d7733dc3f9240a007a102ab63c35a7b60d5cb6e46d084d75ff4",
+              "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f"
+            ],
+            "player_name": "Stephen Curry",
+            "statement": "上一场砍下40分，是勇士进攻的绝对核心；他的三分火力决定勇士能否把比赛拖进对攻，也决定步行者防线要不要外扩。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "Yaxel Lendeborg",
+            "statement": "近期得分、篮板和助攻都有贡献，是勇士前场的关键首发；他对位西亚卡姆和祖巴茨时的篮板保护，直接影响勇士小阵容的成败。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "Brandin Podziemski",
+            "statement": "他是库里之外的重要持球点；他的突破和传球能缓解库里被包夹时的压力。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "Draymond Green",
+            "statement": "预计首发前场，负责协防和篮板保护；他的轮转速度决定勇士能否弥补体型劣势，限制祖巴茨的内线得分。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "f3b01b074baee396f6a4f56b7f90324bd849c2e94e3dfbae066bd1dcb4a31847"
+            ],
+            "player_name": "De'Anthony Melton",
+            "statement": "上一场19分，是勇士替补席的主要火力；他的防守和转换得分能帮助勇士在库里休息时维持节奏。"
+          }
+        ],
+        "pregame_story": {
+          "classification": "subjective_analysis",
+          "evidence_ids": [
+            "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+            "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+            "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+            "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+            "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+            "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+          ],
+          "statement": "步行者想用内线体量压住勇士的小阵容，勇士则指望外线火力把比赛拖进对攻。",
+          "title": "内线体量压小阵\n外线火力定节奏"
+        },
+        "roster_analysis": [],
+        "subjective_rationale": "步行者想用内线体量压住勇士的小阵容，勇士则指望外线火力把比赛拖进对攻。",
+        "supporting_evidence": [],
+        "uncertainty": [],
+        "unresolved_uncertainty": [],
+        "watch_themes": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+              "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+              "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+              "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+            ],
+            "statement": "跟腱伤后复出，哈利伯顿的实际出场时间和爆发力是否足以支撑步行者的进攻组织，直接决定主队能否拉开分差。",
+            "title": "哈利伯顿的负荷与效率"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+              "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+              "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+              "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+            ],
+            "statement": "祖巴茨的篮板和禁区得分能否持续惩罚勇士的前场体型，是步行者让分方向能否兑现的关键。",
+            "title": "祖巴茨对勇士小阵容的冲击"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+              "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+              "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+              "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+              "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+              "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+            ],
+            "statement": "库里上一场40分的状态能否延续，以及伦德伯格、波杰姆斯基能否提供第二得分点，决定勇士能否把比赛拖进对攻。",
+            "title": "库里的火力与勇士的回应"
+          }
+        ],
+        "winner_lean": "home"
+      },
+      "public_market_reference": {
+        "away_moneyline": 136.0,
+        "away_spread": 3.5,
+        "captured_at": "2026-12-16T16:26:56.795686+00:00",
+        "eligible_prediction_input": false,
+        "expected_home_margin": 3.5,
+        "game_identity": {
+          "away_team": "Golden State Warriors",
+          "away_team_id": 1610612744,
+          "game_id": "espn:401910120",
+          "game_type": "regular_season",
+          "home_team": "Indiana Pacers",
+          "home_team_id": 1610612754,
+          "registered_game": true,
+          "scheduled_tipoff": "2026-12-17T00:00Z"
+        },
+        "home_moneyline": -162.0,
+        "home_spread": -3.5,
+        "observed_at": "2026-12-16T16:26:56.795686+00:00",
+        "published_at": null,
+        "source_tier": 1,
+        "source_title": "Draft Kings current odds",
+        "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910120/competitions/401910120/odds",
+        "sportsbook": "Draft Kings",
+        "status": "available",
+        "time_semantics": "observed current sportsbook quote; publication time unknown",
+        "total": 229.5,
+        "usage": "qualified_market_for_ai_review"
+      },
+      "published_at": "2026-12-16T16:31:27.074377+00:00",
+      "schedule_revision": 1,
+      "sources": [
+        {
+          "captured_at": "2026-12-16T16:15:29.049636+00:00",
+          "id": "3d5704b29f4b55511396d95c65a0c9da0cfcc70ff49fc3b70d38c075b00bcb6c",
+          "published_at": "2026-12-15T22:43:10+00:00",
+          "title": "Game Preview: Warriors at Indiana Pacers - 12/16/26",
+          "url": "https://www.nba.com/warriors/news/gameday-preview-20261216"
+        },
+        {
+          "captured_at": "2026-12-16T16:15:29.049636+00:00",
+          "id": "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+          "published_at": "2026-12-15T22:43:10+00:00",
+          "title": "Game Preview: Warriors at Indiana Pacers - 12/16/26",
+          "url": "https://www.nba.com/warriors/news/gameday-preview-20261216"
+        },
+        {
+          "captured_at": "2026-12-16T16:15:29.049636+00:00",
+          "id": "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+          "published_at": "2026-12-15T22:43:10+00:00",
+          "title": "Game Preview: Warriors at Indiana Pacers - 12/16/26",
+          "url": "https://www.nba.com/warriors/news/gameday-preview-20261216"
+        },
+        {
+          "captured_at": "2026-12-16T16:15:29.049636+00:00",
+          "id": "b5b100aa401c6d7733dc3f9240a007a102ab63c35a7b60d5cb6e46d084d75ff4",
+          "published_at": "2026-12-15T22:43:10+00:00",
+          "title": "Game Preview: Warriors at Indiana Pacers - 12/16/26",
+          "url": "https://www.nba.com/warriors/news/gameday-preview-20261216"
+        },
+        {
+          "captured_at": "2026-12-16T16:15:29.049636+00:00",
+          "id": "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+          "published_at": "2026-12-15T22:43:10+00:00",
+          "title": "Game Preview: Warriors at Indiana Pacers - 12/16/26",
+          "url": "https://www.nba.com/warriors/news/gameday-preview-20261216"
+        },
+        {
+          "captured_at": "2026-12-16T16:16:32.827543+00:00",
+          "id": "fa928c8ee874c70e7b42219937ca3a1dee82f46b6e07667b1341f0560bf4c2ec",
+          "published_at": null,
+          "title": "Golden State Warriors vs. Indiana Pacers Live Score and Stats - December 16, 2026 Gametracker - CBS Sports Close Menu All Sports Menu SportsSoccer CoinsStacked Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast Northeast CBS Eye CBS Logo PlayMonitorUnfilled SportsNcaafb SportsSoccer PlayMonitorUnfilled LogoFantasyF DollarSignCircleUnfilled Northeast ArrowForward Close Menu User Menu ArrowForward LogoFantasyF Close LogoParamountPlus",
+          "url": "https://www.cbssports.com/nba/gametracker/NBA_20261216_GS@IND/"
+        },
+        {
+          "captured_at": "2026-12-16T16:16:32.827543+00:00",
+          "id": "e10f9e855487d02198a1e95c2e2c3e0e5ca3b13bd0eb4ee802ee0683f419bcbb",
+          "published_at": null,
+          "title": "Golden State Warriors vs. Indiana Pacers Live Score and Stats - December 16, 2026 Gametracker - CBS Sports Close Menu All Sports Menu SportsSoccer CoinsStacked Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast Northeast CBS Eye CBS Logo PlayMonitorUnfilled SportsNcaafb SportsSoccer PlayMonitorUnfilled LogoFantasyF DollarSignCircleUnfilled Northeast ArrowForward Close Menu User Menu ArrowForward LogoFantasyF Close LogoParamountPlus",
+          "url": "https://www.cbssports.com/nba/gametracker/NBA_20261216_GS@IND/"
+        },
+        {
+          "captured_at": "2026-12-16T16:16:53.152337+00:00",
+          "id": "f846ae64273132baaedda040202501dd72638108a327eb92d78f3a66b7a81f55",
+          "published_at": "2026-12-16T13:28:31+00:00",
+          "title": "What We Know About Tyrese Haliburton’s Status Ahead of Matchup with Steph Curry, Warriors Share on Facebook Share on X Share on X Share on Facebook Share on X",
+          "url": "https://www.si.com/nba/pacers/onsi/what-we-know-about-tyrese-haliburton-s-status-ahead-of-matchup-with-steph-curry-warriors-01m9zbphg2pj"
+        },
+        {
+          "captured_at": "2026-12-16T16:26:56.795686+00:00",
+          "id": "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+          "published_at": null,
+          "source_type": "qualified_market_snapshot",
+          "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910120/competitions/401910120/odds"
+        }
+      ],
+      "stage": "EARLY_PREVIEW",
+      "version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+      "payload_sha256": "4d3a3447ea62ff0086819509b4349e0f93dcf9450553d76afc800b3f73019e57",
+      "analyst_context": {
+        "objective_evidence": [
+          {
+            "id": "3d5704b29f4b55511396d95c65a0c9da0cfcc70ff49fc3b70d38c075b00bcb6c",
+            "section": "web_context",
+            "value": {
+              "claim_type": "season_background",
+              "eligible_for_fact": true,
+              "source_role": "primary",
+              "team_id": 1610612754,
+              "temporal_scope": "current_season_background",
+              "quote": "Tyrese Haliburton"
+            }
+          },
+          {
+            "id": "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+            "section": "web_context",
+            "value": {
+              "claim_type": "season_background",
+              "eligible_for_fact": true,
+              "source_role": "primary",
+              "team_id": 1610612754,
+              "temporal_scope": "current_season_background",
+              "quote": "Tyrese Haliburton"
+            }
+          },
+          {
+            "id": "5f2b9a11420391d5f45ee301d2b18b5dbb6b2047ed9639771e5ff2627b147603",
+            "section": "web_context",
+            "value": {
+              "claim_type": "projected_starters",
+              "eligible_for_fact": true,
+              "source_role": "primary",
+              "team_id": 1610612754,
+              "temporal_scope": "current_pregame",
+              "quote": "Draymond Green / Ivica Zubac / Pascal Siakam / Yaxel Lendeborg"
+            }
+          },
+          {
+            "id": "b5b100aa401c6d7733dc3f9240a007a102ab63c35a7b60d5cb6e46d084d75ff4",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "primary",
+              "team_id": 1610612744,
+              "temporal_scope": "current_pregame",
+              "quote": "Stephen Curry / Tyrese Haliburton"
+            }
+          },
+          {
+            "id": "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "primary",
+              "team_id": 1610612744,
+              "temporal_scope": "current_pregame",
+              "quote": "Stephen Curry"
+            }
+          },
+          {
+            "id": "fa928c8ee874c70e7b42219937ca3a1dee82f46b6e07667b1341f0560bf4c2ec",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612744,
+              "temporal_scope": "current_pregame",
+              "quote": ""
+            }
+          },
+          {
+            "id": "e10f9e855487d02198a1e95c2e2c3e0e5ca3b13bd0eb4ee802ee0683f419bcbb",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612754,
+              "temporal_scope": "current_pregame",
+              "quote": ""
+            }
+          },
+          {
+            "id": "f846ae64273132baaedda040202501dd72638108a327eb92d78f3a66b7a81f55",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612754,
+              "temporal_scope": "current_pregame",
+              "quote": "Georges Niang"
+            }
+          },
+          {
+            "id": "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+            "section": "web_context",
+            "value": {
+              "claim_type": "market_reference",
+              "eligible_for_fact": true,
+              "quote": ""
+            }
+          }
+        ]
+      }
+    },
+    "public_contract": "courtvision-public-v1"
+  },
+  "postgame": {
+    "status": "unavailable",
+    "postgame": null
+  },
+  "market": {
+    "game_id": "espn:401910120",
+    "status": "available",
+    "public_market_reference": {
+      "away_moneyline": 136.0,
+      "away_spread": 3.5,
+      "captured_at": "2026-12-16T16:26:56.795686+00:00",
+      "eligible_prediction_input": false,
+      "expected_home_margin": 3.5,
+      "game_identity": {
+        "away_team": "Golden State Warriors",
+        "away_team_id": 1610612744,
+        "game_id": "espn:401910120",
+        "game_type": "regular_season",
+        "home_team": "Indiana Pacers",
+        "home_team_id": 1610612754,
+        "registered_game": true,
+        "scheduled_tipoff": "2026-12-17T00:00Z"
+      },
+      "home_moneyline": -162.0,
+      "home_spread": -3.5,
+      "observed_at": "2026-12-16T16:26:56.795686+00:00",
+      "published_at": null,
+      "source_tier": 1,
+      "source_title": "Draft Kings current odds",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910120/competitions/401910120/odds",
+      "sportsbook": "Draft Kings",
+      "status": "available",
+      "time_semantics": "observed current sportsbook quote; publication time unknown",
+      "total": 229.5,
+      "usage": "qualified_market_for_ai_review"
+    },
+    "refreshing": false
+  },
+  "publication": {
+    "exported_at": "2026-12-17T10:35:16.319540+00:00",
+    "source_prediction_version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+    "source_prediction_payload_sha256": "4d3a3447ea62ff0086819509b4349e0f93dcf9450553d76afc800b3f73019e57",
+    "mode": "saved-read-only-projection"
+  },
+  "public_sha256": "867f87fd10b018a5cfb1f99682179264d5ad80aea55116f961dd5b2f4ccb8630"
+}

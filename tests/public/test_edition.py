@@ -70,6 +70,16 @@ class EditionTest(unittest.TestCase):
         self.assertEqual(result["margin_error"],11.5)
         self.assertEqual(result["total_error"],5)
 
+    def test_retroactively_archived_drafts_are_readable_but_unscored(self):
+        row = self.fixture()
+        row['game']['archive_entry'] = {'kind':'pregame_draft'}
+        self.assertIsNone(comparison(row))
+        archive = prepare(self.root / 'public_data',self.notes)['games']
+        drafts = [r for r in archive if r.get('home_record',{}).get('game',{}).get('archive_entry')]
+        for entry in drafts:
+            self.assertIsNone(entry.get('outcome'))
+            self.assertEqual(entry['home_record']['prediction']['version']['stage'],'EARLY_PREVIEW')
+
     def test_late_prediction_is_excluded(self):
         row=self.fixture()
         row["prediction"]["version"]["published_at"]=row["game"]["tipoff"]

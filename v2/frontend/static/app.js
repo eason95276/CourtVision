@@ -2104,12 +2104,14 @@ function renderDetail(game) {
   document.documentElement.style.setProperty("--away-accent", game.away.accent);
   document.documentElement.style.setProperty("--home-accent", game.home.accent);
   document.body.dataset.gameTheme = "active";
-  byId("detail-time").textContent = displayDate(game.tipoff);
+  byId("detail-time").textContent = game.archive_entry?.observed_tipoff
+    ? displayDate(game.tipoff)+" 原定 · "+displayClock(game.archive_entry.observed_tipoff)+" 开赛"
+    : displayDate(game.tipoff);
   const scoreStatus = hasVisibleScore(game)
     ? ` · 终场 ${scoreText(game.away.score)}-${scoreText(game.home.score)}`
     : "";
   const phaseLabel = selectedVersion?.stage === "FINAL_PREGAME" ? " · 最终赛前分析"
-    : selectedVersion?.stage === "EARLY_PREVIEW" ? " · 赛前预览"
+    : selectedVersion?.stage === "EARLY_PREVIEW" ? " · 赛前初稿"
       : selectedVersion?.stage === "UPDATED_PREVIEW" ? " · 重要更新" : "";
   const scheduleChanged = state.predictionStates.get(game.id)?.status === "schedule_changed";
   byId("detail-status").textContent = scheduleChanged
@@ -2134,7 +2136,7 @@ function renderDetail(game) {
   byId("ai-analysis").disabled = (locked || Boolean(game.generation_hold_reason)) && !cachedAnalysis;
   byId("ai-analysis").querySelector("strong").textContent =
     cachedAnalysis
-    ? "继续阅读第25秒分析"
+    ? (selectedVersion?.stage==="EARLY_PREVIEW" ? "阅读赛前初稿" : "继续阅读第25秒分析")
     : locked ? "比赛已开始" : game.generation_hold_reason ? "尚无正式赛前分析" : "阅读第25秒分析";
   const postgame = byId("postgame-entry");
   const oldPostgame = postgame.querySelector(".postgame-content");
@@ -2196,6 +2198,10 @@ function route() {
       renderDetail(game);
       window.scrollTo({ top: 0, behavior: "auto" });
       byId("back-home").focus({ preventScroll: true });
+      if (raw.endsWith("/draft") && game.archive_entry &&
+          state.currentAnalyses.get(gameId)?.stage === "EARLY_PREVIEW") {
+        requestAiAnalysis(false);
+      }
       return;
     }
     if (!state.activeGame) state.homeScroll = window.scrollY;
@@ -2246,7 +2252,7 @@ async function loadGameById(gameId) {
 
 function decodeGameRoute(hash) {
   if (!hash.startsWith("#game/")) return null;
-  try { return decodeURIComponent(hash.slice(6)); }
+  try { return decodeURIComponent(hash.slice(6).replace(/\/draft$/, "")); }
   catch { return null; }
 }
 
@@ -2281,6 +2287,10 @@ function openSheet() {
 }
 
 function closeSheet() {
+  if (state.activeGame?.archive_entry && location.hash.endsWith("/draft") &&
+      decodeGameRoute(location.hash) === state.activeGame.id) {
+    history.replaceState(history.state, "", location.hash.slice(0,-6));
+  }
   postgameReadId++;
   byId("ai-sheet").hidden = true;
   byId("main").inert = false;
@@ -2604,7 +2614,7 @@ function renderJudgment(payload) {
   const verdict = document.createElement("section");
   verdict.className = "analyst-verdict";
   verdict.append(
-    text("p", payload.stage === "EARLY_PREVIEW" ? "第25秒 · 赛前预览" : payload.stage === "FINAL_PREGAME" ? "第25秒 · 最终赛前分析" : payload.stage === "UPDATED_PREVIEW" ? "第25秒 · 重要更新" : "第25秒 · 赛前判断", "verdict-label"),
+    text("p", payload.stage === "EARLY_PREVIEW" ? "第25秒 · 赛前初稿" : payload.stage === "FINAL_PREGAME" ? "第25秒 · 最终赛前分析" : payload.stage === "UPDATED_PREVIEW" ? "第25秒 · 重要更新" : "第25秒 · 赛前判断", "verdict-label"),
     text("h3", `${winner.name_zh}胜`),
     text(
       "p",
@@ -3061,12 +3071,7 @@ async function refreshScheduleWindow() {
     if (!Array.isArray(next.games) || !Array.isArray(next.teams) || !next.schedule_window) return;
     if (next.public_revision && next.public_revision === state.data.public_revision) {
       if (!activeId && state.data.public_archive && editionState.page === "home") {
-        const list = byId("court-list");
-        const offset = list.scrollTop;
-        if (!byId("court-today").contains(document.activeElement)) {
-          drawSchedule();
-          list.scrollTop = offset;
-        }
+        if (!byId("court-today").contains(document.activeElement)) drawSchedule();
       }
       return;
     }

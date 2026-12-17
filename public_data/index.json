@@ -2,6 +2,381 @@
   "contract_version": "courtvision-public-v1",
   "games": [
     {
+      "game_id": "espn:401910129",
+      "file": "games/espn_401910129.json",
+      "tipoff": "2026-12-17T02:30:00+00:00",
+      "version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+      "public_sha256": "3fed1ce9ae60669470eff697066c542f85c44bb4f3310a89fee4b11ca5d9ea10",
+      "home_record": {
+        "game": {
+          "away": {
+            "abbreviation": "LAL",
+            "accent": "#552583",
+            "espn_team_id": "13",
+            "id": 1610612747,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+            "name": "Los Angeles Lakers",
+            "name_zh": "湖人",
+            "score": 121
+          },
+          "game_type": "regular_season",
+          "home": {
+            "abbreviation": "MIN",
+            "accent": "#0C2340",
+            "espn_team_id": "16",
+            "id": 1610612750,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+            "name": "Minnesota Timberwolves",
+            "name_zh": "森林狼",
+            "score": 118
+          },
+          "id": "espn:401910129",
+          "registered_game": true,
+          "schedule_revision": 1,
+          "season": 2027,
+          "status": "final",
+          "tipoff": "2026-12-17T02:30:00+00:00",
+          "venue": "Target Center",
+          "postgame": null,
+          "homepage_visible": true,
+          "public_summary": true,
+          "archive_entry": {
+            "kind": "pregame_draft",
+            "version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+            "provider_event_id": "401910129",
+            "observed_tipoff": "2026-12-17T02:47Z",
+            "first_play": "2026-12-17T02:47:38Z"
+          }
+        },
+        "prediction": {
+          "status": "locked",
+          "game_id": "espn:401910129",
+          "version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+          "state_revision": 4,
+          "locked_at": "2026-12-17T09:54:58.464582+00:00",
+          "schedule_revision": 1,
+          "version": {
+            "analysis_contract_version": "two-stage-forecast-v1",
+            "base_input_hash": "35ab589741ae408865659de85da9900ca9dcf7b6f7b0a78b0613484ab80628f1",
+            "game_id": "espn:401910129",
+            "game_identity": {
+              "away_team_id": 1610612747,
+              "game_id": "espn:401910129",
+              "home_team_id": 1610612750,
+              "scheduled_tipoff": "2026-12-17T02:30:00+00:00"
+            },
+            "generated_at": "2026-12-16T16:30:54.633582+00:00",
+            "input_cutoff_at": "2026-12-16T16:30:27.493974+00:00",
+            "published_at": "2026-12-16T16:30:57.672464+00:00",
+            "schedule_revision": 1,
+            "stage": "EARLY_PREVIEW",
+            "version_id": "641e9fd9-43d4-420d-b3b9-c453c2713d49",
+            "payload_sha256": "528c501f56f79689a3b72cc71f0298e6b0ba2607d26e17059fd097b64d49e541",
+            "input_snapshot": {
+              "away": {
+                "abbreviation": "LAL",
+                "accent": "#552583",
+                "espn_team_id": "13",
+                "id": 1610612747,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+                "name": "Los Angeles Lakers",
+                "name_zh": "湖人"
+              },
+              "home": {
+                "abbreviation": "MIN",
+                "accent": "#0C2340",
+                "espn_team_id": "16",
+                "id": 1610612750,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+                "name": "Minnesota Timberwolves",
+                "name_zh": "森林狼"
+              },
+              "id": "espn:401910129",
+              "schedule_revision": 1,
+              "tipoff": "2026-12-17T02:30:00+00:00"
+            },
+            "judgment": {
+              "final_prediction": {
+                "evidence_ids": [
+                  "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+                  "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+                  "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+                  "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+                ],
+                "expected_margin": 2.0,
+                "expected_total": 226.5,
+                "win_probability": 0.54,
+                "winner_side": "away"
+              },
+              "pregame_story": {
+                "classification": "subjective_analysis",
+                "evidence_ids": [
+                  "15d3379d119d6c7205a6443978b59cda834a0da2b8b8edd5cf96a72ab3822b2b",
+                  "8e1ca5d2e51618fe9430b3f6d24afc0f2986fcc22af61c3e8896ba91bc6aa835",
+                  "aae7b47e378ee702f8ad261dc46bae484c6c16862440bbfe8984f48e05e95266",
+                  "b1a6f8b7aa45f66e504d29f55218d59d86966036b8363effc79fbb11e4368ce7",
+                  "d745b19e71e60e2554ff062a2fc9d1615013b8408860e28dc0114a4b74095798"
+                ],
+                "statement": "爱德华兹缺阵，东契奇出战成疑，两队后场核心的成色将直接决定这场对攻战的走向。",
+                "title": "狼队缺牙迎湖人\n里夫斯独挑大梁"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "game_id": "espn:401910128",
+      "file": "games/espn_401910128.json",
+      "tipoff": "2026-12-17T01:30:00+00:00",
+      "version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+      "public_sha256": "23eb4dfa59e12f68e93a55c0696c2bac00d28d720b5352678d1752ffac7de51c",
+      "home_record": {
+        "game": {
+          "away": {
+            "abbreviation": "MIL",
+            "accent": "#00471B",
+            "espn_team_id": "15",
+            "id": 1610612749,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+            "name": "Milwaukee Bucks",
+            "name_zh": "雄鹿",
+            "score": 111
+          },
+          "game_type": "regular_season",
+          "home": {
+            "abbreviation": "HOU",
+            "accent": "#CE1141",
+            "espn_team_id": "10",
+            "id": 1610612745,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+            "name": "Houston Rockets",
+            "name_zh": "火箭",
+            "score": 122
+          },
+          "id": "espn:401910128",
+          "registered_game": true,
+          "schedule_revision": 1,
+          "season": 2027,
+          "status": "final",
+          "tipoff": "2026-12-17T01:30:00+00:00",
+          "venue": "Toyota Center (Houston)",
+          "postgame": null,
+          "homepage_visible": true,
+          "public_summary": true,
+          "archive_entry": {
+            "kind": "pregame_draft",
+            "version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+            "provider_event_id": "401910128"
+          }
+        },
+        "prediction": {
+          "status": "locked",
+          "game_id": "espn:401910128",
+          "version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+          "state_revision": 4,
+          "locked_at": "2026-12-17T09:54:52.328679+00:00",
+          "schedule_revision": 1,
+          "version": {
+            "analysis_contract_version": "two-stage-forecast-v1",
+            "base_input_hash": "6f1c9111d0522e8d9def669a3db1ed6660cb7471f5e5537f4220cda050d81f0e",
+            "game_id": "espn:401910128",
+            "game_identity": {
+              "away_team_id": 1610612749,
+              "game_id": "espn:401910128",
+              "home_team_id": 1610612745,
+              "scheduled_tipoff": "2026-12-17T01:30:00+00:00"
+            },
+            "generated_at": "2026-12-16T16:33:25.908751+00:00",
+            "input_cutoff_at": "2026-12-16T16:33:07.030751+00:00",
+            "published_at": "2026-12-16T16:33:27.984064+00:00",
+            "schedule_revision": 1,
+            "stage": "EARLY_PREVIEW",
+            "version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+            "payload_sha256": "7c24aaa56f98379c6bd763386e30bb63ba6257dbe6a031d0417fe1c8e7e68dfb",
+            "input_snapshot": {
+              "away": {
+                "abbreviation": "MIL",
+                "accent": "#00471B",
+                "espn_team_id": "15",
+                "id": 1610612749,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+                "name": "Milwaukee Bucks",
+                "name_zh": "雄鹿"
+              },
+              "home": {
+                "abbreviation": "HOU",
+                "accent": "#CE1141",
+                "espn_team_id": "10",
+                "id": 1610612745,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+                "name": "Houston Rockets",
+                "name_zh": "火箭"
+              },
+              "id": "espn:401910128",
+              "schedule_revision": 1,
+              "tipoff": "2026-12-17T01:30:00+00:00"
+            },
+            "judgment": {
+              "final_prediction": {
+                "evidence_ids": [
+                  "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+                  "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+                  "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+                  "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+                  "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+                  "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+                ],
+                "expected_margin": 13.0,
+                "expected_total": 226.5,
+                "win_probability": 0.83,
+                "winner_side": "home"
+              },
+              "pregame_story": {
+                "classification": "subjective_analysis",
+                "evidence_ids": [
+                  "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+                  "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+                  "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+                  "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+                  "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+                  "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+                ],
+                "statement": "火箭刚吞下两连败，三分手感冰凉；雄鹿内线缺了特纳，客场挑战丰田中心。",
+                "title": "火箭主场迎雄鹿\n杜兰特率队止颓"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "game_id": "espn:401910120",
+      "file": "games/espn_401910120.json",
+      "tipoff": "2026-12-17T00:00:00+00:00",
+      "version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+      "public_sha256": "867f87fd10b018a5cfb1f99682179264d5ad80aea55116f961dd5b2f4ccb8630",
+      "home_record": {
+        "game": {
+          "away": {
+            "abbreviation": "GS",
+            "accent": "#1D428A",
+            "espn_team_id": "9",
+            "id": 1610612744,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+            "name": "Golden State Warriors",
+            "name_zh": "勇士",
+            "score": 106
+          },
+          "game_type": "regular_season",
+          "home": {
+            "abbreviation": "IND",
+            "accent": "#FDBB30",
+            "espn_team_id": "11",
+            "id": 1610612754,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+            "name": "Indiana Pacers",
+            "name_zh": "步行者",
+            "score": 129
+          },
+          "id": "espn:401910120",
+          "registered_game": true,
+          "schedule_revision": 1,
+          "season": 2027,
+          "status": "final",
+          "tipoff": "2026-12-17T00:00:00+00:00",
+          "venue": "Gainbridge Fieldhouse",
+          "postgame": null,
+          "homepage_visible": true,
+          "public_summary": true,
+          "archive_entry": {
+            "kind": "pregame_draft",
+            "version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+            "provider_event_id": "401910120"
+          }
+        },
+        "prediction": {
+          "status": "locked",
+          "game_id": "espn:401910120",
+          "version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+          "state_revision": 4,
+          "locked_at": "2026-12-17T09:54:46.886360+00:00",
+          "schedule_revision": 1,
+          "version": {
+            "analysis_contract_version": "two-stage-forecast-v1",
+            "base_input_hash": "bc90e3e00a0875ed2140cef16e0156afe7d9d6e11ac02aceaa94935b5c429e67",
+            "game_id": "espn:401910120",
+            "game_identity": {
+              "away_team_id": 1610612744,
+              "game_id": "espn:401910120",
+              "home_team_id": 1610612754,
+              "scheduled_tipoff": "2026-12-17T00:00:00+00:00"
+            },
+            "generated_at": "2026-12-16T16:31:24.433406+00:00",
+            "input_cutoff_at": "2026-12-16T16:31:19.612107+00:00",
+            "published_at": "2026-12-16T16:31:27.074377+00:00",
+            "schedule_revision": 1,
+            "stage": "EARLY_PREVIEW",
+            "version_id": "53e585f5-1e2e-4c69-87b5-e37338eb670b",
+            "payload_sha256": "4d3a3447ea62ff0086819509b4349e0f93dcf9450553d76afc800b3f73019e57",
+            "input_snapshot": {
+              "away": {
+                "abbreviation": "GS",
+                "accent": "#1D428A",
+                "espn_team_id": "9",
+                "id": 1610612744,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+                "name": "Golden State Warriors",
+                "name_zh": "勇士"
+              },
+              "home": {
+                "abbreviation": "IND",
+                "accent": "#FDBB30",
+                "espn_team_id": "11",
+                "id": 1610612754,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+                "name": "Indiana Pacers",
+                "name_zh": "步行者"
+              },
+              "id": "espn:401910120",
+              "schedule_revision": 1,
+              "tipoff": "2026-12-17T00:00:00+00:00"
+            },
+            "judgment": {
+              "final_prediction": {
+                "evidence_ids": [
+                  "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+                  "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+                  "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+                  "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+                  "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+                  "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+                ],
+                "expected_margin": 4.0,
+                "expected_total": 233.0,
+                "win_probability": 0.6,
+                "winner_side": "home"
+              },
+              "pregame_story": {
+                "classification": "subjective_analysis",
+                "evidence_ids": [
+                  "2fcf01403ca41bcab9e1448d323eec568e9fbe31ce69ef2ef0d78c6f002e3624",
+                  "7fe4cc56c69f2477d2c6b33be7206ec69a1a84c589aebf15252a8792b2615762",
+                  "8b21f2d52c8fe776126f49e089e80fb0a05fa8361433c004ed848441a87c1eca",
+                  "c7a15d369f6965a60d4e5e94f9228433cb659bd33624e40f750b4112f8753724",
+                  "cd149fd011186c5ea968950d8004b8c1289d9c00facfda4dbcb9845a1ffd7c8f",
+                  "f2c02b4724fef2e7d4025b94fa0bc9b7653b315d765d94256dbf2f04212f48fd"
+                ],
+                "statement": "步行者想用内线体量压住勇士的小阵容，勇士则指望外线火力把比赛拖进对攻。",
+                "title": "内线体量压小阵\n外线火力定节奏"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "game_id": "espn:401909884",
       "file": "games/espn_401909884.json",
       "tipoff": "2026-10-28T23:00:00+00:00",
@@ -3822,5 +4197,5 @@
       }
     }
   ],
-  "published_at": "2026-10-29T13:16:01.933083+00:00"
+  "published_at": "2026-12-17T10:35:16.319540+00:00"
 }

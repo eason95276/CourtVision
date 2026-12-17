@@ -78,6 +78,8 @@ def choose(v, keys):
 
 def game_projection(raw):
     g = choose(raw, GAME_KEYS)
+    if isinstance(g.get('season_form'), dict):
+        g['season_form'].pop('comparison_options', None)
     g['source'] = choose(raw.get('source'), {'schedule_captured_at'})
     g['missing'] = g.get('missing') or []
     g['technical'] = choose(raw.get('technical'), {'cutoff', 'fact_context_cutoff', 'source_label'})
@@ -172,6 +174,9 @@ def home_record(record):
     """Small, same-version home view; full article/context is loaded on navigation."""
     game = choose(record['game'], {'id', 'tipoff', 'status', 'home', 'away', 'venue', 'game_type', 'season', 'schedule_revision', 'registered_game', 'schedule_catalog_fact', 'postgame'})
     game.update(homepage_visible=True, public_summary=True)
+    if record['game'].get('archive_entry'):
+        game['archive_entry'] = choose(record['game']['archive_entry'], {
+            'kind', 'version_id', 'observed_tipoff', 'first_play', 'provider_event_id'})
     selection = record['prediction']
     version = selection.get('version')
     slim = choose(selection, {'status', 'game_id', 'version_id', 'state_revision', 'locked_at', 'lock_reason', 'schedule_revision'})

@@ -1,0 +1,1859 @@
+{
+  "contract_version": "courtvision-public-v1",
+  "game": {
+    "away": {
+      "abbreviation": "MIL",
+      "accent": "#00471B",
+      "espn_team_id": "15",
+      "id": 1610612749,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+      "name": "Milwaukee Bucks",
+      "name_zh": "雄鹿",
+      "score": 111
+    },
+    "game_type": "regular_season",
+    "home": {
+      "abbreviation": "HOU",
+      "accent": "#CE1141",
+      "espn_team_id": "10",
+      "id": 1610612745,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "name": "Houston Rockets",
+      "name_zh": "火箭",
+      "score": 122
+    },
+    "id": "espn:401910128",
+    "neutral_site": false,
+    "registered_game": true,
+    "schedule_revision": 1,
+    "season": 2027,
+    "season_start": 2026,
+    "source": {
+      "schedule_captured_at": "2026-12-16T16:05:36.222154+00:00"
+    },
+    "status": "final",
+    "tipoff": "2026-12-17T01:30:00+00:00",
+    "venue": "Toyota Center (Houston)",
+    "postgame": null,
+    "technical": {
+      "cutoff": "2026-12-16T16:33:07.030751+00:00",
+      "source_label": "赛前初稿 · 赛后收录"
+    },
+    "missing": [],
+    "roster_context": {
+      "teams": {}
+    },
+    "homepage_visible": true,
+    "archive_entry": {
+      "kind": "pregame_draft",
+      "version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+      "provider_event_id": "401910128"
+    }
+  },
+  "prediction": {
+    "status": "locked",
+    "game_id": "espn:401910128",
+    "version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+    "state_revision": 4,
+    "locked_at": "2026-12-17T09:54:52.328679+00:00",
+    "schedule_revision": 1,
+    "version": {
+      "analysis_contract_version": "two-stage-forecast-v1",
+      "base_input_hash": "6f1c9111d0522e8d9def669a3db1ed6660cb7471f5e5537f4220cda050d81f0e",
+      "editorial_material": [
+        {
+          "pregame_plan": {
+            "key_matchup": "Durant/Thompson attacking a Turner-less Milwaukee interior",
+            "lineups": [
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Tari Eason",
+                  "Reed Sheppard",
+                  "Clint Capela",
+                  "Marcus Smart",
+                  "Steven Adams"
+                ],
+                "evidence_ids": [
+                  "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+                  "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+                ],
+                "players": [
+                  "Fred VanVleet",
+                  "Amen Thompson",
+                  "Kevin Durant",
+                  "Jabari Smith Jr.",
+                  "Alperen Sengun"
+                ],
+                "rationale": "No confirmed starters available. VanVleet is not listed on the injury report, and Durant, Thompson and Smith Jr. have been the recent core. Sengun is questionable with illness, so Capela or Adams would start at center if he sits.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Nate Ament",
+                  "Gary Trent Jr.",
+                  "AJ Green",
+                  "Caris LeVert",
+                  "Jericho Sims"
+                ],
+                "evidence_ids": [
+                  "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+                  "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+                ],
+                "players": [
+                  "Tyler Herro",
+                  "Ryan Rollins",
+                  "Kyle Kuzma",
+                  "Brayden Burries",
+                  "Kel'el Ware"
+                ],
+                "rationale": "No confirmed starters. Herro, Rollins and Ware have led recent games, Kuzma is probable, and Burries has played alongside them. Turner and Jaquez are out; Ament is questionable with back spasms and would slide in if available.",
+                "side": "away"
+              }
+            ],
+            "player_usage": [
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9"
+                ],
+                "minutes_max": 38,
+                "minutes_min": 34,
+                "player_name": "Kevin Durant",
+                "rationale": "Logged 37, 38 and 34 minutes in his last three games as Houston's primary scorer and closer.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9"
+                ],
+                "minutes_max": 42,
+                "minutes_min": 36,
+                "player_name": "Amen Thompson",
+                "rationale": "Two-way engine recently logging 38-42 minutes, including 42 against New York.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+                ],
+                "minutes_max": 34,
+                "minutes_min": 0,
+                "player_name": "Alperen Sengun",
+                "rationale": "Questionable with illness; roughly 30-34 minutes if cleared, zero if he sits as he did against New York.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9"
+                ],
+                "minutes_max": 38,
+                "minutes_min": 32,
+                "player_name": "Tyler Herro",
+                "rationale": "Milwaukee's primary creator, logging 32-38 minutes in recent games.",
+                "side": "away"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+                ],
+                "minutes_max": 34,
+                "minutes_min": 26,
+                "player_name": "Kyle Kuzma",
+                "rationale": "Probable with adductor management, so his workload may be trimmed from a normal starter role.",
+                "side": "away"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+                ],
+                "minutes_max": 30,
+                "minutes_min": 0,
+                "player_name": "Nate Ament",
+                "rationale": "Questionable with a lumbar spasm; roughly 25-32 minutes when active, zero if he sits.",
+                "side": "away"
+              }
+            ],
+            "uncertainty": [
+              "Sengun's illness status at tip determines Houston's starting center.",
+              "Nate Ament's back-spasm status and whether he starts or comes off the bench.",
+              "Kuzma's adductor management could trim his minutes below the estimate.",
+              "If Sengun sits, whether Capela or Adams gets the primary center minutes."
+            ]
+          }
+        }
+      ],
+      "game_id": "espn:401910128",
+      "game_identity": {
+        "away_team_id": 1610612749,
+        "game_id": "espn:401910128",
+        "home_team_id": 1610612745,
+        "scheduled_tipoff": "2026-12-17T01:30:00+00:00"
+      },
+      "generated_at": "2026-12-16T16:33:25.908751+00:00",
+      "input_cutoff_at": "2026-12-16T16:33:07.030751+00:00",
+      "input_snapshot": {
+        "away": {
+          "abbreviation": "MIL",
+          "accent": "#00471B",
+          "espn_team_id": "15",
+          "id": 1610612749,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+          "name": "Milwaukee Bucks",
+          "name_zh": "雄鹿"
+        },
+        "home": {
+          "abbreviation": "HOU",
+          "accent": "#CE1141",
+          "espn_team_id": "10",
+          "id": 1610612745,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+          "name": "Houston Rockets",
+          "name_zh": "火箭"
+        },
+        "id": "espn:401910128",
+        "matchup_history": {
+          "away_team_id": 1610612749,
+          "context_hash": "7771482a5269ccbb8628e9bea382d7fcab24c2e561d3516128f56163b3e9891a",
+          "cutoff": "2026-12-16T16:24:41.506685+00:00",
+          "game_id": "espn:401910128",
+          "home_team_id": 1610612745,
+          "matchup_relevance": "medium",
+          "meeting_count": 31,
+          "meetings": [
+            {
+              "away_score": 123,
+              "away_team_id": 1610612749,
+              "game_id": "0022100386",
+              "home_margin": -9,
+              "home_score": 114,
+              "home_team_id": 1610612745,
+              "is_playoffs": false,
+              "played_at": "2021-12-10T20:00:00",
+              "season_start": 2021,
+              "series_key": null,
+              "winner_team_id": 1610612749
+            },
+            {
+              "away_score": 106,
+              "away_team_id": 1610612745,
+              "game_id": "0022100473",
+              "home_margin": 20,
+              "home_score": 126,
+              "home_team_id": 1610612749,
+              "is_playoffs": false,
+              "played_at": "2021-12-22T20:00:00",
+              "season_start": 2021,
+              "series_key": null,
+              "winner_team_id": 1610612749
+            },
+            {
+              "away_score": 105,
+              "away_team_id": 1610612745,
+              "game_id": "0022200033",
+              "home_margin": 20,
+              "home_score": 125,
+              "home_team_id": 1610612749,
+              "is_playoffs": false,
+              "played_at": "2022-10-22T20:00:00",
+              "season_start": 2022,
+              "series_key": null,
+              "winner_team_id": 1610612749
+            },
+            {
+              "away_score": 92,
+              "away_team_id": 1610612749,
+              "game_id": "0022200401",
+              "home_margin": 5,
+              "home_score": 97,
+              "home_team_id": 1610612745,
+              "is_playoffs": false,
+              "played_at": "2022-12-11T19:00:00",
+              "season_start": 2022,
+              "series_key": null,
+              "winner_team_id": 1610612745
+            },
+            {
+              "away_score": 119,
+              "away_team_id": 1610612745,
+              "game_id": "0022300346",
+              "home_margin": 9,
+              "home_score": 128,
+              "home_team_id": 1610612749,
+              "is_playoffs": false,
+              "played_at": "2023-12-17T19:00:00",
+              "season_start": 2023,
+              "series_key": null,
+              "winner_team_id": 1610612749
+            },
+            {
+              "away_score": 108,
+              "away_team_id": 1610612749,
+              "game_id": "0022300496",
+              "home_margin": 4,
+              "home_score": 112,
+              "home_team_id": 1610612745,
+              "is_playoffs": false,
+              "played_at": "2024-01-06T20:00:00",
+              "season_start": 2023,
+              "series_key": null,
+              "winner_team_id": 1610612745
+            },
+            {
+              "away_score": 100,
+              "away_team_id": 1610612745,
+              "game_id": "0022400248",
+              "home_margin": 1,
+              "home_score": 101,
+              "home_team_id": 1610612749,
+              "is_playoffs": false,
+              "played_at": "2024-11-18T20:00:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612749
+            },
+            {
+              "away_score": 97,
+              "away_team_id": 1610612749,
+              "game_id": "0022400831",
+              "home_margin": 3,
+              "home_score": 100,
+              "home_team_id": 1610612745,
+              "is_playoffs": false,
+              "played_at": "2025-02-25T20:00:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612745
+            },
+            {
+              "away_score": 122,
+              "away_team_id": 1610612745,
+              "game_id": "0022500191",
+              "home_margin": -7,
+              "home_score": 115,
+              "home_team_id": 1610612749,
+              "is_playoffs": false,
+              "played_at": "2025-11-09T15:30:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612745
+            },
+            {
+              "away_score": 113,
+              "away_team_id": 1610612749,
+              "game_id": "0022501110",
+              "home_margin": 6,
+              "home_score": 119,
+              "home_team_id": 1610612745,
+              "is_playoffs": false,
+              "played_at": "2026-04-01T20:00:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612745
+            }
+          ],
+          "most_recent_meeting": {
+            "away_score": 113,
+            "away_team_id": 1610612749,
+            "game_id": "0022501110",
+            "home_margin": 6,
+            "home_score": 119,
+            "home_team_id": 1610612745,
+            "is_playoffs": false,
+            "played_at": "2026-04-01T20:00:00",
+            "season_start": 2025,
+            "series_key": null,
+            "winner_team_id": 1610612745
+          },
+          "numeric_model_usage": false,
+          "relevance_reasons": [
+            "multiple_recent_regular_season_meetings"
+          ],
+          "series_summary": null,
+          "source_semantics": "local historical games strictly before cutoff; team statistics when available",
+          "status": "available"
+        },
+        "official_injury_report": {
+          "captured_at": "2026-12-16T16:16:52.645202+00:00",
+          "coverage": "complete",
+          "game_id": "espn:401910128",
+          "parser_version": "nba-official-injury-live-v3",
+          "records": [
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Alperen Sengun",
+              "reason": "Injury/Illness - Illness",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612745
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Julian Phillips",
+              "reason": "G League - Two-Way",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612745
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Quadir Copeland",
+              "reason": "G League - Two-Way",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612745
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Bogoljub Markovic",
+              "reason": "G League - On Assignment",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612749
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Jaime Jaquez Jr.",
+              "reason": "Injury/Illness - Left Ankle Inflammation",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612749
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Kam Jones",
+              "reason": "G League - Two-Way",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612749
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Kasparas Jakucionis",
+              "reason": "G League - On Assignment",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612749
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Kyle Kuzma",
+              "reason": "Injury/Illness - Right Adductor Injury Management",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "probable",
+              "team_id": 1610612749
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Myles Turner",
+              "reason": "Injury/Illness - Right MCLSprain",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "out",
+              "team_id": 1610612749
+            },
+            {
+              "captured_at": "2026-12-16T16:16:52.645202+00:00",
+              "game_id": "espn:401910128",
+              "parser_version": "nba-official-injury-live-v3",
+              "player_name": "Nate Ament",
+              "reason": "Injury/Illness - Lumbar Spine Spasm",
+              "source_published_at": "2026-12-16T16:15:00+00:00",
+              "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+              "status": "questionable",
+              "team_id": 1610612749
+            }
+          ],
+          "report_date": "2026-12-16",
+          "report_id": "8d26dd5d2d21d86a7d9f0bbfa8d4837e0700b08074c33e8553f2ff162b941ac6",
+          "report_time": "11:15",
+          "source_published_at": "2026-12-16T16:15:00+00:00",
+          "source_sha256": "0433a8af5d0ba4cc9a26d3535de6d4f375e84960dc611813fb39e0065a1b5c96",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_15AM.pdf",
+          "status": "published"
+        },
+        "roster_context": {
+          "teams": {
+            "away": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-16T16:05:46.579490+00:00",
+                "players": [
+                  {
+                    "name": "Nate Ament",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Brayden Burries",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Ousmane Dieng",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "AJ Green",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Tyler Herro",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Kasparas Jakucionis",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Jaime Jaquez Jr.",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Kam Jones",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Kyle Kuzma",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Caris LeVert",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Bogoljub Markovic",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Pete Nance",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Ryan Rollins",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Cormac Ryan",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Jericho Sims",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Gary Trent Jr.",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Myles Turner",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "name": "Kel'el Ware",
+                    "player_id": null,
+                    "team_id": 1610612749
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-16T16:05:46.579490+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-16T16:05:46.579490+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "01444d91e8a9c0efc018353bf8f076a995959280675edffe7f657d453a4517ef",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/mil/milwaukee-bucks"
+                },
+                "status": "available",
+                "team_id": 1610612749
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612749
+            },
+            "home": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-16T16:05:45.991486+00:00",
+                "players": [
+                  {
+                    "name": "Steven Adams",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Bogdan Bogdanovic",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Clint Capela",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Quadir Copeland",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Isaiah Crawford",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Kevin Durant",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Tari Eason",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Julian Phillips",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Alperen Sengun",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Reed Sheppard",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Marcus Smart",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Jabari Smith Jr.",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Jae'Sean Tate",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Amen Thompson",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Bruce Thornton",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Oscar Tshiebwe",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "name": "Fred VanVleet",
+                    "player_id": null,
+                    "team_id": 1610612745
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-16T16:05:45.991486+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-16T16:05:45.991486+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "59ec5a6197f78df019477410c7436094218fbed48cdb096c8389c3e0fe24e54b",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/hou/houston-rockets"
+                },
+                "status": "available",
+                "team_id": 1610612745
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612745
+            }
+          }
+        },
+        "schedule_revision": 1,
+        "season_form": {
+          "competition_scope": "regular_season; previous-season windows retain their original labels",
+          "context_hash": "815eb2e6beed40766f1b48d52477e1644fd90caaadb04910d237dff73fbf1e00",
+          "cutoff": "2026-12-16T16:24:41.506685+00:00",
+          "game_id": "espn:401910128",
+          "numeric_model_usage": false,
+          "season_start": 2026,
+          "source": "captured_results_before_cutoff",
+          "status": "available",
+          "teams": {
+            "away": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910109",
+                  "espn:401910090",
+                  "espn:401937112",
+                  "espn:401937097",
+                  "espn:401910080"
+                ],
+                "games": 5,
+                "points_against_per_game": 124.8,
+                "points_for_per_game": 109.8,
+                "status": "available",
+                "win_rate": 0.2
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910109",
+                  "espn:401910090",
+                  "espn:401937112",
+                  "espn:401937097",
+                  "espn:401910080"
+                ],
+                "games": 5,
+                "points_against_per_game": 124.8,
+                "points_for_per_game": 109.8,
+                "status": "available",
+                "win_rate": 0.2
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910109",
+                  "espn:401910090",
+                  "espn:401937112",
+                  "espn:401937097",
+                  "espn:401910080"
+                ],
+                "games": 5,
+                "points_against_per_game": 124.8,
+                "points_for_per_game": 109.8,
+                "status": "available",
+                "win_rate": 0.2
+              },
+              "current_season_game_ids": [
+                "espn:401910080",
+                "espn:401910090",
+                "espn:401910109",
+                "espn:401937097",
+                "espn:401937112"
+              ],
+              "current_season_games": 5,
+              "last_result": {
+                "away_team_name": "Milwaukee Bucks",
+                "captured_at": "2026-12-16T16:08:53.733417+00:00",
+                "game_id": "espn:401910109",
+                "home_team_name": "Dallas Mavericks",
+                "key_player_results": [
+                  {
+                    "assists": 4,
+                    "full_name": "Ryan Rollins",
+                    "minutes": 32.0,
+                    "points": 24,
+                    "rebounds": 3,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "assists": 4,
+                    "full_name": "Brayden Burries",
+                    "minutes": 25.0,
+                    "points": 21,
+                    "rebounds": 6,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "assists": 0,
+                    "full_name": "Nate Ament",
+                    "minutes": 32.0,
+                    "points": 19,
+                    "rebounds": 4,
+                    "team_id": 1610612749
+                  },
+                  {
+                    "assists": 3,
+                    "full_name": "Kel'el Ware",
+                    "minutes": 32.0,
+                    "points": 12,
+                    "rebounds": 8,
+                    "team_id": 1610612749
+                  }
+                ],
+                "opponent_name": "Dallas Mavericks",
+                "opponent_score": 119,
+                "opponent_team_id": 1610612742,
+                "played_at": "2026-12-15T01:00:00+00:00",
+                "result_id": "bc9e935c4f9343875258f76826f3f7fd992b1235ca0be994ce1fe86905639db1",
+                "source_payload_sha256": "47eaf198e7e3d50223ca28c5ca1fd41dd65ef203d5c31c29ec633b28fb14c1d7",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910109",
+                "team_score": 104,
+                "team_side": "away",
+                "won": false
+              },
+              "previous_last10": {
+                "first_game_date": "2026-03-28T15:00:00",
+                "game_ids": [
+                  "0022501076",
+                  "0022501082",
+                  "0022500652",
+                  "0022501110",
+                  "0022501126",
+                  "0022501135",
+                  "0022501150",
+                  "0022501160",
+                  "0022501179",
+                  "0022501191"
+                ],
+                "games": 10,
+                "last_game_date": "2026-04-12T18:00:00",
+                "point_margin_per_game": -7.9,
+                "points_against_per_game": 118.7,
+                "points_for_per_game": 110.8,
+                "rebounds_per_game": 40.7,
+                "status": "available",
+                "three_pct": 0.39072847682119205,
+                "turnovers_per_game": 17.0,
+                "win_rate": 0.3
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [],
+                "last_observed_round": null,
+                "observed_games": 0,
+                "observed_losses": null,
+                "observed_wins": null,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "no_local_games"
+              },
+              "previous_season_games": 82,
+              "recent_games": [
+                {
+                  "away_team_name": "Milwaukee Bucks",
+                  "captured_at": "2026-12-16T16:08:53.733417+00:00",
+                  "game_id": "espn:401910109",
+                  "home_team_name": "Dallas Mavericks",
+                  "key_player_results": [
+                    {
+                      "assists": 4,
+                      "full_name": "Ryan Rollins",
+                      "minutes": 32.0,
+                      "points": 24,
+                      "rebounds": 3,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Brayden Burries",
+                      "minutes": 25.0,
+                      "points": 21,
+                      "rebounds": 6,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 0,
+                      "full_name": "Nate Ament",
+                      "minutes": 32.0,
+                      "points": 19,
+                      "rebounds": 4,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Kel'el Ware",
+                      "minutes": 32.0,
+                      "points": 12,
+                      "rebounds": 8,
+                      "team_id": 1610612749
+                    }
+                  ],
+                  "opponent_name": "Dallas Mavericks",
+                  "opponent_score": 119,
+                  "opponent_team_id": 1610612742,
+                  "played_at": "2026-12-15T01:00:00+00:00",
+                  "result_id": "bc9e935c4f9343875258f76826f3f7fd992b1235ca0be994ce1fe86905639db1",
+                  "source_payload_sha256": "47eaf198e7e3d50223ca28c5ca1fd41dd65ef203d5c31c29ec633b28fb14c1d7",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910109",
+                  "team_score": 104,
+                  "team_side": "away",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Milwaukee Bucks",
+                  "captured_at": "2026-12-16T16:08:53.890852+00:00",
+                  "game_id": "espn:401910090",
+                  "home_team_name": "Memphis Grizzlies",
+                  "key_player_results": [
+                    {
+                      "assists": 3,
+                      "full_name": "Jaime Jaquez Jr.",
+                      "minutes": 31.0,
+                      "points": 22,
+                      "rebounds": 0,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Tyler Herro",
+                      "minutes": 32.0,
+                      "points": 17,
+                      "rebounds": 1,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Brayden Burries",
+                      "minutes": 25.0,
+                      "points": 14,
+                      "rebounds": 1,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 0,
+                      "full_name": "Kel'el Ware",
+                      "minutes": 27.0,
+                      "points": 13,
+                      "rebounds": 9,
+                      "team_id": 1610612749
+                    }
+                  ],
+                  "opponent_name": "Memphis Grizzlies",
+                  "opponent_score": 136,
+                  "opponent_team_id": 1610612763,
+                  "played_at": "2026-12-12T22:00:00+00:00",
+                  "result_id": "65eb218d3753a3753eabce222df5d971524aeca2e6224836bde96a77fa271315",
+                  "source_payload_sha256": "07ac17784a0df7fda883daee4b70faba3d6b944c33d6dfba241e0d34242e4301",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+                  "team_score": 103,
+                  "team_side": "away",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Toronto Raptors",
+                  "captured_at": "2026-12-16T16:08:54.125179+00:00",
+                  "game_id": "espn:401937112",
+                  "home_team_name": "Milwaukee Bucks",
+                  "key_player_results": [
+                    {
+                      "assists": 7,
+                      "full_name": "Tyler Herro",
+                      "minutes": 38.0,
+                      "points": 25,
+                      "rebounds": 5,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 5,
+                      "full_name": "Jaime Jaquez Jr.",
+                      "minutes": 32.0,
+                      "points": 20,
+                      "rebounds": 7,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Nate Ament",
+                      "minutes": 25.0,
+                      "points": 19,
+                      "rebounds": 5,
+                      "team_id": 1610612749
+                    },
+                    {
+                      "assists": 2,
+                      "full_name": "Brayden Burries",
+                      "minutes": 26.0,
+                      "points": 13,
+                      "rebounds": 8,
+                      "team_id": 1610612749
+                    }
+                  ],
+                  "opponent_name": "Toronto Raptors",
+                  "opponent_score": 130,
+                  "opponent_team_id": 1610612761,
+                  "played_at": "2026-12-11T01:00:00+00:00",
+                  "result_id": "34d3ad62740bde8fe418bb1b0eb1ea290480b2c59cbff3625204014b9604f75f",
+                  "source_payload_sha256": "f6fad485a9c2052621e3198667ee58ffbdc81724969ef1d53132281d0d94f498",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937112",
+                  "team_score": 119,
+                  "team_side": "home",
+                  "won": false
+                }
+              ],
+              "regular_season_game_number": null,
+              "team_id": 1610612749
+            },
+            "home": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910111",
+                  "espn:401910101",
+                  "espn:401937117",
+                  "espn:401937096",
+                  "espn:401910072",
+                  "espn:401910064"
+                ],
+                "games": 6,
+                "points_against_per_game": 111.66666666666667,
+                "points_for_per_game": 115.16666666666667,
+                "status": "available",
+                "win_rate": 0.6666666666666666
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910111",
+                  "espn:401910101",
+                  "espn:401937117",
+                  "espn:401937096",
+                  "espn:401910072",
+                  "espn:401910064"
+                ],
+                "games": 6,
+                "points_against_per_game": 111.66666666666667,
+                "points_for_per_game": 115.16666666666667,
+                "status": "available",
+                "win_rate": 0.6666666666666666
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910111",
+                  "espn:401910101",
+                  "espn:401937117",
+                  "espn:401937096",
+                  "espn:401910072"
+                ],
+                "games": 5,
+                "points_against_per_game": 113.0,
+                "points_for_per_game": 116.2,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_season_game_ids": [
+                "espn:401910064",
+                "espn:401910072",
+                "espn:401910101",
+                "espn:401910111",
+                "espn:401937096",
+                "espn:401937117"
+              ],
+              "current_season_games": 6,
+              "last_result": {
+                "away_team_name": "New York Knicks",
+                "captured_at": "2026-12-16T16:08:53.153450+00:00",
+                "game_id": "espn:401910111",
+                "home_team_name": "Houston Rockets",
+                "key_player_results": [
+                  {
+                    "assists": 3,
+                    "full_name": "Kevin Durant",
+                    "minutes": 37.0,
+                    "points": 27,
+                    "rebounds": 9,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "assists": 6,
+                    "full_name": "Amen Thompson",
+                    "minutes": 42.0,
+                    "points": 26,
+                    "rebounds": 17,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "assists": 4,
+                    "full_name": "Jabari Smith Jr.",
+                    "minutes": 38.0,
+                    "points": 17,
+                    "rebounds": 8,
+                    "team_id": 1610612745
+                  },
+                  {
+                    "assists": 3,
+                    "full_name": "Tari Eason",
+                    "minutes": 37.0,
+                    "points": 16,
+                    "rebounds": 7,
+                    "team_id": 1610612745
+                  }
+                ],
+                "opponent_name": "New York Knicks",
+                "opponent_score": 113,
+                "opponent_team_id": 1610612752,
+                "played_at": "2026-12-15T01:30:00+00:00",
+                "result_id": "77ffbef817a4882843afc8d2a67cfdc4c7a04df28fb04b6da86811716549f8fd",
+                "source_payload_sha256": "3aa72392f05ac20154fcba9c79dd572a4c7f82fbe40d644e8b8c22c2d07b5957",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910111",
+                "team_score": 107,
+                "team_side": "home",
+                "won": false
+              },
+              "previous_last10": {
+                "first_game_date": "2026-04-07T23:00:00",
+                "game_ids": [
+                  "0022501157",
+                  "0022501169",
+                  "0022501178",
+                  "0022501194",
+                  "0042500171",
+                  "0042500172",
+                  "0042500173",
+                  "0042500174",
+                  "0042500175",
+                  "0042500176"
+                ],
+                "games": 10,
+                "last_game_date": "2026-05-01T21:30:00",
+                "point_margin_per_game": 3.7,
+                "points_against_per_game": 105.1,
+                "points_for_per_game": 108.8,
+                "rebounds_per_game": 46.0,
+                "status": "available",
+                "three_pct": 0.3056379821958457,
+                "turnovers_per_game": 13.2,
+                "win_rate": 0.5
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [
+                  "0042500171",
+                  "0042500172",
+                  "0042500173",
+                  "0042500174",
+                  "0042500175",
+                  "0042500176"
+                ],
+                "last_observed_round": 1,
+                "observed_games": 6,
+                "observed_losses": 4,
+                "observed_wins": 2,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "available"
+              },
+              "previous_season_games": 88,
+              "recent_games": [
+                {
+                  "away_team_name": "New York Knicks",
+                  "captured_at": "2026-12-16T16:08:53.153450+00:00",
+                  "game_id": "espn:401910111",
+                  "home_team_name": "Houston Rockets",
+                  "key_player_results": [
+                    {
+                      "assists": 3,
+                      "full_name": "Kevin Durant",
+                      "minutes": 37.0,
+                      "points": 27,
+                      "rebounds": 9,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 6,
+                      "full_name": "Amen Thompson",
+                      "minutes": 42.0,
+                      "points": 26,
+                      "rebounds": 17,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 4,
+                      "full_name": "Jabari Smith Jr.",
+                      "minutes": 38.0,
+                      "points": 17,
+                      "rebounds": 8,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 3,
+                      "full_name": "Tari Eason",
+                      "minutes": 37.0,
+                      "points": 16,
+                      "rebounds": 7,
+                      "team_id": 1610612745
+                    }
+                  ],
+                  "opponent_name": "New York Knicks",
+                  "opponent_score": 113,
+                  "opponent_team_id": 1610612752,
+                  "played_at": "2026-12-15T01:30:00+00:00",
+                  "result_id": "77ffbef817a4882843afc8d2a67cfdc4c7a04df28fb04b6da86811716549f8fd",
+                  "source_payload_sha256": "3aa72392f05ac20154fcba9c79dd572a4c7f82fbe40d644e8b8c22c2d07b5957",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910111",
+                  "team_score": 107,
+                  "team_side": "home",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Houston Rockets",
+                  "captured_at": "2026-12-16T16:08:53.627654+00:00",
+                  "game_id": "espn:401910101",
+                  "home_team_name": "Chicago Bulls",
+                  "key_player_results": [
+                    {
+                      "assists": 1,
+                      "full_name": "Amen Thompson",
+                      "minutes": 38.0,
+                      "points": 31,
+                      "rebounds": 7,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 6,
+                      "full_name": "Kevin Durant",
+                      "minutes": 38.0,
+                      "points": 26,
+                      "rebounds": 3,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 11,
+                      "full_name": "Alperen Sengun",
+                      "minutes": 33.0,
+                      "points": 18,
+                      "rebounds": 8,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 1,
+                      "full_name": "Tari Eason",
+                      "minutes": 23.0,
+                      "points": 10,
+                      "rebounds": 4,
+                      "team_id": 1610612745
+                    }
+                  ],
+                  "opponent_name": "Chicago Bulls",
+                  "opponent_score": 115,
+                  "opponent_team_id": 1610612741,
+                  "played_at": "2026-12-13T23:00:00+00:00",
+                  "result_id": "2119a807a6fe1b905be58c9c95008695a2d16429295ee032c4b72f92bff5f25e",
+                  "source_payload_sha256": "e1fe6b45189b60cb161e5d7fd01dbc875552af42122568ab7907b5765312b08a",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910101",
+                  "team_score": 107,
+                  "team_side": "away",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Houston Rockets",
+                  "captured_at": "2026-12-16T16:08:53.458331+00:00",
+                  "game_id": "espn:401937117",
+                  "home_team_name": "LA Clippers",
+                  "key_player_results": [
+                    {
+                      "assists": 8,
+                      "full_name": "Kevin Durant",
+                      "minutes": 34.0,
+                      "points": 33,
+                      "rebounds": 3,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 11,
+                      "full_name": "Alperen Sengun",
+                      "minutes": 33.0,
+                      "points": 21,
+                      "rebounds": 10,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 1,
+                      "full_name": "Jabari Smith Jr.",
+                      "minutes": 30.0,
+                      "points": 17,
+                      "rebounds": 5,
+                      "team_id": 1610612745
+                    },
+                    {
+                      "assists": 1,
+                      "full_name": "Reed Sheppard",
+                      "minutes": 18.0,
+                      "points": 14,
+                      "rebounds": 2,
+                      "team_id": 1610612745
+                    }
+                  ],
+                  "opponent_name": "LA Clippers",
+                  "opponent_score": 113,
+                  "opponent_team_id": 1610612746,
+                  "played_at": "2026-12-11T03:30:00+00:00",
+                  "result_id": "95ce2bf854f3ff703e0a64b85bd9e153bce3609f50460d38619365d3e6b5ba50",
+                  "source_payload_sha256": "d65b867e9f20c1a1153b6a9bf572ef829b28dae5561d300ccfb119ad639c9662",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937117",
+                  "team_score": 127,
+                  "team_side": "away",
+                  "won": true
+                }
+              ],
+              "regular_season_game_number": null,
+              "team_id": 1610612745
+            }
+          }
+        },
+        "technical": {
+          "cutoff": "2026-12-16T16:24:41.506685+00:00",
+          "fact_context_cutoff": "2026-12-16T16:24:41.506685+00:00",
+          "source_label": "开发期赛前预测快照"
+        },
+        "tipoff": "2026-12-17T01:30:00+00:00",
+        "player_display_names": [
+          {
+            "canonical_name_en": "Steven Adams",
+            "display_name_zh": "史蒂文·亚当斯"
+          },
+          {
+            "canonical_name_en": "Bogdan Bogdanovic",
+            "display_name_zh": "博格丹·博格达诺维奇"
+          },
+          {
+            "canonical_name_en": "Clint Capela",
+            "display_name_zh": "克林特·卡佩拉"
+          },
+          {
+            "canonical_name_en": "Quadir Copeland",
+            "display_name_zh": "夸迪尔·科普兰"
+          },
+          {
+            "canonical_name_en": "Isaiah Crawford",
+            "display_name_zh": "以赛亚·克劳福德"
+          },
+          {
+            "canonical_name_en": "Kevin Durant",
+            "display_name_zh": "凯文·杜兰特"
+          },
+          {
+            "canonical_name_en": "Tari Eason",
+            "display_name_zh": "塔里·伊森"
+          },
+          {
+            "canonical_name_en": "Julian Phillips",
+            "display_name_zh": "朱利安·菲利普斯"
+          },
+          {
+            "canonical_name_en": "Alperen Sengun",
+            "display_name_zh": "阿尔佩伦·申京"
+          },
+          {
+            "canonical_name_en": "Reed Sheppard",
+            "display_name_zh": "里德·谢泼德"
+          },
+          {
+            "canonical_name_en": "Marcus Smart",
+            "display_name_zh": "马库斯·斯马特"
+          },
+          {
+            "canonical_name_en": "Jabari Smith Jr.",
+            "display_name_zh": "小贾巴里·史密斯"
+          },
+          {
+            "canonical_name_en": "Jae'Sean Tate",
+            "display_name_zh": "杰肖恩·泰特"
+          },
+          {
+            "canonical_name_en": "Amen Thompson",
+            "display_name_zh": "阿门·汤普森"
+          },
+          {
+            "canonical_name_en": "Bruce Thornton",
+            "display_name_zh": "布鲁斯·桑顿"
+          },
+          {
+            "canonical_name_en": "Oscar Tshiebwe",
+            "display_name_zh": "奥斯卡·齐布韦"
+          },
+          {
+            "canonical_name_en": "Fred VanVleet",
+            "display_name_zh": "弗雷德·范弗里特"
+          },
+          {
+            "canonical_name_en": "Nate Ament",
+            "display_name_zh": "内特·阿门特"
+          },
+          {
+            "canonical_name_en": "Brayden Burries",
+            "display_name_zh": "布雷登·伯里斯"
+          },
+          {
+            "canonical_name_en": "Ousmane Dieng",
+            "display_name_zh": "乌斯曼·迪昂"
+          },
+          {
+            "canonical_name_en": "AJ Green",
+            "display_name_zh": "AJ·格林"
+          },
+          {
+            "canonical_name_en": "Tyler Herro",
+            "display_name_zh": "泰勒·希罗"
+          },
+          {
+            "canonical_name_en": "Kasparas Jakucionis",
+            "display_name_zh": "卡斯帕拉斯·雅库乔尼斯"
+          },
+          {
+            "canonical_name_en": "Jaime Jaquez Jr.",
+            "display_name_zh": "小海梅·哈克斯"
+          },
+          {
+            "canonical_name_en": "Kam Jones",
+            "display_name_zh": "卡姆·琼斯"
+          },
+          {
+            "canonical_name_en": "Kyle Kuzma",
+            "display_name_zh": "凯尔·库兹马"
+          },
+          {
+            "canonical_name_en": "Caris LeVert",
+            "display_name_zh": "卡里斯·勒韦尔"
+          },
+          {
+            "canonical_name_en": "Bogoljub Markovic",
+            "display_name_zh": "博戈柳布·马尔科维奇"
+          },
+          {
+            "canonical_name_en": "Pete Nance",
+            "display_name_zh": "皮特·南斯"
+          },
+          {
+            "canonical_name_en": "Ryan Rollins",
+            "display_name_zh": "瑞安·罗林斯"
+          },
+          {
+            "canonical_name_en": "Cormac Ryan",
+            "display_name_zh": "科马克·瑞安"
+          },
+          {
+            "canonical_name_en": "Jericho Sims",
+            "display_name_zh": "杰里科·西姆斯"
+          },
+          {
+            "canonical_name_en": "Gary Trent Jr.",
+            "display_name_zh": "小加里·特伦特"
+          },
+          {
+            "canonical_name_en": "Myles Turner",
+            "display_name_zh": "迈尔斯·特纳"
+          },
+          {
+            "canonical_name_en": "Kel'el Ware",
+            "display_name_zh": "凯尔埃尔·韦尔"
+          }
+        ]
+      },
+      "judgment": {
+        "analysis_article": "火箭带着两连败回到主场，上一场输给尼克斯，再往前输给公牛，两场三分球合计75投15中。雄鹿这边更不轻松，特纳因右膝内侧副韧带扭伤缺阵，贾克斯也打不了，库兹马大概率出战但状态存疑。\n\n我最想看的是阿门·汤普森怎么冲击雄鹿的禁区。特纳不在，雄鹿护框直接塌了一块，汤普森冲起来根本没人能拦。申京往高位一站，汤普森的空切路线会更宽；如果申京不在，火箭的进攻发起点就少了一个，汤普森得自己持球往里杀，难度会大不少。\n\n杜兰特是火箭最稳的得分点，中距离和单打几乎不受三分手感影响。雄鹿的侧翼本来就薄，库兹马就算打，也未必能全程盯住杜兰特。火箭只要把球交到杜兰特手里，让他一个一个凿，雄鹿的防守很难撑住四节。\n\n雄鹿的进攻靠赫罗和罗林斯撑着，赫罗能投能传，罗林斯上一场拿了24分。但雄鹿整体失误偏多，火箭的转换进攻一旦跑起来，分差很容易被拉开。雄鹿的三分命中率不低，如果外线投开了，比赛还能咬住；可一旦投不进，火箭的篮板优势——前场篮板率超过五成——会让他们拿到大量二次进攻机会。\n\n我选火箭赢球，但让14.5分有点深。火箭自己的三分要是继续打铁，比赛可能比预期更胶着，雄鹿受让14.5分反而有空间。总分我偏小，火箭的进攻节奏不算快，雄鹿缺了特纳后内线得分也会打折，总分可能偏高。\n\n开球后先看申京打不打，再看汤普森能不能在雄鹿禁区里反复得分。如果这两件事都顺，火箭赢球不难；但要让14.5分的让分也稳，还得看火箭的三分能不能回暖。",
+        "analysis_article_evidence_ids": [
+          "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+          "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+          "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+          "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+          "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+          "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+        ],
+        "confidence": "medium",
+        "core_question": "Can Houston's star power and rebounding overcome a cold-shooting slump and Alperen Sengun's uncertain status against a depleted, defensively-porous Bucks team?",
+        "final_prediction": {
+          "evidence_ids": [
+            "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+            "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+            "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+            "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+            "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+            "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+          ],
+          "expected_margin": 13.0,
+          "expected_total": 226.5,
+          "win_probability": 0.83,
+          "winner_side": "home"
+        },
+        "game_script": "Houston plays through Durant and Thompson early, attacking a Bucks defense with no Turner backline while controlling the glass and turning Milwaukee's turnovers into transition chances. Milwaukee stays within reach for stretches on Herro's shot-making and its team three-point shooting, but cannot string together stops. Houston's scoring depth and second-chance points let it pull away in the second half for a double-digit win.",
+        "key_matchup_variables": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+            ],
+            "statement": "Amen Thompson's downhill slashing vs a Bucks interior missing Myles Turner (out, MCL)：Thompson has posted 26/17 and 31/7 in his last two games; without Turner's shot-blocking, Milwaukee's drop coverage has no backstop. Houston generates high-efficiency paint points and second chances, widening the margin."
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+            ],
+            "statement": "Kevin Durant's isolation and mid-range vs Milwaukee's thin wing rotation (Kuzma probable, rookies)：Durant is Houston's most reliable creator and shot-maker; a depleted Bucks wing group lacks a credible primary defender. Durant sustains efficient scoring even if Houston's three-point shooting stays cold."
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66",
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e"
+            ],
+            "statement": "Houston's offensive rebounding (0.536 share) vs Milwaukee's weak defensive glass (0.481 share)：Turner's absence further weakens a Bucks unit already losing the rebound battle, so extra possessions compound their defensive problems. Second-chance points push the total up and the margin toward double digits."
+          }
+        ],
+        "model_risk": "如果Sengun is ruled out with his illness.，则Removes Houston's playmaking hub and narrows the projected margin, though Houston remains favored.；如果Houston repeats its recent sub-25% three-point shooting.，则Keeps the game closer than the double-digit baseline and lowers the total.",
+        "player_analysis": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Kevin Durant",
+            "statement": "火箭最稳定的得分点，中距离和单打不受三分手感影响，雄鹿侧翼缺人很难限制他。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Amen Thompson",
+            "statement": "汤普森冲击力极强，雄鹿少了特纳后禁区护框空虚，他的突破是火箭最大优势。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Alperen Sengun",
+            "statement": "本场出战状态尚未确认，若能打，他的高位策应和篮板能大幅提升火箭进攻流畅度；若缺阵，火箭进攻发起点减少。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Jabari Smith Jr.",
+            "statement": "近期稳定贡献17分左右，能拉开空间也能抢篮板，是火箭锋线的重要轮换。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Tari Eason",
+            "statement": "上一场对尼克斯拿下16分7篮板，活力十足，能提供替补席的冲击力。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Tyler Herro",
+            "statement": "雄鹿的主要持球创造者，能投能传，他的发挥决定雄鹿进攻能否咬住比分。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Ryan Rollins",
+            "statement": "上一场拿下24分，是雄鹿后场重要的得分点，需要承担更多持球任务。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Kyle Kuzma",
+            "statement": "大概率出战但状态存疑，他的侧翼防守和得分对雄鹿很重要，若受限雄鹿轮换更吃紧。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Kel'el Ware",
+            "statement": "特纳缺阵后需要承担更多内线时间，他的护框和篮板是雄鹿禁区最后的屏障。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+              "c1478ea4aa12b84c2a967f7a534a42dae00e0f546328b7762ef1ed46e7a764bf"
+            ],
+            "player_name": "Nate Ament",
+            "statement": "本场出战状态尚未确认，若能打，他的得分能力可以补充雄鹿的进攻火力。"
+          }
+        ],
+        "pregame_story": {
+          "classification": "subjective_analysis",
+          "evidence_ids": [
+            "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+            "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+            "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+            "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+            "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+            "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+          ],
+          "statement": "火箭刚吞下两连败，三分手感冰凉；雄鹿内线缺了特纳，客场挑战丰田中心。",
+          "title": "火箭主场迎雄鹿\n杜兰特率队止颓"
+        },
+        "roster_analysis": [],
+        "subjective_rationale": "火箭刚吞下两连败，三分手感冰凉；雄鹿内线缺了特纳，客场挑战丰田中心。",
+        "supporting_evidence": [],
+        "uncertainty": [],
+        "unresolved_uncertainty": [],
+        "watch_themes": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+              "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+              "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+            ],
+            "statement": "申京因病出战成疑，他打不打直接决定火箭的进攻发起点和汤普森的突破空间。",
+            "title": "申京的出战状态"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+              "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+              "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+            ],
+            "statement": "雄鹿少了特纳的护框，汤普森冲击禁区的效率是火箭拉开分差的关键。",
+            "title": "汤普森冲击无特纳禁区"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "14eeb0d748b9f2466a5f12736c287e4ab865d33c1f83efd853fbcd1dc0c4cb48",
+              "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+              "8c1ffac645117e4bd61d43434aadd49563ca3938c5f8dc17e601530ecb24630e",
+              "a10eafa06bead48cf4e39d913a66ebf7a9e605422184dfb497b2e5916487fbb9",
+              "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+              "ec6f4b6d51fdd9c1a7e3a3a1825f6fa51d8ee8121f84df865fdfcffff01c6e66"
+            ],
+            "statement": "火箭两连败期间三分75投15中，如果外线继续失准，雄鹿受让14.5分就有机会咬住。",
+            "title": "火箭三分能否回暖"
+          }
+        ],
+        "winner_lean": "home"
+      },
+      "public_market_reference": {
+        "away_moneyline": 620.0,
+        "away_spread": 14.5,
+        "captured_at": "2026-12-16T16:32:32.946136+00:00",
+        "eligible_prediction_input": false,
+        "expected_home_margin": 14.5,
+        "game_identity": {
+          "away_team": "Milwaukee Bucks",
+          "away_team_id": 1610612749,
+          "game_id": "espn:401910128",
+          "game_type": "regular_season",
+          "home_team": "Houston Rockets",
+          "home_team_id": 1610612745,
+          "registered_game": true,
+          "scheduled_tipoff": "2026-12-17T01:30Z"
+        },
+        "home_moneyline": -920.0,
+        "home_spread": -14.5,
+        "observed_at": "2026-12-16T16:32:32.946136+00:00",
+        "published_at": null,
+        "source_tier": 1,
+        "source_title": "Draft Kings current odds",
+        "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910128/competitions/401910128/odds",
+        "sportsbook": "Draft Kings",
+        "status": "available",
+        "time_semantics": "observed current sportsbook quote; publication time unknown",
+        "total": 228.5,
+        "usage": "qualified_market_for_ai_review"
+      },
+      "published_at": "2026-12-16T16:33:27.984064+00:00",
+      "schedule_revision": 1,
+      "sources": [
+        {
+          "captured_at": "2026-12-16T16:18:52.744135+00:00",
+          "id": "d0e7553ae3b0623aa886ea1ade65f105a8ffe0ee246ea6593f9a4ce5507955f1",
+          "published_at": null,
+          "title": "Milwaukee Bucks vs. Houston Rockets Live Score and Stats - December 16, 2026 Gametracker - CBS Sports Close Menu All Sports Menu SportsSoccer CoinsStacked Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast Northeast CBS Eye CBS Logo PlayMonitorUnfilled SportsNcaafb SportsSoccer PlayMonitorUnfilled LogoFantasyF DollarSignCircleUnfilled Northeast ArrowForward Close Menu User Menu ArrowForward LogoFantasyF Close LogoParamountPlus",
+          "url": "https://www.cbssports.com/nba/gametracker/NBA_20261216_MIL@HOU/"
+        },
+        {
+          "captured_at": "2026-12-16T16:18:52.744135+00:00",
+          "id": "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+          "published_at": null,
+          "title": "Milwaukee Bucks vs. Houston Rockets Live Score and Stats - December 16, 2026 Gametracker - CBS Sports Close Menu All Sports Menu SportsSoccer CoinsStacked Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast Northeast ArrowForward Northeast ArrowForward ArrowForward Northeast ArrowForward Northeast Northeast Northeast Northeast Northeast Northeast CBS Eye CBS Logo PlayMonitorUnfilled SportsNcaafb SportsSoccer PlayMonitorUnfilled LogoFantasyF DollarSignCircleUnfilled Northeast ArrowForward Close Menu User Menu ArrowForward LogoFantasyF Close LogoParamountPlus",
+          "url": "https://www.cbssports.com/nba/gametracker/NBA_20261216_MIL@HOU/"
+        },
+        {
+          "captured_at": "2026-12-16T16:32:32.946136+00:00",
+          "id": "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+          "published_at": null,
+          "source_type": "qualified_market_snapshot",
+          "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910128/competitions/401910128/odds"
+        }
+      ],
+      "stage": "EARLY_PREVIEW",
+      "version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+      "payload_sha256": "7c24aaa56f98379c6bd763386e30bb63ba6257dbe6a031d0417fe1c8e7e68dfb",
+      "analyst_context": {
+        "objective_evidence": [
+          {
+            "id": "d0e7553ae3b0623aa886ea1ade65f105a8ffe0ee246ea6593f9a4ce5507955f1",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612745,
+              "temporal_scope": "current_pregame",
+              "quote": ""
+            }
+          },
+          {
+            "id": "486b2ebddae65cc96082b0d3c01842b888939c78373a0c23f50c594102fdc036",
+            "section": "web_context",
+            "value": {
+              "claim_type": "game_news",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612745,
+              "temporal_scope": "current_pregame",
+              "quote": ""
+            }
+          },
+          {
+            "id": "d4fe39413fcfc5330413e4be018b8041576e8d0f77003b3ab116269627c24cee",
+            "section": "web_context",
+            "value": {
+              "claim_type": "market_reference",
+              "eligible_for_fact": true,
+              "quote": ""
+            }
+          }
+        ]
+      }
+    },
+    "public_contract": "courtvision-public-v1"
+  },
+  "postgame": {
+    "status": "unavailable",
+    "postgame": null
+  },
+  "market": {
+    "game_id": "espn:401910128",
+    "status": "available",
+    "public_market_reference": {
+      "away_moneyline": 620.0,
+      "away_spread": 14.5,
+      "captured_at": "2026-12-16T16:32:32.946136+00:00",
+      "eligible_prediction_input": false,
+      "expected_home_margin": 14.5,
+      "game_identity": {
+        "away_team": "Milwaukee Bucks",
+        "away_team_id": 1610612749,
+        "game_id": "espn:401910128",
+        "game_type": "regular_season",
+        "home_team": "Houston Rockets",
+        "home_team_id": 1610612745,
+        "registered_game": true,
+        "scheduled_tipoff": "2026-12-17T01:30Z"
+      },
+      "home_moneyline": -920.0,
+      "home_spread": -14.5,
+      "observed_at": "2026-12-16T16:32:32.946136+00:00",
+      "published_at": null,
+      "source_tier": 1,
+      "source_title": "Draft Kings current odds",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910128/competitions/401910128/odds",
+      "sportsbook": "Draft Kings",
+      "status": "available",
+      "time_semantics": "observed current sportsbook quote; publication time unknown",
+      "total": 228.5,
+      "usage": "qualified_market_for_ai_review"
+    },
+    "refreshing": false
+  },
+  "publication": {
+    "exported_at": "2026-12-17T10:35:16.319540+00:00",
+    "source_prediction_version_id": "95fc7e0d-df2f-46bd-827d-04149771e450",
+    "source_prediction_payload_sha256": "7c24aaa56f98379c6bd763386e30bb63ba6257dbe6a031d0417fe1c8e7e68dfb",
+    "mode": "saved-read-only-projection"
+  },
+  "public_sha256": "23eb4dfa59e12f68e93a55c0696c2bac00d28d720b5352678d1752ffac7de51c"
+}

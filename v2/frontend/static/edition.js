@@ -4,14 +4,13 @@ const editionViews = {home:"比赛日", archive:"比赛档案", results:"预测�
 const gameURL = g => "#game/" + encodeURIComponent(g.id);
 const outcomeOf = g => state.data.edition?.[g.id]?.outcome;
 const publishedStage = g => state.currentAnalyses.get(g.id)?.stage;
-const stageName = g => ({FINAL_PREGAME:"临场版", EARLY_PREVIEW:"初始版"})[publishedStage(g)] || "已发布";
+const stageName = g => ({FINAL_PREGAME:"临场版", EARLY_PREVIEW:"赛前初稿"})[publishedStage(g)] || "已发布";
 const gameDate = g => chinaDateKey(g.tipoff).slice(5).replace("-", "/");
 const isFavorite = g => [g.home.id, g.away.id].includes(state.favoriteTeamId);
 const fixtures = () => state.data.games.filter(g => gameInHomeCollection(g, "published") ||
     (editionState.page !== "home" && g.game_type==="preseason" &&
       (state.currentAnalyses.has(g.id) || g.postgame?.version_id)))
   .sort((a,b) => Date.parse(b.tipoff) - Date.parse(a.tipoff));
-const allRegular = g => g.game_type === "regular_season";
 
 function editionMount() {
   editionState.mounted = true;
@@ -62,20 +61,20 @@ function renderEdition() {
   const home = view === "home";
   byId("court-today").hidden = !home;
   byId("court-filters").hidden = home;
-  byId("court-all").hidden = !home;
+  byId("court-reports").hidden = home;
   byId("court-metrics").hidden = view !== "results";
-  byId("court-heading").textContent = home ? "最新复盘" : editionViews[view];
+  byId("court-heading").textContent = editionViews[view];
   if (!state.activeGame) document.title = editionViews[view] + " · 第25秒";
   if (home) {
     const day = state.data.schedule_window;
+    if (editionState.today && editionState.today !== day.today) editionState.day = 0;
+    editionState.today = day.today;
     state.todayDate = day.today;
     state.tomorrowDate = day.tomorrow;
-    byId("court-date").textContent = displayDate(day.today+"T12:00:00+08:00",false)+" · 北京时间";
     byId("court-sync").textContent = day.status === "ready" ?
       (state.data.schedule_updated ? "赛程更新于 "+displayDate(state.data.schedule_updated) : "") : "赛程待同步 · 可查阅历史比赛";
     drawSchedule();
-  }
-  renderArchive();
+  } else renderArchive();
 }
 
 function fixtureLink(game, cls) {
@@ -89,93 +88,57 @@ function drawSchedule() {
   const bar = byId("court-days");
   const list = byId("court-list");
   const dates = [state.todayDate, state.tomorrowDate];
+  const groups = dates.map(date => state.data.games.filter(g => gameInHomeCollection(g,date))
+    .sort((a,b) => compareHomeGames(a,b,date)));
   bar.replaceChildren();
-  const gamesFor = date => state.data.games.filter(g => gameInHomeCollection(g,date))
-    .sort((a,b) => compareHomeGames(a,b,date));
   dates.forEach((date,index) => {
-    const btn = text("button",["今天","明天"][index]+" "+gamesFor(date).length);
+    const btn = text("button","");
     btn.type = "button";
-    btn.setAttribute("aria-pressed", String(editionState.day===index));
+    btn.setAttribute("aria-pressed",String(editionState.day===index));
+    btn.setAttribute("aria-controls","court-list");
+    const label = displayDate(date+"T12:00:00+08:00",false).replace("日周","日 周");
+    btn.append(text("b",index?"明天":"今天"),text("span",label),text("small",groups[index].length+" 场"));
     btn.onclick = () => {
       editionState.day = index;
       drawSchedule();
-      renderArchive();
       bar.children[index].focus({preventScroll:true});
     };
     bar.append(btn);
   });
-  const games = gamesFor(dates[editionState.day]);
+  const games=groups[editionState.day];
   list.replaceChildren();
-  list.scrollTop = 0;
   if (!games.length) list.append(text("p",state.data.schedule_window.status === "ready" ?
-    "这一天暂无比赛" : "这一天的赛程尚未同步","court-quiet"));
-  for (const g of games) {
-    const a = fixtureLink(g,"court-fixture");
-    const clock = text("div","","court-time");
-    clock.append(text("b",displayClock(g.tipoff)),text("small",statusLabel(g)));
-    const teams = text("div","","court-pair");
-    for (const side of ["away","home"]) {
-      const row = text("span","");
-      row.append(logo(g[side]),text("b",g[side].name_zh),text("small",side==="home"?"主":"客"));
-      if (hasVisibleScore(g)) row.append(text("strong",String(g[side].score)));
-      teams.append(row);
+    "这一天暂无比赛" : "赛程尚未同步，请稍后再试","court-quiet"));
+  for (const game of games) list.append(scheduleMatch(game));
+}
+
+function scheduleMatch(game) {
+  const a = fixtureLink(game,"schedule-match");
+  const scored = hasVisibleScore(game);
+  const stage = publishedStage(game);
+  const status = statusLabel(game);
+  const head = text("div","","schedule-meta");
+  const clock = text("time",displayClock(game.archive_entry?.observed_tipoff || game.tipoff));
+  clock.dateTime = game.archive_entry?.observed_tipoff || game.tipoff;
+  const label = game.postgame?.status==="available" ? "赛后复盘" : stage ? stageName(game) : "";
+  head.append(clock,text("span",scored?"终场":status,"match-status"));
+  if (["in","in_progress","live"].includes(game.status)) a.classList.add("playing");
+  if (isFavorite(game)) a.classList.add("favorite-game");
+  if (label) head.append(text("span",label,"match-label"));
+  const arrow=text("span","›","match-arrow");
+  arrow.setAttribute("aria-hidden","true");
+  head.append(arrow);
+  a.append(head);
+  for (const side of ["away","home"]) {
+    const t=game[side], row=text("div","","match-team");
+    row.append(logo(t),text("b",t.name_zh),text("small",t.abbreviation),text("span",side==="away"?"客":"主","match-side"));
+    if (scored) {
+      if (Number(t.score)>Number(game[side==="home"?"away":"home"].score)) row.classList.add("won");
+      row.append(text("strong",scoreText(t.score)));
     }
-    a.append(clock,teams,text("span","›","court-arrow"));
-    list.append(a);
+    a.append(row);
   }
-  if (games.length < 3 && !editionState.day) {
-    const upcoming = gamesFor(dates[1]);
-    if (upcoming.length) {
-      const teaser = text("button","","court-next");
-      teaser.type = "button";
-      teaser.append(text("b","明日赛程　"+upcoming.length+" 场"));
-      for (const g of upcoming.slice(0,3-games.length)) {
-        const line = text("span",displayClock(g.tipoff));
-        line.append(text("strong",g.away.name_zh+"　·　"+g.home.name_zh));
-        teaser.append(line);
-      }
-      teaser.onclick = () => bar.children[1].click();
-      list.append(teaser);
-    }
-  }
-  const archive = fixtures();
-  const lead = games.find(g=>state.currentAnalyses.has(g.id)) ||
-    archive.find(g=>isFavorite(g) && g.postgame?.summary) ||
-    archive.find(g=>g.postgame?.summary) || games[0] || archive[0];
-  editionState.feature = lead?.id;
-  const box = byId("court-feature");
-  box.replaceChildren();
-  if (!lead) {
-    box.append(text("p","暂无可阅读的比赛","court-quiet"));
-    return;
-  }
-  const scored = hasVisibleScore(lead);
-  const a = fixtureLink(lead,"court-cover");
-  const left = text("div","","court-cover-content");
-  const tag = text("div","","court-tag");
-  const note = scoreNote(lead);
-  const pregame = savedStory(lead);
-  tag.append(text("b",scored?"焦点复盘":"赛前看点"),text("span",displayDate(lead.tipoff,false)+" · "+(allRegular(lead)?"常规赛":"季前赛")));
-  const heading = text("h2",note?.headline || (!scored && pregame?.title) || lead.away.name_zh+"客战"+lead.home.name_zh);
-  if (note?.headline && /^.{5,9}，.{5,9}$/.test(note.headline)) {
-    const [first,second]=note.headline.split("，");
-    heading.replaceChildren(text("span",first+"，"),text("span",second));
-  }
-  const score = text("div","","court-score");
-  score.append(text("span",lead.away.name_zh),text("b",scored ? lead.away.score+" : "+lead.home.score : "VS"), text("span",lead.home.name_zh));
-  left.append(tag,heading);
-  const summary = scored ? note?.deck || lead.postgame?.summary : pregame?.statement;
-  if(summary) left.append(text("p",summary));
-  if(!note) left.append(score);
-  left.append(text("span","进入比赛 →","court-read"));
-  const art=document.createElement("img");
-  art.className="cover-print";
-  art.alt="";
-  art.fetchPriority="high";
-  art.src="release-point.png";
-  a.append(left,art);
-  box.append(a);
-  if (note) box.append(quarterDesk(lead,note));
+  return a;
 }
 
 function scoreNote(game) {
@@ -262,10 +225,7 @@ function metricTile(label,value) {
 }
 function renderArchive() {
   const {page,stage,search,season} = editionState;
-  const home = page==="home";
-  let rows = fixtures();
-  if (home) rows = rows.filter(g=>g.id!==editionState.feature && g.postgame?.summary).slice(0,6);
-  else rows = rows.filter(g=>(stage==="all" || publishedStage(g)===stage) &&
+  let rows = fixtures().filter(g=>(stage==="all" || publishedStage(g)===stage) &&
     (season==="all" || g.game_type===season) &&
     [g.away,g.home].some(t=>[t.name_zh,t.name,t.abbreviation].join(" ").toLowerCase().includes(search)));
   const msg = byId("court-message");
@@ -298,16 +258,20 @@ function renderArchive() {
     }
     msg.textContent = "仅统计公开档案中开赛前已发布预测、且有终场比分的比赛。分差按主队得分减客队得分计算。";
     rows = eligible;
-  } else msg.textContent = home ? "" : "共 "+rows.length+" 场 · 按北京时间倒序";
+  } else msg.textContent = "共 "+rows.length+" 场 · 按北京时间倒序";
   const grid = byId("court-grid");
   grid.replaceChildren();
   if (!rows.length) grid.append(text("p","没有符合条件的比赛","court-quiet"));
   for (const g of rows) {
     const card = fixtureLink(g,"court-story");
     const outcome = outcomeOf(g);
-    const label = page==="results" ? (outcome.correct?"命中":"未中") : (g.postgame?.summary?"终场":"前瞻");
+    const label = page==="results" ? (outcome.correct?"命中":"未中") : (g.postgame?.summary?"复盘":stageName(g));
     const head = text("div","","court-lineup");
     head.append(text("span",gameDate(g)),text("b",label));
+    if (g.archive_entry && page==="archive") {
+      card.classList.add("archived-draft");
+      card.href = gameURL(g)+"/draft";
+    }
     card.append(head);
     const pair = text("div","","score-pair");
     card.append(pair);
@@ -324,6 +288,7 @@ function renderArchive() {
     const note=scoreNote(g);
     card.append(text("p",page==="results"?summary:note?.headline || summary));
     if (note) card.append(leadChart(g,note,true));
+    else if(g.archive_entry) card.append(text("span","阅读初稿 ›","archive-read"));
     grid.append(card);
   }
 }
@@ -338,6 +303,10 @@ function renderScoreComparison(g) {
   const panel = byId("court-compare");
   const result = outcomeOf(g);
   const showPost = g.postgame?.status==="available";
+  if (g.archive_entry && publishedStage(g)==="EARLY_PREVIEW") {
+    byId("ai-analysis").querySelector("strong").textContent="阅读赛前初稿";
+    byId("ai-analysis").querySelector("small").textContent="赛后收录 · 未作临场更新";
+  }
   const recapButton = byId("cover-recap");
   recapButton.hidden = !showPost || !note;
   recapButton.onclick = () => byId("postgame-entry").querySelector("button").click();
