@@ -2,6 +2,120 @@
   "contract_version": "courtvision-public-v1",
   "games": [
     {
+      "game_id": "espn:401910147",
+      "file": "games/espn_401910147.json",
+      "tipoff": "2026-12-20T01:00:00+00:00",
+      "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+      "public_sha256": "e0021ee3a06d3c0f55b9fc9974a596534b0ec8e615ae740f42e4800cca1e9d8d",
+      "home_record": {
+        "game": {
+          "away": {
+            "abbreviation": "CHI",
+            "accent": "#CE1141",
+            "espn_team_id": "4",
+            "id": 1610612741,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+            "name": "Chicago Bulls",
+            "name_zh": "公牛"
+          },
+          "game_type": "regular_season",
+          "home": {
+            "abbreviation": "DAL",
+            "accent": "#00538C",
+            "espn_team_id": "6",
+            "id": 1610612742,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+            "name": "Dallas Mavericks",
+            "name_zh": "独行侠"
+          },
+          "id": "espn:401910147",
+          "registered_game": true,
+          "schedule_revision": 1,
+          "season": 2027,
+          "status": "scheduled",
+          "tipoff": "2026-12-20T01:00:00+00:00",
+          "venue": "American Airlines Center",
+          "postgame": null,
+          "homepage_visible": true,
+          "public_summary": true
+        },
+        "prediction": {
+          "status": "current",
+          "game_id": "espn:401910147",
+          "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+          "locked_at": null,
+          "schedule_revision": 1,
+          "state_revision": 2,
+          "version": {
+            "analysis_contract_version": "two-stage-forecast-v1",
+            "base_input_hash": "38d7c3efe5d845f2b505906a4935d0a9bbf137f89e3c91727066332341737092",
+            "game_id": "espn:401910147",
+            "game_identity": {
+              "away_team_id": 1610612741,
+              "game_id": "espn:401910147",
+              "home_team_id": 1610612742,
+              "scheduled_tipoff": "2026-12-20T01:00:00+00:00"
+            },
+            "generated_at": "2026-12-19T18:26:47.985861+00:00",
+            "input_cutoff_at": "2026-12-19T18:26:17.674947+00:00",
+            "published_at": "2026-12-19T18:26:51.995848+00:00",
+            "schedule_revision": 1,
+            "stage": "EARLY_PREVIEW",
+            "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+            "payload_sha256": "6c33d8590af0f13a98dc7321a8ca36a24996cb9ea899f48f1427b33ecf7a45a6",
+            "input_snapshot": {
+              "away": {
+                "abbreviation": "CHI",
+                "accent": "#CE1141",
+                "espn_team_id": "4",
+                "id": 1610612741,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+                "name": "Chicago Bulls",
+                "name_zh": "公牛"
+              },
+              "home": {
+                "abbreviation": "DAL",
+                "accent": "#00538C",
+                "espn_team_id": "6",
+                "id": 1610612742,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+                "name": "Dallas Mavericks",
+                "name_zh": "独行侠"
+              },
+              "id": "espn:401910147",
+              "schedule_revision": 1,
+              "tipoff": "2026-12-20T01:00:00+00:00"
+            },
+            "judgment": {
+              "final_prediction": {
+                "evidence_ids": [
+                  "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+                  "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+                  "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "expected_margin": 3.5,
+                "expected_total": 228.5,
+                "win_probability": 0.6,
+                "winner_side": "home"
+              },
+              "pregame_story": {
+                "classification": "subjective_analysis",
+                "evidence_ids": [
+                  "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+                  "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+                  "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "statement": "独行侠缺了四名主力，公牛刚在圣安东尼奥打完客场，这场球的关键不在谁更强，而在谁先撑不住。",
+                "title": "公牛客场寻胜机\n独行侠坐镇主场"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "game_id": "espn:401910145",
       "file": "games/espn_401910145.json",
       "tipoff": "2026-12-19T23:00:00+00:00",
@@ -4309,5 +4423,5 @@
       }
     }
   ],
-  "published_at": "2026-12-19T18:25:31.344091+00:00"
+  "published_at": "2026-12-19T18:26:53.136054+00:00"
 }

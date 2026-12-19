@@ -1,0 +1,4147 @@
+{
+  "contract_version": "courtvision-public-v1",
+  "game": {
+    "away": {
+      "abbreviation": "CHI",
+      "accent": "#CE1141",
+      "espn_team_id": "4",
+      "id": 1610612741,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+      "name": "Chicago Bulls",
+      "name_zh": "公牛"
+    },
+    "background": {
+      "availability": {
+        "message": "已连接 7 条合格球员状态。",
+        "records": [
+          {
+            "captured_at": "2026-12-19T18:17:55.667005+00:00",
+            "game_id": "espn:401910147",
+            "parser_version": "nba-official-injury-live-v4",
+            "player_name": "Caleb Martin",
+            "reason": "Injury/Illness - Right Thumb Splint",
+            "source_cutoff": null,
+            "source_published_at": "2026-12-19T18:15:00+00:00",
+            "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+            "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+            "status": "available",
+            "team_id": 1610612742
+          },
+          {
+            "captured_at": "2026-12-19T18:17:55.667005+00:00",
+            "game_id": "espn:401910147",
+            "parser_version": "nba-official-injury-live-v4",
+            "player_name": "Dereck Lively II",
+            "reason": "Injury/Illness - Right Foot Surgery",
+            "source_cutoff": null,
+            "source_published_at": "2026-12-19T18:15:00+00:00",
+            "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+            "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+            "status": "out",
+            "team_id": 1610612742
+          },
+          {
+            "captured_at": "2026-12-19T18:17:55.667005+00:00",
+            "game_id": "espn:401910147",
+            "parser_version": "nba-official-injury-live-v4",
+            "player_name": "Jett Howard",
+            "reason": "Injury/Illness - Right Knee Sprain",
+            "source_cutoff": null,
+            "source_published_at": "2026-12-19T18:15:00+00:00",
+            "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+            "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+            "status": "out",
+            "team_id": 1610612742
+          },
+          {
+            "captured_at": "2026-12-19T18:17:55.667005+00:00",
+            "game_id": "espn:401910147",
+            "parser_version": "nba-official-injury-live-v4",
+            "player_name": "Kyrie Irving",
+            "reason": "Injury/Illness - Left Knee Injury Management",
+            "source_cutoff": null,
+            "source_published_at": "2026-12-19T18:15:00+00:00",
+            "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+            "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+            "status": "out",
+            "team_id": 1610612742
+          },
+          {
+            "captured_at": "2026-12-19T18:17:55.667005+00:00",
+            "game_id": "espn:401910147",
+            "parser_version": "nba-official-injury-live-v4",
+            "player_name": "P.J. Washington",
+            "reason": "Injury/Illness - Left Fourth Finger Sprain",
+            "source_cutoff": null,
+            "source_published_at": "2026-12-19T18:15:00+00:00",
+            "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+            "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+            "status": "out",
+            "team_id": 1610612742
+          },
+          {
+            "captured_at": "2026-12-19T18:17:55.667005+00:00",
+            "game_id": "espn:401910147",
+            "parser_version": "nba-official-injury-live-v4",
+            "player_name": "Sergio de Larrea",
+            "reason": "Injury/Illness - Right Knee Sprain",
+            "source_cutoff": null,
+            "source_published_at": "2026-12-19T18:15:00+00:00",
+            "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+            "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+            "status": "questionable",
+            "team_id": 1610612742
+          },
+          {
+            "captured_at": "2026-12-19T18:17:55.667005+00:00",
+            "game_id": "espn:401910147",
+            "parser_version": "nba-official-injury-live-v4",
+            "player_name": "Tarik Biberovic",
+            "reason": "Injury/Illness - Right Heel Bursitis",
+            "source_cutoff": null,
+            "source_published_at": "2026-12-19T18:15:00+00:00",
+            "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+            "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+            "status": "doubtful",
+            "team_id": 1610612742
+          }
+        ],
+        "status": "available",
+        "time_validation": {
+          "accepted_records": 7,
+          "cutoff": "2026-12-19T18:17:57.271966+00:00",
+          "rejected_records": 0
+        }
+      },
+      "market": null,
+      "recent_form": {
+        "away": {
+          "def_rating_15": 117.7813287518105,
+          "net_rating_15": -7.940811109397927,
+          "off_rating_15": 109.84051764241258,
+          "pace_15": 108.07066666666667,
+          "rebound_share_15": 0.48831532635020064,
+          "three_pct_15": 0.3198,
+          "turnover_rate_15": 0.14683937905400793,
+          "win_rate_15": 0.26666666666666666
+        },
+        "home": {
+          "def_rating_15": 119.39927478411875,
+          "net_rating_15": -7.034428425982889,
+          "off_rating_15": 112.36484635813585,
+          "pace_15": 104.8530817610063,
+          "rebound_share_15": 0.4789564360256372,
+          "three_pct_15": 0.358,
+          "turnover_rate_15": 0.11389268885085915,
+          "win_rate_15": 0.26666666666666666
+        }
+      },
+      "schedule": {
+        "away": {
+          "back_to_back": null,
+          "basis": null,
+          "reason": "no_cutoff_eligible_schedule_evidence",
+          "source_refs": [],
+          "status": "unavailable"
+        },
+        "away_back_to_back": null,
+        "away_rest_days": null,
+        "home": {
+          "back_to_back": null,
+          "basis": null,
+          "reason": "no_cutoff_eligible_schedule_evidence",
+          "source_refs": [],
+          "status": "unavailable"
+        },
+        "home_back_to_back": null,
+        "home_rest_days": null
+      }
+    },
+    "game_type": "regular_season",
+    "home": {
+      "abbreviation": "DAL",
+      "accent": "#00538C",
+      "espn_team_id": "6",
+      "id": 1610612742,
+      "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "name": "Dallas Mavericks",
+      "name_zh": "独行侠"
+    },
+    "id": "espn:401910147",
+    "matchup_history": {
+      "away_team_id": 1610612741,
+      "context_hash": "1e98adce91eb75b2af1a5fc31691d1c8ac75ae5aa93add13ecf44f32dd8c754e",
+      "cutoff": "2026-12-19T18:17:57.271966+00:00",
+      "game_id": "espn:401910147",
+      "home_team_id": 1610612742,
+      "matchup_relevance": "medium",
+      "meeting_count": 31,
+      "meetings": [
+        {
+          "away_score": 107,
+          "away_team_id": 1610612742,
+          "game_id": "0022100163",
+          "home_margin": 10,
+          "home_score": 117,
+          "home_team_id": 1610612741,
+          "is_playoffs": false,
+          "played_at": "2021-11-10T20:00:00",
+          "season_start": 2021,
+          "series_key": null,
+          "winner_team_id": 1610612741
+        },
+        {
+          "away_score": 99,
+          "away_team_id": 1610612741,
+          "game_id": "0022100603",
+          "home_margin": 14,
+          "home_score": 113,
+          "home_team_id": 1610612742,
+          "is_playoffs": false,
+          "played_at": "2022-01-09T19:30:00",
+          "season_start": 2021,
+          "series_key": null,
+          "winner_team_id": 1610612742
+        },
+        {
+          "away_score": 115,
+          "away_team_id": 1610612742,
+          "game_id": "0022200391",
+          "home_margin": 29,
+          "home_score": 144,
+          "home_team_id": 1610612741,
+          "is_playoffs": false,
+          "played_at": "2022-12-10T20:00:00",
+          "season_start": 2022,
+          "series_key": null,
+          "winner_team_id": 1610612741
+        },
+        {
+          "away_score": 115,
+          "away_team_id": 1610612741,
+          "game_id": "0022201210",
+          "home_margin": -3,
+          "home_score": 112,
+          "home_team_id": 1610612742,
+          "is_playoffs": false,
+          "played_at": "2023-04-07T20:30:00",
+          "season_start": 2022,
+          "series_key": null,
+          "winner_team_id": 1610612741
+        },
+        {
+          "away_score": 105,
+          "away_team_id": 1610612741,
+          "game_id": "0022300124",
+          "home_margin": 9,
+          "home_score": 114,
+          "home_team_id": 1610612742,
+          "is_playoffs": false,
+          "played_at": "2023-11-01T20:30:00",
+          "season_start": 2023,
+          "series_key": null,
+          "winner_team_id": 1610612742
+        },
+        {
+          "away_score": 127,
+          "away_team_id": 1610612742,
+          "game_id": "0022300935",
+          "home_margin": -35,
+          "home_score": 92,
+          "home_team_id": 1610612741,
+          "is_playoffs": false,
+          "played_at": "2024-03-11T20:00:00",
+          "season_start": 2023,
+          "series_key": null,
+          "winner_team_id": 1610612742
+        },
+        {
+          "away_score": 99,
+          "away_team_id": 1610612741,
+          "game_id": "0022400176",
+          "home_margin": 20,
+          "home_score": 119,
+          "home_team_id": 1610612742,
+          "is_playoffs": false,
+          "played_at": "2024-11-06T20:30:00",
+          "season_start": 2024,
+          "series_key": null,
+          "winner_team_id": 1610612742
+        },
+        {
+          "away_score": 120,
+          "away_team_id": 1610612742,
+          "game_id": "0022401077",
+          "home_margin": -1,
+          "home_score": 119,
+          "home_team_id": 1610612741,
+          "is_playoffs": false,
+          "played_at": "2025-03-29T20:00:00",
+          "season_start": 2024,
+          "series_key": null,
+          "winner_team_id": 1610612742
+        },
+        {
+          "away_score": 107,
+          "away_team_id": 1610612742,
+          "game_id": "0022500546",
+          "home_margin": 18,
+          "home_score": 125,
+          "home_team_id": 1610612741,
+          "is_playoffs": false,
+          "played_at": "2026-01-10T20:00:00",
+          "season_start": 2025,
+          "series_key": null,
+          "winner_team_id": 1610612741
+        },
+        {
+          "away_score": 128,
+          "away_team_id": 1610612741,
+          "game_id": "0022501193",
+          "home_margin": 21,
+          "home_score": 149,
+          "home_team_id": 1610612742,
+          "is_playoffs": false,
+          "played_at": "2026-04-12T20:30:00",
+          "season_start": 2025,
+          "series_key": null,
+          "winner_team_id": 1610612742
+        }
+      ],
+      "most_recent_meeting": {
+        "away_score": 128,
+        "away_team_id": 1610612741,
+        "game_id": "0022501193",
+        "home_margin": 21,
+        "home_score": 149,
+        "home_team_id": 1610612742,
+        "is_playoffs": false,
+        "played_at": "2026-04-12T20:30:00",
+        "season_start": 2025,
+        "series_key": null,
+        "winner_team_id": 1610612742
+      },
+      "numeric_model_usage": false,
+      "relevance_reasons": [
+        "multiple_recent_regular_season_meetings"
+      ],
+      "series_summary": null,
+      "source_semantics": "local historical games strictly before cutoff; team statistics when available",
+      "status": "available"
+    },
+    "missing": [
+      {
+        "reason": "no eligible local evidence",
+        "section": "availability"
+      },
+      {
+        "reason": "home: roster/minutes denominator unavailable",
+        "section": "roster_continuity"
+      },
+      {
+        "reason": "away: roster/minutes denominator unavailable",
+        "section": "roster_continuity"
+      },
+      {
+        "reason": "no legal future market data available",
+        "section": "market"
+      },
+      {
+        "reason": "longitudinal minutes/availability and roster roles not sufficiently verified; no player impact conclusion",
+        "section": "key_players"
+      },
+      {
+        "reason": "本地资料（不公开路径）",
+        "section": "residual_model"
+      }
+    ],
+    "neutral_site": false,
+    "official_injury_report": {
+      "captured_at": "2026-12-19T18:17:55.667005+00:00",
+      "coverage": "partial",
+      "game_id": "espn:401910147",
+      "parser_version": "nba-official-injury-live-v4",
+      "records": [
+        {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "player_name": "Caleb Martin",
+          "reason": "Injury/Illness - Right Thumb Splint",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "available",
+          "team_id": 1610612742
+        },
+        {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "player_name": "Dereck Lively II",
+          "reason": "Injury/Illness - Right Foot Surgery",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "out",
+          "team_id": 1610612742
+        },
+        {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "player_name": "Jett Howard",
+          "reason": "Injury/Illness - Right Knee Sprain",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "out",
+          "team_id": 1610612742
+        },
+        {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "player_name": "Kyrie Irving",
+          "reason": "Injury/Illness - Left Knee Injury Management",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "out",
+          "team_id": 1610612742
+        },
+        {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "player_name": "P.J. Washington",
+          "reason": "Injury/Illness - Left Fourth Finger Sprain",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "out",
+          "team_id": 1610612742
+        },
+        {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "player_name": "Sergio de Larrea",
+          "reason": "Injury/Illness - Right Knee Sprain",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "questionable",
+          "team_id": 1610612742
+        },
+        {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "player_name": "Tarik Biberovic",
+          "reason": "Injury/Illness - Right Heel Bursitis",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "doubtful",
+          "team_id": 1610612742
+        }
+      ],
+      "report_date": "2026-12-19",
+      "report_id": "61b6c7f60984b573fd696ec16b766db33ffdad895ed44a20d05ebaedeed65a7e",
+      "report_time": "13:15",
+      "source_published_at": "2026-12-19T18:15:00+00:00",
+      "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+      "status": "published"
+    },
+    "player_display_names": [
+      {
+        "canonical_name_en": "Santi Aldama",
+        "created_at": "2026-12-19T18:19:06.982342+00:00",
+        "display_name_zh": "桑蒂·阿尔达马",
+        "name_key": "santi aldama",
+        "player_id": "name:santi aldama",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Tarik Biberovic",
+        "created_at": "2026-12-19T18:19:06.982438+00:00",
+        "display_name_zh": "塔里克·比贝罗维奇",
+        "name_key": "tarik biberovic",
+        "player_id": "name:tarik biberovic",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Max Christie",
+        "created_at": "2026-12-19T18:19:06.982474+00:00",
+        "display_name_zh": "马克斯·克里斯蒂",
+        "name_key": "max christie",
+        "player_id": "name:max christie",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Moussa Cisse",
+        "created_at": "2026-12-19T18:19:06.982508+00:00",
+        "display_name_zh": "穆萨·西塞",
+        "name_key": "moussa cisse",
+        "player_id": "name:moussa cisse",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Walter Clayton Jr.",
+        "created_at": "2026-12-19T18:19:06.982553+00:00",
+        "display_name_zh": "沃尔特·克莱顿二世",
+        "name_key": "walter clayton jr",
+        "player_id": "name:walter clayton jr",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Sergio de Larrea",
+        "created_at": "2026-12-19T18:19:06.982587+00:00",
+        "display_name_zh": "塞尔吉奥·德·拉雷亚",
+        "name_key": "sergio de larrea",
+        "player_id": "name:sergio de larrea",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Cooper Flagg",
+        "created_at": "2026-12-19T18:19:06.982613+00:00",
+        "display_name_zh": "库珀·弗拉格",
+        "name_key": "cooper flagg",
+        "player_id": "name:cooper flagg",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Daniel Gafford",
+        "created_at": "2026-12-19T18:19:06.982639+00:00",
+        "display_name_zh": "丹尼尔·加福德",
+        "name_key": "daniel gafford",
+        "player_id": "name:daniel gafford",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Jett Howard",
+        "created_at": "2026-12-19T18:19:06.982663+00:00",
+        "display_name_zh": "杰特·霍华德",
+        "name_key": "jett howard",
+        "player_id": "name:jett howard",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Kyrie Irving",
+        "created_at": "2026-12-19T18:19:06.982688+00:00",
+        "display_name_zh": "凯里·欧文",
+        "name_key": "kyrie irving",
+        "player_id": "name:kyrie irving",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Morez Johnson Jr.",
+        "created_at": "2026-12-19T18:19:06.982728+00:00",
+        "display_name_zh": "莫雷兹·约翰逊二世",
+        "name_key": "morez johnson jr",
+        "player_id": "name:morez johnson jr",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Tobi Lawal",
+        "created_at": "2026-12-19T18:19:06.982761+00:00",
+        "display_name_zh": "托比·拉瓦尔",
+        "name_key": "tobi lawal",
+        "player_id": "name:tobi lawal",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Dereck Lively II",
+        "created_at": "2026-12-19T18:19:06.982786+00:00",
+        "display_name_zh": "德里克·莱夫利二世",
+        "name_key": "dereck lively ii",
+        "player_id": "name:dereck lively ii",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Naji Marshall",
+        "created_at": "2026-12-19T18:19:06.982822+00:00",
+        "display_name_zh": "纳吉·马歇尔",
+        "name_key": "naji marshall",
+        "player_id": "name:naji marshall",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Caleb Martin",
+        "created_at": "2026-12-19T18:19:06.982873+00:00",
+        "display_name_zh": "凯莱布·马丁",
+        "name_key": "caleb martin",
+        "player_id": "name:caleb martin",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Zaccharie Risacher",
+        "created_at": "2026-12-19T18:19:06.982909+00:00",
+        "display_name_zh": "扎卡里·里萨谢",
+        "name_key": "zaccharie risacher",
+        "player_id": "name:zaccharie risacher",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Marcus Sasser",
+        "created_at": "2026-12-19T18:19:06.982957+00:00",
+        "display_name_zh": "马库斯·萨瑟",
+        "name_key": "marcus sasser",
+        "player_id": "name:marcus sasser",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "P.J. Washington",
+        "created_at": "2026-12-19T18:19:06.982985+00:00",
+        "display_name_zh": "P.J.·华盛顿",
+        "name_key": "p j washington",
+        "player_id": "name:p j washington",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Tobe Awaka",
+        "created_at": "2026-12-19T18:19:06.983009+00:00",
+        "display_name_zh": "托比·阿瓦卡",
+        "name_key": "tobe awaka",
+        "player_id": "name:tobe awaka",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Matas Buzelis",
+        "created_at": "2026-12-19T18:19:06.983055+00:00",
+        "display_name_zh": "马塔斯·布泽利斯",
+        "name_key": "matas buzelis",
+        "player_id": "name:matas buzelis",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Nic Claxton",
+        "created_at": "2026-12-19T18:19:06.983087+00:00",
+        "display_name_zh": "尼克·克拉克斯顿",
+        "name_key": "nic claxton",
+        "player_id": "name:nic claxton",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Zach Collins",
+        "created_at": "2026-12-19T18:19:06.983137+00:00",
+        "display_name_zh": "扎克·科林斯",
+        "name_key": "zach collins",
+        "player_id": "name:zach collins",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Noa Essengue",
+        "created_at": "2026-12-19T18:19:06.983174+00:00",
+        "display_name_zh": "诺阿·埃森格",
+        "name_key": "noa essengue",
+        "player_id": "name:noa essengue",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Josh Giddey",
+        "created_at": "2026-12-19T18:19:06.983215+00:00",
+        "display_name_zh": "乔什·吉迪",
+        "name_key": "josh giddey",
+        "player_id": "name:josh giddey",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Jordan Hawkins",
+        "created_at": "2026-12-19T18:19:06.983260+00:00",
+        "display_name_zh": "乔丹·霍金斯",
+        "name_key": "jordan hawkins",
+        "player_id": "name:jordan hawkins",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Buddy Hield",
+        "created_at": "2026-12-19T18:19:06.983286+00:00",
+        "display_name_zh": "巴迪·希尔德",
+        "name_key": "buddy hield",
+        "player_id": "name:buddy hield",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Tre Jones",
+        "created_at": "2026-12-19T18:19:06.983327+00:00",
+        "display_name_zh": "特雷·琼斯",
+        "name_key": "tre jones",
+        "player_id": "name:tre jones",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Leonard Miller",
+        "created_at": "2026-12-19T18:19:06.983375+00:00",
+        "display_name_zh": "伦纳德·米勒",
+        "name_key": "leonard miller",
+        "player_id": "name:leonard miller",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Isaac Okoro",
+        "created_at": "2026-12-19T18:19:06.983401+00:00",
+        "display_name_zh": "艾萨克·奥科罗",
+        "name_key": "isaac okoro",
+        "player_id": "name:isaac okoro",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Drew Peterson",
+        "created_at": "2026-12-19T18:19:06.983425+00:00",
+        "display_name_zh": "德鲁·彼得森",
+        "name_key": "drew peterson",
+        "player_id": "name:drew peterson",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Norman Powell",
+        "created_at": "2026-12-19T18:19:06.983448+00:00",
+        "display_name_zh": "诺曼·鲍威尔",
+        "name_key": "norman powell",
+        "player_id": "name:norman powell",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Orlando Robinson",
+        "created_at": "2026-12-19T18:19:06.983473+00:00",
+        "display_name_zh": "奥兰多·罗宾逊",
+        "name_key": "orlando robinson",
+        "player_id": "name:orlando robinson",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Jaylin Sellers",
+        "created_at": "2026-12-19T18:19:06.983497+00:00",
+        "display_name_zh": "杰林·塞勒斯",
+        "name_key": "jaylin sellers",
+        "player_id": "name:jaylin sellers",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Jalen Smith",
+        "created_at": "2026-12-19T18:19:06.983585+00:00",
+        "display_name_zh": "杰伦·史密斯",
+        "name_key": "jalen smith",
+        "player_id": "name:jalen smith",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Dailyn Swain",
+        "created_at": "2026-12-19T18:19:06.983643+00:00",
+        "display_name_zh": "戴林·斯温",
+        "name_key": "dailyn swain",
+        "player_id": "name:dailyn swain",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Patrick Williams",
+        "created_at": "2026-12-19T18:19:06.983682+00:00",
+        "display_name_zh": "帕特里克·威廉姆斯",
+        "name_key": "patrick williams",
+        "player_id": "name:patrick williams",
+        "translation_source": "llm_transliteration"
+      },
+      {
+        "canonical_name_en": "Caleb Wilson",
+        "created_at": "2026-12-19T18:19:06.983717+00:00",
+        "display_name_zh": "凯莱布·威尔逊",
+        "name_key": "caleb wilson",
+        "player_id": "name:caleb wilson",
+        "translation_source": "llm_transliteration"
+      }
+    ],
+    "public_market_reference": {
+      "away_moneyline": 190.0,
+      "away_spread": 6.5,
+      "captured_at": "2026-12-19T18:23:21.875666+00:00",
+      "eligible_prediction_input": false,
+      "expected_home_margin": 6.5,
+      "game_identity": {
+        "away_team": "Chicago Bulls",
+        "away_team_id": 1610612741,
+        "game_id": "espn:401910147",
+        "game_type": "regular_season",
+        "home_team": "Dallas Mavericks",
+        "home_team_id": 1610612742,
+        "registered_game": true,
+        "scheduled_tipoff": "2026-12-20T01:00Z"
+      },
+      "home_moneyline": -229.0,
+      "home_spread": -6.5,
+      "observed_at": "2026-12-19T18:23:21.875666+00:00",
+      "published_at": null,
+      "source_tier": 1,
+      "source_title": "Draft Kings current odds",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910147/competitions/401910147/odds",
+      "sportsbook": "Draft Kings",
+      "status": "available",
+      "time_semantics": "observed current sportsbook quote; publication time unknown",
+      "total": 227.5,
+      "usage": "qualified_market_for_ai_review"
+    },
+    "registered_game": true,
+    "roster_context": {
+      "teams": {
+        "away": {
+          "confirmed_starters": null,
+          "current_rotation": null,
+          "current_team_roster": {
+            "observed_at": "2026-12-19T18:17:47.097992+00:00",
+            "players": [
+              {
+                "name": "Tobe Awaka",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Matas Buzelis",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Nic Claxton",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Zach Collins",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Noa Essengue",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Josh Giddey",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Jordan Hawkins",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Buddy Hield",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Tre Jones",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Leonard Miller",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Isaac Okoro",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Drew Peterson",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Norman Powell",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Orlando Robinson",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Jaylin Sellers",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Jalen Smith",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Dailyn Swain",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Patrick Williams",
+                "player_id": null,
+                "team_id": 1610612741
+              },
+              {
+                "name": "Caleb Wilson",
+                "player_id": null,
+                "team_id": 1610612741
+              }
+            ],
+            "source": {
+              "captured_at": "2026-12-19T18:17:47.097992+00:00",
+              "http_status": 200,
+              "observed_at": "2026-12-19T18:17:47.097992+00:00",
+              "parser_version": "official-team-rendered-roster-v1",
+              "retry_count": 0,
+              "sha256": "df30fddf193f53830f8673b6cafe7afefe544332b4f5af4f581b89849a286ad9",
+              "source_type": "espn_current_team_roster",
+              "status": "success",
+              "temporal_basis": "observed_at",
+              "url": "https://www.espn.com/nba/team/roster/_/name/chi/chicago-bulls"
+            },
+            "status": "available",
+            "team_id": 1610612741
+          },
+          "official_team_roster": null,
+          "projected_starters": null,
+          "team_id": 1610612741
+        },
+        "home": {
+          "confirmed_starters": null,
+          "current_rotation": null,
+          "current_team_roster": {
+            "observed_at": "2026-12-19T18:17:47.662242+00:00",
+            "players": [
+              {
+                "name": "Santi Aldama",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Tarik Biberovic",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Max Christie",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Moussa Cisse",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Walter Clayton Jr.",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Sergio de Larrea",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Cooper Flagg",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Daniel Gafford",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Jett Howard",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Kyrie Irving",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Morez Johnson Jr.",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Tobi Lawal",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Dereck Lively II",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Naji Marshall",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Caleb Martin",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Zaccharie Risacher",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "Marcus Sasser",
+                "player_id": null,
+                "team_id": 1610612742
+              },
+              {
+                "name": "P.J. Washington",
+                "player_id": null,
+                "team_id": 1610612742
+              }
+            ],
+            "source": {
+              "captured_at": "2026-12-19T18:17:47.662242+00:00",
+              "http_status": 200,
+              "observed_at": "2026-12-19T18:17:47.662242+00:00",
+              "parser_version": "official-team-rendered-roster-v1",
+              "retry_count": 0,
+              "sha256": "372d884f0f90dd60a8b051735ad9e0d16c95f4987f863c5cdd81873ce47a4934",
+              "source_type": "espn_current_team_roster",
+              "status": "success",
+              "temporal_basis": "observed_at",
+              "url": "https://www.espn.com/nba/team/roster/_/name/dal/dallas-mavericks"
+            },
+            "status": "available",
+            "team_id": 1610612742
+          },
+          "official_team_roster": null,
+          "projected_starters": null,
+          "team_id": 1610612742
+        }
+      }
+    },
+    "schedule_revision": 1,
+    "season": 2027,
+    "season_form": {
+      "competition_scope": "regular_season; previous-season windows retain their original labels",
+      "context_hash": "8b0dbae232b43943d501b237f4c57e07b0749440d37e28425f401ac85c69ba43",
+      "cutoff": "2026-12-19T18:17:57.271966+00:00",
+      "game_id": "espn:401910147",
+      "numeric_model_usage": false,
+      "season_start": 2026,
+      "source": "captured_results_before_cutoff",
+      "status": "available",
+      "teams": {
+        "away": {
+          "current_count_semantics": "verified completed games before cutoff",
+          "current_last10": {
+            "game_ids": [
+              "espn:401910144",
+              "espn:401910124",
+              "espn:401910108",
+              "espn:401910101",
+              "espn:401937108",
+              "espn:401937105",
+              "espn:401910087",
+              "espn:401910071",
+              "espn:401910048",
+              "espn:401909318"
+            ],
+            "games": 10,
+            "points_against_per_game": 109.9,
+            "points_for_per_game": 111.6,
+            "status": "available",
+            "win_rate": 0.7
+          },
+          "current_last15": {
+            "game_ids": [
+              "espn:401910144",
+              "espn:401910124",
+              "espn:401910108",
+              "espn:401910101",
+              "espn:401937108",
+              "espn:401937105",
+              "espn:401910087",
+              "espn:401910071",
+              "espn:401910048",
+              "espn:401909318",
+              "espn:401910041",
+              "espn:401910032",
+              "espn:401909309",
+              "espn:401910011",
+              "espn:401909995"
+            ],
+            "games": 15,
+            "points_against_per_game": 112.6,
+            "points_for_per_game": 115.26666666666667,
+            "status": "available",
+            "win_rate": 0.6
+          },
+          "current_last5": {
+            "game_ids": [
+              "espn:401910144",
+              "espn:401910124",
+              "espn:401910108",
+              "espn:401910101",
+              "espn:401937108"
+            ],
+            "games": 5,
+            "points_against_per_game": 107.2,
+            "points_for_per_game": 116.6,
+            "status": "available",
+            "win_rate": 0.8
+          },
+          "current_schedule_coverage": "complete",
+          "current_season_game_ids": [
+            "espn:401909278",
+            "espn:401909299",
+            "espn:401909309",
+            "espn:401909318",
+            "espn:401909837",
+            "espn:401909848",
+            "espn:401909857",
+            "espn:401909870",
+            "espn:401909886",
+            "espn:401909912",
+            "espn:401909926",
+            "espn:401909945",
+            "espn:401909969",
+            "espn:401909984",
+            "espn:401909995",
+            "espn:401910011",
+            "espn:401910032",
+            "espn:401910041",
+            "espn:401910048",
+            "espn:401910071",
+            "espn:401910087",
+            "espn:401910101",
+            "espn:401910108",
+            "espn:401910124",
+            "espn:401910144",
+            "espn:401937105",
+            "espn:401937108"
+          ],
+          "current_season_games": 27,
+          "last_result": {
+            "away_team_name": "Chicago Bulls",
+            "captured_at": "2026-12-19T18:17:42.865329+00:00",
+            "game_id": "espn:401910144",
+            "home_team_name": "San Antonio Spurs",
+            "key_player_results": [
+              {
+                "assists": 1,
+                "blocks": 0,
+                "full_name": "Norman Powell",
+                "minutes": 31.0,
+                "points": 24,
+                "rebounds": 1,
+                "steals": 1,
+                "team_id": 1610612741
+              },
+              {
+                "assists": 4,
+                "blocks": 0,
+                "full_name": "Tre Jones",
+                "minutes": 19.0,
+                "points": 15,
+                "rebounds": 3,
+                "steals": 1,
+                "team_id": 1610612741
+              },
+              {
+                "assists": 5,
+                "blocks": 0,
+                "full_name": "Isaac Okoro",
+                "minutes": 35.0,
+                "points": 14,
+                "rebounds": 1,
+                "steals": 3,
+                "team_id": 1610612741
+              },
+              {
+                "assists": 0,
+                "blocks": 1,
+                "full_name": "Jalen Smith",
+                "minutes": 28.0,
+                "points": 13,
+                "rebounds": 5,
+                "steals": 0,
+                "team_id": 1610612741
+              }
+            ],
+            "opponent_name": "San Antonio Spurs",
+            "opponent_score": 107,
+            "opponent_team_id": 1610612759,
+            "played_at": "2026-12-19T01:00:00+00:00",
+            "result_id": "e0ab00dbafdd18703cfbaee3a54c66f8ce348c46c50b8dc5c10f462af28873ec",
+            "source_payload_sha256": "bb4a66736aacf236c26cf943cf3ca5964367d2e4205295f247f056889a38f758",
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910144",
+            "team_score": 111,
+            "team_side": "away",
+            "won": true
+          },
+          "previous_last10": {
+            "first_game_date": "2026-03-27T20:00:00",
+            "game_ids": [
+              "0022501070",
+              "0022501079",
+              "0022501094",
+              "0022501109",
+              "0022501123",
+              "0022501134",
+              "0022501148",
+              "0022501166",
+              "0022501177",
+              "0022501193"
+            ],
+            "games": 10,
+            "last_game_date": "2026-04-12T20:30:00",
+            "point_margin_per_game": -10.6,
+            "points_against_per_game": 126.8,
+            "points_for_per_game": 116.2,
+            "rebounds_per_game": 45.0,
+            "status": "available",
+            "three_pct": 0.2982005141388175,
+            "turnovers_per_game": 16.0,
+            "win_rate": 0.2
+          },
+          "previous_playoffs": {
+            "championship_clinched": null,
+            "finals_wins": null,
+            "game_ids": [],
+            "last_observed_round": null,
+            "observed_games": 0,
+            "observed_losses": null,
+            "observed_wins": null,
+            "season_start": 2025,
+            "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+            "status": "no_local_games"
+          },
+          "previous_season_games": 82,
+          "recent_games": [
+            {
+              "away_team_name": "Chicago Bulls",
+              "captured_at": "2026-12-19T18:17:42.865329+00:00",
+              "game_id": "espn:401910144",
+              "home_team_name": "San Antonio Spurs",
+              "key_player_results": [
+                {
+                  "assists": 1,
+                  "blocks": 0,
+                  "full_name": "Norman Powell",
+                  "minutes": 31.0,
+                  "points": 24,
+                  "rebounds": 1,
+                  "steals": 1,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 4,
+                  "blocks": 0,
+                  "full_name": "Tre Jones",
+                  "minutes": 19.0,
+                  "points": 15,
+                  "rebounds": 3,
+                  "steals": 1,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 5,
+                  "blocks": 0,
+                  "full_name": "Isaac Okoro",
+                  "minutes": 35.0,
+                  "points": 14,
+                  "rebounds": 1,
+                  "steals": 3,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 0,
+                  "blocks": 1,
+                  "full_name": "Jalen Smith",
+                  "minutes": 28.0,
+                  "points": 13,
+                  "rebounds": 5,
+                  "steals": 0,
+                  "team_id": 1610612741
+                }
+              ],
+              "opponent_name": "San Antonio Spurs",
+              "opponent_score": 107,
+              "opponent_team_id": 1610612759,
+              "played_at": "2026-12-19T01:00:00+00:00",
+              "result_id": "e0ab00dbafdd18703cfbaee3a54c66f8ce348c46c50b8dc5c10f462af28873ec",
+              "source_payload_sha256": "bb4a66736aacf236c26cf943cf3ca5964367d2e4205295f247f056889a38f758",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910144",
+              "team_score": 111,
+              "team_side": "away",
+              "won": true
+            },
+            {
+              "away_team_name": "Utah Jazz",
+              "captured_at": "2026-12-19T18:17:43.495087+00:00",
+              "game_id": "espn:401910124",
+              "home_team_name": "Chicago Bulls",
+              "key_player_results": [
+                {
+                  "assists": 4,
+                  "blocks": 2,
+                  "full_name": "Matas Buzelis",
+                  "minutes": 28.0,
+                  "points": 19,
+                  "rebounds": 3,
+                  "steals": 0,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 3,
+                  "blocks": 0,
+                  "full_name": "Buddy Hield",
+                  "minutes": 16.0,
+                  "points": 16,
+                  "rebounds": 5,
+                  "steals": 0,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 1,
+                  "blocks": 0,
+                  "full_name": "Isaac Okoro",
+                  "minutes": 26.0,
+                  "points": 15,
+                  "rebounds": 2,
+                  "steals": 4,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 2,
+                  "blocks": 1,
+                  "full_name": "Norman Powell",
+                  "minutes": 25.0,
+                  "points": 14,
+                  "rebounds": 2,
+                  "steals": 0,
+                  "team_id": 1610612741
+                }
+              ],
+              "opponent_name": "Utah Jazz",
+              "opponent_score": 96,
+              "opponent_team_id": 1610612762,
+              "played_at": "2026-12-17T01:00:00+00:00",
+              "result_id": "f7d1147bc7fcd5b497b229046a27642057cd6e314d3f2d91e4af89e1b869fe00",
+              "source_payload_sha256": "d60c698a4365ab7234e82eb058dd0dbb77b72f45cf096434ec73a9478935677a",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910124",
+              "team_score": 131,
+              "team_side": "home",
+              "won": true
+            },
+            {
+              "away_team_name": "Miami Heat",
+              "captured_at": "2026-12-19T18:17:43.005761+00:00",
+              "game_id": "espn:401910108",
+              "home_team_name": "Chicago Bulls",
+              "key_player_results": [
+                {
+                  "assists": 2,
+                  "blocks": 0,
+                  "full_name": "Norman Powell",
+                  "minutes": 34.0,
+                  "points": 34,
+                  "rebounds": 3,
+                  "steals": 0,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 7,
+                  "blocks": 0,
+                  "full_name": "Josh Giddey",
+                  "minutes": 30.0,
+                  "points": 14,
+                  "rebounds": 8,
+                  "steals": 1,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 4,
+                  "blocks": 1,
+                  "full_name": "Tre Jones",
+                  "minutes": 18.0,
+                  "points": 13,
+                  "rebounds": 3,
+                  "steals": 0,
+                  "team_id": 1610612741
+                },
+                {
+                  "assists": 2,
+                  "blocks": 0,
+                  "full_name": "Isaac Okoro",
+                  "minutes": 27.0,
+                  "points": 12,
+                  "rebounds": 4,
+                  "steals": 1,
+                  "team_id": 1610612741
+                }
+              ],
+              "opponent_name": "Miami Heat",
+              "opponent_score": 125,
+              "opponent_team_id": 1610612748,
+              "played_at": "2026-12-15T01:00:00+00:00",
+              "result_id": "8696c70a163fc037640a85f6229c2e0e6395a10c9a104a00ee1d94b52b668bfb",
+              "source_payload_sha256": "c7db3a34ef61db394eb0133c98c8afeedbb1301354ab914c686dd19ec15aad7e",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910108",
+              "team_score": 120,
+              "team_side": "home",
+              "won": false
+            }
+          ],
+          "regular_season_game_number": 28,
+          "team_id": 1610612741
+        },
+        "home": {
+          "current_count_semantics": "verified completed games before cutoff",
+          "current_last10": {
+            "game_ids": [
+              "espn:401910131",
+              "espn:401910122",
+              "espn:401910109",
+              "espn:401938765",
+              "espn:401909451",
+              "espn:401910079",
+              "espn:401910065",
+              "espn:401909332",
+              "espn:401909316",
+              "espn:401910033"
+            ],
+            "games": 10,
+            "points_against_per_game": 111.0,
+            "points_for_per_game": 114.8,
+            "status": "available",
+            "win_rate": 0.6
+          },
+          "current_last15": {
+            "game_ids": [
+              "espn:401910131",
+              "espn:401910122",
+              "espn:401910109",
+              "espn:401938765",
+              "espn:401909451",
+              "espn:401910079",
+              "espn:401910065",
+              "espn:401909332",
+              "espn:401909316",
+              "espn:401910033",
+              "espn:401910025",
+              "espn:401910016",
+              "espn:401909989",
+              "espn:401909981",
+              "espn:401909978"
+            ],
+            "games": 15,
+            "points_against_per_game": 113.0,
+            "points_for_per_game": 111.93333333333334,
+            "status": "available",
+            "win_rate": 0.5333333333333333
+          },
+          "current_last5": {
+            "game_ids": [
+              "espn:401910131",
+              "espn:401910122",
+              "espn:401910109",
+              "espn:401938765",
+              "espn:401909451"
+            ],
+            "games": 5,
+            "points_against_per_game": 111.4,
+            "points_for_per_game": 120.4,
+            "status": "available",
+            "win_rate": 0.6
+          },
+          "current_schedule_coverage": "complete",
+          "current_season_game_ids": [
+            "espn:401909283",
+            "espn:401909290",
+            "espn:401909316",
+            "espn:401909332",
+            "espn:401909451",
+            "espn:401909840",
+            "espn:401909844",
+            "espn:401909858",
+            "espn:401909871",
+            "espn:401909891",
+            "espn:401909913",
+            "espn:401909933",
+            "espn:401909948",
+            "espn:401909956",
+            "espn:401909978",
+            "espn:401909981",
+            "espn:401909989",
+            "espn:401910016",
+            "espn:401910025",
+            "espn:401910033",
+            "espn:401910065",
+            "espn:401910079",
+            "espn:401910109",
+            "espn:401910122",
+            "espn:401910131",
+            "espn:401938765"
+          ],
+          "current_season_games": 26,
+          "last_result": {
+            "away_team_name": "Dallas Mavericks",
+            "captured_at": "2026-12-18T06:00:12.365621+00:00",
+            "game_id": "espn:401910131",
+            "home_team_name": "Philadelphia 76ers",
+            "key_player_results": [
+              {
+                "assists": 5,
+                "blocks": 0,
+                "full_name": "Santi Aldama",
+                "minutes": 39.0,
+                "points": 23,
+                "rebounds": 9,
+                "steals": 0,
+                "team_id": 1610612742
+              },
+              {
+                "assists": 13,
+                "blocks": 2,
+                "full_name": "Cooper Flagg",
+                "minutes": 39.0,
+                "points": 19,
+                "rebounds": 13,
+                "steals": 1,
+                "team_id": 1610612742
+              },
+              {
+                "assists": 0,
+                "blocks": 0,
+                "full_name": "Daniel Gafford",
+                "minutes": 27.0,
+                "points": 18,
+                "rebounds": 8,
+                "steals": 0,
+                "team_id": 1610612742
+              },
+              {
+                "assists": 1,
+                "blocks": 0,
+                "full_name": "Naji Marshall",
+                "minutes": 25.0,
+                "points": 15,
+                "rebounds": 4,
+                "steals": 1,
+                "team_id": 1610612742
+              }
+            ],
+            "opponent_name": "Philadelphia 76ers",
+            "opponent_score": 111,
+            "opponent_team_id": 1610612755,
+            "played_at": "2026-12-18T00:00:00+00:00",
+            "result_id": "77c6b550f0ec7730fa6c1d01fd7c39db73891cf33d4996a0871ea5c04acb1ca8",
+            "source_payload_sha256": "dfb729e47dd2b1c9eef31d25b02886caf95afb0ac36b58465e3a288aa19ddaed",
+            "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910131",
+            "team_score": 108,
+            "team_side": "away",
+            "won": false
+          },
+          "previous_last10": {
+            "first_game_date": "2026-03-25T22:00:00",
+            "game_ids": [
+              "0022501059",
+              "0022501074",
+              "0022501095",
+              "0022500652",
+              "0022501127",
+              "0022501140",
+              "0022501156",
+              "0022501164",
+              "0022501180",
+              "0022501193"
+            ],
+            "games": 10,
+            "last_game_date": "2026-04-12T20:30:00",
+            "point_margin_per_game": -7.5,
+            "points_against_per_game": 124.3,
+            "points_for_per_game": 116.8,
+            "rebounds_per_game": 45.0,
+            "status": "available",
+            "three_pct": 0.33707865168539325,
+            "turnovers_per_game": 11.1,
+            "win_rate": 0.3
+          },
+          "previous_playoffs": {
+            "championship_clinched": null,
+            "finals_wins": null,
+            "game_ids": [],
+            "last_observed_round": null,
+            "observed_games": 0,
+            "observed_losses": null,
+            "observed_wins": null,
+            "season_start": 2025,
+            "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+            "status": "no_local_games"
+          },
+          "previous_season_games": 82,
+          "recent_games": [
+            {
+              "away_team_name": "Dallas Mavericks",
+              "captured_at": "2026-12-18T06:00:12.365621+00:00",
+              "game_id": "espn:401910131",
+              "home_team_name": "Philadelphia 76ers",
+              "key_player_results": [
+                {
+                  "assists": 5,
+                  "blocks": 0,
+                  "full_name": "Santi Aldama",
+                  "minutes": 39.0,
+                  "points": 23,
+                  "rebounds": 9,
+                  "steals": 0,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 13,
+                  "blocks": 2,
+                  "full_name": "Cooper Flagg",
+                  "minutes": 39.0,
+                  "points": 19,
+                  "rebounds": 13,
+                  "steals": 1,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 0,
+                  "blocks": 0,
+                  "full_name": "Daniel Gafford",
+                  "minutes": 27.0,
+                  "points": 18,
+                  "rebounds": 8,
+                  "steals": 0,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 1,
+                  "blocks": 0,
+                  "full_name": "Naji Marshall",
+                  "minutes": 25.0,
+                  "points": 15,
+                  "rebounds": 4,
+                  "steals": 1,
+                  "team_id": 1610612742
+                }
+              ],
+              "opponent_name": "Philadelphia 76ers",
+              "opponent_score": 111,
+              "opponent_team_id": 1610612755,
+              "played_at": "2026-12-18T00:00:00+00:00",
+              "result_id": "77c6b550f0ec7730fa6c1d01fd7c39db73891cf33d4996a0871ea5c04acb1ca8",
+              "source_payload_sha256": "dfb729e47dd2b1c9eef31d25b02886caf95afb0ac36b58465e3a288aa19ddaed",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910131",
+              "team_score": 108,
+              "team_side": "away",
+              "won": false
+            },
+            {
+              "away_team_name": "Dallas Mavericks",
+              "captured_at": "2026-12-17T15:24:09.953274+00:00",
+              "game_id": "espn:401910122",
+              "home_team_name": "Brooklyn Nets",
+              "key_player_results": [
+                {
+                  "assists": 13,
+                  "blocks": 1,
+                  "full_name": "Cooper Flagg",
+                  "minutes": 41.0,
+                  "points": 35,
+                  "rebounds": 7,
+                  "steals": 4,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 1,
+                  "blocks": 0,
+                  "full_name": "Naji Marshall",
+                  "minutes": 29.0,
+                  "points": 24,
+                  "rebounds": 0,
+                  "steals": 3,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 1,
+                  "blocks": 0,
+                  "full_name": "Zaccharie Risacher",
+                  "minutes": 26.0,
+                  "points": 13,
+                  "rebounds": 3,
+                  "steals": 1,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 1,
+                  "blocks": 2,
+                  "full_name": "Morez Johnson Jr.",
+                  "minutes": 30.0,
+                  "points": 12,
+                  "rebounds": 9,
+                  "steals": 2,
+                  "team_id": 1610612742
+                }
+              ],
+              "opponent_name": "Brooklyn Nets",
+              "opponent_score": 118,
+              "opponent_team_id": 1610612751,
+              "played_at": "2026-12-17T00:30:00+00:00",
+              "result_id": "c463732c871b44fe797c9e64ef669e29720c41b54871077673d85ee08cd5ca79",
+              "source_payload_sha256": "f9e69a88816207202ba6c98f9b6144c248a61c774e49e599e9f4120eef22da3f",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910122",
+              "team_score": 124,
+              "team_side": "away",
+              "won": true
+            },
+            {
+              "away_team_name": "Milwaukee Bucks",
+              "captured_at": "2026-12-16T16:08:53.733417+00:00",
+              "game_id": "espn:401910109",
+              "home_team_name": "Dallas Mavericks",
+              "key_player_results": [
+                {
+                  "assists": 11,
+                  "blocks": 1,
+                  "full_name": "Cooper Flagg",
+                  "minutes": 38.0,
+                  "points": 35,
+                  "rebounds": 7,
+                  "steals": 2,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 0,
+                  "blocks": 1,
+                  "full_name": "Zaccharie Risacher",
+                  "minutes": 28.0,
+                  "points": 18,
+                  "rebounds": 2,
+                  "steals": 0,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 1,
+                  "blocks": 1,
+                  "full_name": "Daniel Gafford",
+                  "minutes": 29.0,
+                  "points": 16,
+                  "rebounds": 11,
+                  "steals": 3,
+                  "team_id": 1610612742
+                },
+                {
+                  "assists": 1,
+                  "blocks": 0,
+                  "full_name": "Walter Clayton Jr.",
+                  "minutes": 21.0,
+                  "points": 16,
+                  "rebounds": 2,
+                  "steals": 1,
+                  "team_id": 1610612742
+                }
+              ],
+              "opponent_name": "Milwaukee Bucks",
+              "opponent_score": 104,
+              "opponent_team_id": 1610612749,
+              "played_at": "2026-12-15T01:00:00+00:00",
+              "result_id": "bc9e935c4f9343875258f76826f3f7fd992b1235ca0be994ce1fe86905639db1",
+              "source_payload_sha256": "064b90e7aeb0485a3d40d06a10acef840d2634227b9f1dddf7904384ee4345b4",
+              "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910109",
+              "team_score": 119,
+              "team_side": "home",
+              "won": true
+            }
+          ],
+          "regular_season_game_number": 27,
+          "team_id": 1610612742
+        }
+      }
+    },
+    "season_phase": {
+      "away_current_season_games": 27,
+      "display_label": "本赛季已核实比赛（缺失不等于尚未比赛）",
+      "game_type": "regular_season",
+      "global_opening_night_confirmed": false,
+      "home_current_season_games": 26,
+      "phase": "current_season",
+      "primary_evidence": "verified_current_season_results_then_historical_baseline"
+    },
+    "season_start": 2026,
+    "source": {},
+    "status": "scheduled",
+    "technical": {
+      "cutoff": "2026-12-19T18:17:57.271966+00:00",
+      "fact_context_cutoff": "2026-12-19T18:17:57.271966+00:00",
+      "source_label": "开发期赛前预测快照"
+    },
+    "tipoff": "2026-12-20T01:00:00+00:00",
+    "venue": "American Airlines Center",
+    "postgame": null,
+    "homepage_visible": true
+  },
+  "prediction": {
+    "status": "current",
+    "game_id": "espn:401910147",
+    "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+    "locked_at": null,
+    "schedule_revision": 1,
+    "state_revision": 2,
+    "version": {
+      "analysis_contract_version": "two-stage-forecast-v1",
+      "base_input_hash": "38d7c3efe5d845f2b505906a4935d0a9bbf137f89e3c91727066332341737092",
+      "editorial_material": [
+        {
+          "effect": "uncertainty",
+          "evidence_ids": [
+            "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+            "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+            "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+          ],
+          "pregame_plan": {
+            "key_matchup": "Flagg vs Chicago's wing/big defense",
+            "lineups": [
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Zaccharie Risacher",
+                  "Max Christie",
+                  "Morez Johnson Jr.",
+                  "Caleb Martin",
+                  "Marcus Sasser"
+                ],
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+                  "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0"
+                ],
+                "players": [
+                  "Cooper Flagg",
+                  "Santi Aldama",
+                  "Daniel Gafford",
+                  "Naji Marshall",
+                  "Walter Clayton Jr."
+                ],
+                "rationale": "No confirmed starters; recent games without Irving/Washington have leaned on Flagg, Aldama, Gafford and Marshall, with Clayton Jr. filling the guard slot.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_expected",
+                "candidates": [
+                  "Jalen Smith",
+                  "Tre Jones",
+                  "Buddy Hield",
+                  "Zach Collins",
+                  "Patrick Williams"
+                ],
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+                  "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+                ],
+                "players": [
+                  "Josh Giddey",
+                  "Norman Powell",
+                  "Isaac Okoro",
+                  "Matas Buzelis",
+                  "Nic Claxton"
+                ],
+                "rationale": "No confirmed starters; Giddey, Powell, Okoro and Buzelis are recent core players, with Claxton projected as the starting center and Smith as backup big.",
+                "side": "away"
+              }
+            ],
+            "player_usage": [
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "minutes_max": 41,
+                "minutes_min": 36,
+                "player_name": "Cooper Flagg",
+                "rationale": "Recent games show 38-41 minutes as Dallas's primary engine.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "minutes_max": 39,
+                "minutes_min": 33,
+                "player_name": "Santi Aldama",
+                "rationale": "Played 39 minutes in Dallas's most recent game as a key secondary creator.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "minutes_max": 30,
+                "minutes_min": 25,
+                "player_name": "Daniel Gafford",
+                "rationale": "Recent 27-29 minute loads as the primary available center.",
+                "side": "home"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "minutes_max": 34,
+                "minutes_min": 28,
+                "player_name": "Norman Powell",
+                "rationale": "Chicago's lead scorer, playing 25-34 minutes in recent games.",
+                "side": "away"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "minutes_max": 33,
+                "minutes_min": 28,
+                "player_name": "Josh Giddey",
+                "rationale": "Primary playmaker averaging over nine assists across his last 13 appearances.",
+                "side": "away"
+              },
+              {
+                "basis": "agent_estimate",
+                "evidence_ids": [
+                  "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+                ],
+                "minutes_max": 31,
+                "minutes_min": 26,
+                "player_name": "Matas Buzelis",
+                "rationale": "Recent scoring wing, around 28 minutes in Chicago's latest win.",
+                "side": "away"
+              }
+            ],
+            "uncertainty": [
+              "Dallas's starting backcourt is unconfirmed (Clayton Jr. vs Risacher vs Christie); de Larrea is questionable and Biberovic doubtful.",
+              "Chicago's starting center is unconfirmed (Claxton vs Jalen Smith)."
+            ]
+          },
+          "summary": "本场预计首发与核心球员负荷"
+        }
+      ],
+      "evidence_index": {
+        "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0": {
+          "section": "availability",
+          "source_type": "Fact"
+        },
+        "1b7bfbd53a3d4ce5111988a5ee38d517143953301ba737ea2ae2573c37521bac": {
+          "section": "prediction",
+          "source_type": "ModelForecast"
+        },
+        "1f37ad90e6ecfc16c5f1cd9afea761da99336a8b873005120d5681aef2592ffb": {
+          "section": "matchup",
+          "source_type": "Fact"
+        },
+        "48c6a4d0a39000a29ed47888d467256add252ceaee85cf94af826ef0324c330a": {
+          "section": "web_context",
+          "source_type": "Fact"
+        },
+        "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594": {
+          "section": "team_form",
+          "source_type": "Fact"
+        },
+        "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312": {
+          "section": "web_context",
+          "source_type": "MarketSnapshot"
+        },
+        "72cd0d4d6ffbce5862b15bda196a97ee370bbaed68b13a1e49e4389e59467792": {
+          "section": "model_facts",
+          "source_type": "Fact"
+        },
+        "7780e057c193c0eb2878d170815193fce48f8809df591018776033f8ff1efe70": {
+          "section": "fact_context",
+          "source_type": "Context"
+        },
+        "80094f742e9c921100aac2a2244298df31f69cb9bfaeca5eb8301335da00fd3b": {
+          "section": "game_identity",
+          "source_type": "Fact"
+        },
+        "8a586a7c9ff2b07cd6aef11e2f99788a72296abfcb8bc069035e1ec8457a7768": {
+          "section": "matchup_history",
+          "source_type": "Fact"
+        },
+        "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f": {
+          "section": "season_form",
+          "source_type": "Fact"
+        },
+        "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2": {
+          "section": "roster_context",
+          "source_type": "Fact"
+        },
+        "dc1cd8321a933a624fdbed08132660060ffa059c2c58b8bfa4321d36a269ac5d": {
+          "section": "season_phase",
+          "source_type": "Fact"
+        },
+        "de2dfdcdd6968a087b1a360b2e45b51ecd79c916f9197db12444542ecc110056": {
+          "section": "web_context",
+          "source_type": "Fact"
+        },
+        "e64c4b00c66ae999bea11e093b5bf05aaadce6301a22b24e5b1ffcc1ced0c923": {
+          "section": "research_status",
+          "source_type": "Context"
+        }
+      },
+      "game_id": "espn:401910147",
+      "game_identity": {
+        "away_team_id": 1610612741,
+        "game_id": "espn:401910147",
+        "home_team_id": 1610612742,
+        "scheduled_tipoff": "2026-12-20T01:00:00+00:00"
+      },
+      "generated_at": "2026-12-19T18:26:47.985861+00:00",
+      "input_cutoff_at": "2026-12-19T18:26:17.674947+00:00",
+      "input_snapshot": {
+        "away": {
+          "abbreviation": "CHI",
+          "accent": "#CE1141",
+          "espn_team_id": "4",
+          "id": 1610612741,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+          "name": "Chicago Bulls",
+          "name_zh": "公牛"
+        },
+        "background": {
+          "availability": {
+            "message": "已连接 7 条合格球员状态。",
+            "records": [
+              {
+                "captured_at": "2026-12-19T18:17:55.667005+00:00",
+                "game_id": "espn:401910147",
+                "parser_version": "nba-official-injury-live-v4",
+                "player_name": "Caleb Martin",
+                "reason": "Injury/Illness - Right Thumb Splint",
+                "source_cutoff": null,
+                "source_published_at": "2026-12-19T18:15:00+00:00",
+                "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+                "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+                "status": "available",
+                "team_id": 1610612742
+              },
+              {
+                "captured_at": "2026-12-19T18:17:55.667005+00:00",
+                "game_id": "espn:401910147",
+                "parser_version": "nba-official-injury-live-v4",
+                "player_name": "Dereck Lively II",
+                "reason": "Injury/Illness - Right Foot Surgery",
+                "source_cutoff": null,
+                "source_published_at": "2026-12-19T18:15:00+00:00",
+                "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+                "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+                "status": "out",
+                "team_id": 1610612742
+              },
+              {
+                "captured_at": "2026-12-19T18:17:55.667005+00:00",
+                "game_id": "espn:401910147",
+                "parser_version": "nba-official-injury-live-v4",
+                "player_name": "Jett Howard",
+                "reason": "Injury/Illness - Right Knee Sprain",
+                "source_cutoff": null,
+                "source_published_at": "2026-12-19T18:15:00+00:00",
+                "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+                "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+                "status": "out",
+                "team_id": 1610612742
+              },
+              {
+                "captured_at": "2026-12-19T18:17:55.667005+00:00",
+                "game_id": "espn:401910147",
+                "parser_version": "nba-official-injury-live-v4",
+                "player_name": "Kyrie Irving",
+                "reason": "Injury/Illness - Left Knee Injury Management",
+                "source_cutoff": null,
+                "source_published_at": "2026-12-19T18:15:00+00:00",
+                "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+                "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+                "status": "out",
+                "team_id": 1610612742
+              },
+              {
+                "captured_at": "2026-12-19T18:17:55.667005+00:00",
+                "game_id": "espn:401910147",
+                "parser_version": "nba-official-injury-live-v4",
+                "player_name": "P.J. Washington",
+                "reason": "Injury/Illness - Left Fourth Finger Sprain",
+                "source_cutoff": null,
+                "source_published_at": "2026-12-19T18:15:00+00:00",
+                "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+                "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+                "status": "out",
+                "team_id": 1610612742
+              },
+              {
+                "captured_at": "2026-12-19T18:17:55.667005+00:00",
+                "game_id": "espn:401910147",
+                "parser_version": "nba-official-injury-live-v4",
+                "player_name": "Sergio de Larrea",
+                "reason": "Injury/Illness - Right Knee Sprain",
+                "source_cutoff": null,
+                "source_published_at": "2026-12-19T18:15:00+00:00",
+                "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+                "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+                "status": "questionable",
+                "team_id": 1610612742
+              },
+              {
+                "captured_at": "2026-12-19T18:17:55.667005+00:00",
+                "game_id": "espn:401910147",
+                "parser_version": "nba-official-injury-live-v4",
+                "player_name": "Tarik Biberovic",
+                "reason": "Injury/Illness - Right Heel Bursitis",
+                "source_cutoff": null,
+                "source_published_at": "2026-12-19T18:15:00+00:00",
+                "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+                "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+                "status": "doubtful",
+                "team_id": 1610612742
+              }
+            ],
+            "status": "available",
+            "time_validation": {
+              "accepted_records": 7,
+              "cutoff": "2026-12-19T18:17:57.271966+00:00",
+              "rejected_records": 0
+            }
+          },
+          "market": null,
+          "recent_form": {
+            "away": {
+              "def_rating_15": 117.7813287518105,
+              "net_rating_15": -7.940811109397927,
+              "off_rating_15": 109.84051764241258,
+              "pace_15": 108.07066666666667,
+              "rebound_share_15": 0.48831532635020064,
+              "three_pct_15": 0.3198,
+              "turnover_rate_15": 0.14683937905400793,
+              "win_rate_15": 0.26666666666666666
+            },
+            "home": {
+              "def_rating_15": 119.39927478411875,
+              "net_rating_15": -7.034428425982889,
+              "off_rating_15": 112.36484635813585,
+              "pace_15": 104.8530817610063,
+              "rebound_share_15": 0.4789564360256372,
+              "three_pct_15": 0.358,
+              "turnover_rate_15": 0.11389268885085915,
+              "win_rate_15": 0.26666666666666666
+            }
+          },
+          "schedule": {
+            "away": {
+              "back_to_back": null,
+              "basis": null,
+              "reason": "no_cutoff_eligible_schedule_evidence",
+              "source_refs": [],
+              "status": "unavailable"
+            },
+            "away_back_to_back": null,
+            "away_rest_days": null,
+            "home": {
+              "back_to_back": null,
+              "basis": null,
+              "reason": "no_cutoff_eligible_schedule_evidence",
+              "source_refs": [],
+              "status": "unavailable"
+            },
+            "home_back_to_back": null,
+            "home_rest_days": null
+          }
+        },
+        "game_type": "regular_season",
+        "home": {
+          "abbreviation": "DAL",
+          "accent": "#00538C",
+          "espn_team_id": "6",
+          "id": 1610612742,
+          "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+          "name": "Dallas Mavericks",
+          "name_zh": "独行侠"
+        },
+        "id": "espn:401910147",
+        "matchup_history": {
+          "away_team_id": 1610612741,
+          "context_hash": "1e98adce91eb75b2af1a5fc31691d1c8ac75ae5aa93add13ecf44f32dd8c754e",
+          "cutoff": "2026-12-19T18:17:57.271966+00:00",
+          "game_id": "espn:401910147",
+          "home_team_id": 1610612742,
+          "matchup_relevance": "medium",
+          "meeting_count": 31,
+          "meetings": [
+            {
+              "away_score": 107,
+              "away_team_id": 1610612742,
+              "game_id": "0022100163",
+              "home_margin": 10,
+              "home_score": 117,
+              "home_team_id": 1610612741,
+              "is_playoffs": false,
+              "played_at": "2021-11-10T20:00:00",
+              "season_start": 2021,
+              "series_key": null,
+              "winner_team_id": 1610612741
+            },
+            {
+              "away_score": 99,
+              "away_team_id": 1610612741,
+              "game_id": "0022100603",
+              "home_margin": 14,
+              "home_score": 113,
+              "home_team_id": 1610612742,
+              "is_playoffs": false,
+              "played_at": "2022-01-09T19:30:00",
+              "season_start": 2021,
+              "series_key": null,
+              "winner_team_id": 1610612742
+            },
+            {
+              "away_score": 115,
+              "away_team_id": 1610612742,
+              "game_id": "0022200391",
+              "home_margin": 29,
+              "home_score": 144,
+              "home_team_id": 1610612741,
+              "is_playoffs": false,
+              "played_at": "2022-12-10T20:00:00",
+              "season_start": 2022,
+              "series_key": null,
+              "winner_team_id": 1610612741
+            },
+            {
+              "away_score": 115,
+              "away_team_id": 1610612741,
+              "game_id": "0022201210",
+              "home_margin": -3,
+              "home_score": 112,
+              "home_team_id": 1610612742,
+              "is_playoffs": false,
+              "played_at": "2023-04-07T20:30:00",
+              "season_start": 2022,
+              "series_key": null,
+              "winner_team_id": 1610612741
+            },
+            {
+              "away_score": 105,
+              "away_team_id": 1610612741,
+              "game_id": "0022300124",
+              "home_margin": 9,
+              "home_score": 114,
+              "home_team_id": 1610612742,
+              "is_playoffs": false,
+              "played_at": "2023-11-01T20:30:00",
+              "season_start": 2023,
+              "series_key": null,
+              "winner_team_id": 1610612742
+            },
+            {
+              "away_score": 127,
+              "away_team_id": 1610612742,
+              "game_id": "0022300935",
+              "home_margin": -35,
+              "home_score": 92,
+              "home_team_id": 1610612741,
+              "is_playoffs": false,
+              "played_at": "2024-03-11T20:00:00",
+              "season_start": 2023,
+              "series_key": null,
+              "winner_team_id": 1610612742
+            },
+            {
+              "away_score": 99,
+              "away_team_id": 1610612741,
+              "game_id": "0022400176",
+              "home_margin": 20,
+              "home_score": 119,
+              "home_team_id": 1610612742,
+              "is_playoffs": false,
+              "played_at": "2024-11-06T20:30:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612742
+            },
+            {
+              "away_score": 120,
+              "away_team_id": 1610612742,
+              "game_id": "0022401077",
+              "home_margin": -1,
+              "home_score": 119,
+              "home_team_id": 1610612741,
+              "is_playoffs": false,
+              "played_at": "2025-03-29T20:00:00",
+              "season_start": 2024,
+              "series_key": null,
+              "winner_team_id": 1610612742
+            },
+            {
+              "away_score": 107,
+              "away_team_id": 1610612742,
+              "game_id": "0022500546",
+              "home_margin": 18,
+              "home_score": 125,
+              "home_team_id": 1610612741,
+              "is_playoffs": false,
+              "played_at": "2026-01-10T20:00:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612741
+            },
+            {
+              "away_score": 128,
+              "away_team_id": 1610612741,
+              "game_id": "0022501193",
+              "home_margin": 21,
+              "home_score": 149,
+              "home_team_id": 1610612742,
+              "is_playoffs": false,
+              "played_at": "2026-04-12T20:30:00",
+              "season_start": 2025,
+              "series_key": null,
+              "winner_team_id": 1610612742
+            }
+          ],
+          "most_recent_meeting": {
+            "away_score": 128,
+            "away_team_id": 1610612741,
+            "game_id": "0022501193",
+            "home_margin": 21,
+            "home_score": 149,
+            "home_team_id": 1610612742,
+            "is_playoffs": false,
+            "played_at": "2026-04-12T20:30:00",
+            "season_start": 2025,
+            "series_key": null,
+            "winner_team_id": 1610612742
+          },
+          "numeric_model_usage": false,
+          "relevance_reasons": [
+            "multiple_recent_regular_season_meetings"
+          ],
+          "series_summary": null,
+          "source_semantics": "local historical games strictly before cutoff; team statistics when available",
+          "status": "available"
+        },
+        "missing": [
+          {
+            "reason": "no eligible local evidence",
+            "section": "availability"
+          },
+          {
+            "reason": "home: roster/minutes denominator unavailable",
+            "section": "roster_continuity"
+          },
+          {
+            "reason": "away: roster/minutes denominator unavailable",
+            "section": "roster_continuity"
+          },
+          {
+            "reason": "no legal future market data available",
+            "section": "market"
+          },
+          {
+            "reason": "longitudinal minutes/availability and roster roles not sufficiently verified; no player impact conclusion",
+            "section": "key_players"
+          },
+          {
+            "reason": "本地资料（不公开路径）",
+            "section": "residual_model"
+          }
+        ],
+        "neutral_site": false,
+        "official_injury_report": {
+          "captured_at": "2026-12-19T18:17:55.667005+00:00",
+          "coverage": "partial",
+          "game_id": "espn:401910147",
+          "parser_version": "nba-official-injury-live-v4",
+          "records": [
+            {
+              "captured_at": "2026-12-19T18:17:55.667005+00:00",
+              "game_id": "espn:401910147",
+              "parser_version": "nba-official-injury-live-v4",
+              "player_name": "Caleb Martin",
+              "reason": "Injury/Illness - Right Thumb Splint",
+              "source_published_at": "2026-12-19T18:15:00+00:00",
+              "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+              "status": "available",
+              "team_id": 1610612742
+            },
+            {
+              "captured_at": "2026-12-19T18:17:55.667005+00:00",
+              "game_id": "espn:401910147",
+              "parser_version": "nba-official-injury-live-v4",
+              "player_name": "Dereck Lively II",
+              "reason": "Injury/Illness - Right Foot Surgery",
+              "source_published_at": "2026-12-19T18:15:00+00:00",
+              "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+              "status": "out",
+              "team_id": 1610612742
+            },
+            {
+              "captured_at": "2026-12-19T18:17:55.667005+00:00",
+              "game_id": "espn:401910147",
+              "parser_version": "nba-official-injury-live-v4",
+              "player_name": "Jett Howard",
+              "reason": "Injury/Illness - Right Knee Sprain",
+              "source_published_at": "2026-12-19T18:15:00+00:00",
+              "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+              "status": "out",
+              "team_id": 1610612742
+            },
+            {
+              "captured_at": "2026-12-19T18:17:55.667005+00:00",
+              "game_id": "espn:401910147",
+              "parser_version": "nba-official-injury-live-v4",
+              "player_name": "Kyrie Irving",
+              "reason": "Injury/Illness - Left Knee Injury Management",
+              "source_published_at": "2026-12-19T18:15:00+00:00",
+              "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+              "status": "out",
+              "team_id": 1610612742
+            },
+            {
+              "captured_at": "2026-12-19T18:17:55.667005+00:00",
+              "game_id": "espn:401910147",
+              "parser_version": "nba-official-injury-live-v4",
+              "player_name": "P.J. Washington",
+              "reason": "Injury/Illness - Left Fourth Finger Sprain",
+              "source_published_at": "2026-12-19T18:15:00+00:00",
+              "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+              "status": "out",
+              "team_id": 1610612742
+            },
+            {
+              "captured_at": "2026-12-19T18:17:55.667005+00:00",
+              "game_id": "espn:401910147",
+              "parser_version": "nba-official-injury-live-v4",
+              "player_name": "Sergio de Larrea",
+              "reason": "Injury/Illness - Right Knee Sprain",
+              "source_published_at": "2026-12-19T18:15:00+00:00",
+              "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+              "status": "questionable",
+              "team_id": 1610612742
+            },
+            {
+              "captured_at": "2026-12-19T18:17:55.667005+00:00",
+              "game_id": "espn:401910147",
+              "parser_version": "nba-official-injury-live-v4",
+              "player_name": "Tarik Biberovic",
+              "reason": "Injury/Illness - Right Heel Bursitis",
+              "source_published_at": "2026-12-19T18:15:00+00:00",
+              "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+              "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+              "status": "doubtful",
+              "team_id": 1610612742
+            }
+          ],
+          "report_date": "2026-12-19",
+          "report_id": "61b6c7f60984b573fd696ec16b766db33ffdad895ed44a20d05ebaedeed65a7e",
+          "report_time": "13:15",
+          "source_published_at": "2026-12-19T18:15:00+00:00",
+          "source_sha256": "f6db59eb098dafc5f26f96d30ae9fee84c7680815fc5bc36fd3b09ce3dcc83e0",
+          "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+          "status": "published"
+        },
+        "player_display_names": [
+          {
+            "canonical_name_en": "Santi Aldama",
+            "created_at": "2026-12-19T18:19:06.982342+00:00",
+            "display_name_zh": "桑蒂·阿尔达马",
+            "name_key": "santi aldama",
+            "player_id": "name:santi aldama",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Tarik Biberovic",
+            "created_at": "2026-12-19T18:19:06.982438+00:00",
+            "display_name_zh": "塔里克·比贝罗维奇",
+            "name_key": "tarik biberovic",
+            "player_id": "name:tarik biberovic",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Max Christie",
+            "created_at": "2026-12-19T18:19:06.982474+00:00",
+            "display_name_zh": "马克斯·克里斯蒂",
+            "name_key": "max christie",
+            "player_id": "name:max christie",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Moussa Cisse",
+            "created_at": "2026-12-19T18:19:06.982508+00:00",
+            "display_name_zh": "穆萨·西塞",
+            "name_key": "moussa cisse",
+            "player_id": "name:moussa cisse",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Walter Clayton Jr.",
+            "created_at": "2026-12-19T18:19:06.982553+00:00",
+            "display_name_zh": "沃尔特·克莱顿二世",
+            "name_key": "walter clayton jr",
+            "player_id": "name:walter clayton jr",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Sergio de Larrea",
+            "created_at": "2026-12-19T18:19:06.982587+00:00",
+            "display_name_zh": "塞尔吉奥·德·拉雷亚",
+            "name_key": "sergio de larrea",
+            "player_id": "name:sergio de larrea",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Cooper Flagg",
+            "created_at": "2026-12-19T18:19:06.982613+00:00",
+            "display_name_zh": "库珀·弗拉格",
+            "name_key": "cooper flagg",
+            "player_id": "name:cooper flagg",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Daniel Gafford",
+            "created_at": "2026-12-19T18:19:06.982639+00:00",
+            "display_name_zh": "丹尼尔·加福德",
+            "name_key": "daniel gafford",
+            "player_id": "name:daniel gafford",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Jett Howard",
+            "created_at": "2026-12-19T18:19:06.982663+00:00",
+            "display_name_zh": "杰特·霍华德",
+            "name_key": "jett howard",
+            "player_id": "name:jett howard",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Kyrie Irving",
+            "created_at": "2026-12-19T18:19:06.982688+00:00",
+            "display_name_zh": "凯里·欧文",
+            "name_key": "kyrie irving",
+            "player_id": "name:kyrie irving",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Morez Johnson Jr.",
+            "created_at": "2026-12-19T18:19:06.982728+00:00",
+            "display_name_zh": "莫雷兹·约翰逊二世",
+            "name_key": "morez johnson jr",
+            "player_id": "name:morez johnson jr",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Tobi Lawal",
+            "created_at": "2026-12-19T18:19:06.982761+00:00",
+            "display_name_zh": "托比·拉瓦尔",
+            "name_key": "tobi lawal",
+            "player_id": "name:tobi lawal",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Dereck Lively II",
+            "created_at": "2026-12-19T18:19:06.982786+00:00",
+            "display_name_zh": "德里克·莱夫利二世",
+            "name_key": "dereck lively ii",
+            "player_id": "name:dereck lively ii",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Naji Marshall",
+            "created_at": "2026-12-19T18:19:06.982822+00:00",
+            "display_name_zh": "纳吉·马歇尔",
+            "name_key": "naji marshall",
+            "player_id": "name:naji marshall",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Caleb Martin",
+            "created_at": "2026-12-19T18:19:06.982873+00:00",
+            "display_name_zh": "凯莱布·马丁",
+            "name_key": "caleb martin",
+            "player_id": "name:caleb martin",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Zaccharie Risacher",
+            "created_at": "2026-12-19T18:19:06.982909+00:00",
+            "display_name_zh": "扎卡里·里萨谢",
+            "name_key": "zaccharie risacher",
+            "player_id": "name:zaccharie risacher",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Marcus Sasser",
+            "created_at": "2026-12-19T18:19:06.982957+00:00",
+            "display_name_zh": "马库斯·萨瑟",
+            "name_key": "marcus sasser",
+            "player_id": "name:marcus sasser",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "P.J. Washington",
+            "created_at": "2026-12-19T18:19:06.982985+00:00",
+            "display_name_zh": "P.J.·华盛顿",
+            "name_key": "p j washington",
+            "player_id": "name:p j washington",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Tobe Awaka",
+            "created_at": "2026-12-19T18:19:06.983009+00:00",
+            "display_name_zh": "托比·阿瓦卡",
+            "name_key": "tobe awaka",
+            "player_id": "name:tobe awaka",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Matas Buzelis",
+            "created_at": "2026-12-19T18:19:06.983055+00:00",
+            "display_name_zh": "马塔斯·布泽利斯",
+            "name_key": "matas buzelis",
+            "player_id": "name:matas buzelis",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Nic Claxton",
+            "created_at": "2026-12-19T18:19:06.983087+00:00",
+            "display_name_zh": "尼克·克拉克斯顿",
+            "name_key": "nic claxton",
+            "player_id": "name:nic claxton",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Zach Collins",
+            "created_at": "2026-12-19T18:19:06.983137+00:00",
+            "display_name_zh": "扎克·科林斯",
+            "name_key": "zach collins",
+            "player_id": "name:zach collins",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Noa Essengue",
+            "created_at": "2026-12-19T18:19:06.983174+00:00",
+            "display_name_zh": "诺阿·埃森格",
+            "name_key": "noa essengue",
+            "player_id": "name:noa essengue",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Josh Giddey",
+            "created_at": "2026-12-19T18:19:06.983215+00:00",
+            "display_name_zh": "乔什·吉迪",
+            "name_key": "josh giddey",
+            "player_id": "name:josh giddey",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Jordan Hawkins",
+            "created_at": "2026-12-19T18:19:06.983260+00:00",
+            "display_name_zh": "乔丹·霍金斯",
+            "name_key": "jordan hawkins",
+            "player_id": "name:jordan hawkins",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Buddy Hield",
+            "created_at": "2026-12-19T18:19:06.983286+00:00",
+            "display_name_zh": "巴迪·希尔德",
+            "name_key": "buddy hield",
+            "player_id": "name:buddy hield",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Tre Jones",
+            "created_at": "2026-12-19T18:19:06.983327+00:00",
+            "display_name_zh": "特雷·琼斯",
+            "name_key": "tre jones",
+            "player_id": "name:tre jones",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Leonard Miller",
+            "created_at": "2026-12-19T18:19:06.983375+00:00",
+            "display_name_zh": "伦纳德·米勒",
+            "name_key": "leonard miller",
+            "player_id": "name:leonard miller",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Isaac Okoro",
+            "created_at": "2026-12-19T18:19:06.983401+00:00",
+            "display_name_zh": "艾萨克·奥科罗",
+            "name_key": "isaac okoro",
+            "player_id": "name:isaac okoro",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Drew Peterson",
+            "created_at": "2026-12-19T18:19:06.983425+00:00",
+            "display_name_zh": "德鲁·彼得森",
+            "name_key": "drew peterson",
+            "player_id": "name:drew peterson",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Norman Powell",
+            "created_at": "2026-12-19T18:19:06.983448+00:00",
+            "display_name_zh": "诺曼·鲍威尔",
+            "name_key": "norman powell",
+            "player_id": "name:norman powell",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Orlando Robinson",
+            "created_at": "2026-12-19T18:19:06.983473+00:00",
+            "display_name_zh": "奥兰多·罗宾逊",
+            "name_key": "orlando robinson",
+            "player_id": "name:orlando robinson",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Jaylin Sellers",
+            "created_at": "2026-12-19T18:19:06.983497+00:00",
+            "display_name_zh": "杰林·塞勒斯",
+            "name_key": "jaylin sellers",
+            "player_id": "name:jaylin sellers",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Jalen Smith",
+            "created_at": "2026-12-19T18:19:06.983585+00:00",
+            "display_name_zh": "杰伦·史密斯",
+            "name_key": "jalen smith",
+            "player_id": "name:jalen smith",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Dailyn Swain",
+            "created_at": "2026-12-19T18:19:06.983643+00:00",
+            "display_name_zh": "戴林·斯温",
+            "name_key": "dailyn swain",
+            "player_id": "name:dailyn swain",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Patrick Williams",
+            "created_at": "2026-12-19T18:19:06.983682+00:00",
+            "display_name_zh": "帕特里克·威廉姆斯",
+            "name_key": "patrick williams",
+            "player_id": "name:patrick williams",
+            "translation_source": "llm_transliteration"
+          },
+          {
+            "canonical_name_en": "Caleb Wilson",
+            "created_at": "2026-12-19T18:19:06.983717+00:00",
+            "display_name_zh": "凯莱布·威尔逊",
+            "name_key": "caleb wilson",
+            "player_id": "name:caleb wilson",
+            "translation_source": "llm_transliteration"
+          }
+        ],
+        "prediction": {
+          "available": true,
+          "expected_away_score": 123.94474251475367,
+          "expected_home_margin": 0.7238555717119128,
+          "expected_home_score": 124.66859808646558,
+          "expected_total": 248.61334060121925,
+          "winner_probability": 0.562311034301397,
+          "winner_team_id": 1610612742
+        },
+        "public_market_reference": {
+          "away_moneyline": 190.0,
+          "away_spread": 6.5,
+          "captured_at": "2026-12-19T18:23:21.875666+00:00",
+          "eligible_prediction_input": false,
+          "expected_home_margin": 6.5,
+          "game_identity": {
+            "away_team": "Chicago Bulls",
+            "away_team_id": 1610612741,
+            "game_id": "espn:401910147",
+            "game_type": "regular_season",
+            "home_team": "Dallas Mavericks",
+            "home_team_id": 1610612742,
+            "registered_game": true,
+            "scheduled_tipoff": "2026-12-20T01:00Z"
+          },
+          "home_moneyline": -229.0,
+          "home_spread": -6.5,
+          "observed_at": "2026-12-19T18:23:21.875666+00:00",
+          "published_at": null,
+          "source_tier": 1,
+          "source_title": "Draft Kings current odds",
+          "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910147/competitions/401910147/odds",
+          "sportsbook": "Draft Kings",
+          "status": "available",
+          "time_semantics": "observed current sportsbook quote; publication time unknown",
+          "total": 227.5,
+          "usage": "qualified_market_for_ai_review"
+        },
+        "registered_game": true,
+        "roster_context": {
+          "teams": {
+            "away": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-19T18:17:47.097992+00:00",
+                "players": [
+                  {
+                    "name": "Tobe Awaka",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Matas Buzelis",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Nic Claxton",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Zach Collins",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Noa Essengue",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Josh Giddey",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Jordan Hawkins",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Buddy Hield",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Tre Jones",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Leonard Miller",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Isaac Okoro",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Drew Peterson",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Norman Powell",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Orlando Robinson",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Jaylin Sellers",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Jalen Smith",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Dailyn Swain",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Patrick Williams",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "name": "Caleb Wilson",
+                    "player_id": null,
+                    "team_id": 1610612741
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-19T18:17:47.097992+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-19T18:17:47.097992+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "df30fddf193f53830f8673b6cafe7afefe544332b4f5af4f581b89849a286ad9",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/chi/chicago-bulls"
+                },
+                "status": "available",
+                "team_id": 1610612741
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612741
+            },
+            "home": {
+              "confirmed_starters": null,
+              "current_rotation": null,
+              "current_team_roster": {
+                "observed_at": "2026-12-19T18:17:47.662242+00:00",
+                "players": [
+                  {
+                    "name": "Santi Aldama",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Tarik Biberovic",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Max Christie",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Moussa Cisse",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Walter Clayton Jr.",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Sergio de Larrea",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Cooper Flagg",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Daniel Gafford",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Jett Howard",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Kyrie Irving",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Morez Johnson Jr.",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Tobi Lawal",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Dereck Lively II",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Naji Marshall",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Caleb Martin",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Zaccharie Risacher",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "Marcus Sasser",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "name": "P.J. Washington",
+                    "player_id": null,
+                    "team_id": 1610612742
+                  }
+                ],
+                "source": {
+                  "captured_at": "2026-12-19T18:17:47.662242+00:00",
+                  "http_status": 200,
+                  "observed_at": "2026-12-19T18:17:47.662242+00:00",
+                  "parser_version": "official-team-rendered-roster-v1",
+                  "retry_count": 0,
+                  "sha256": "372d884f0f90dd60a8b051735ad9e0d16c95f4987f863c5cdd81873ce47a4934",
+                  "source_type": "espn_current_team_roster",
+                  "status": "success",
+                  "temporal_basis": "observed_at",
+                  "url": "https://www.espn.com/nba/team/roster/_/name/dal/dallas-mavericks"
+                },
+                "status": "available",
+                "team_id": 1610612742
+              },
+              "official_team_roster": null,
+              "projected_starters": null,
+              "team_id": 1610612742
+            }
+          }
+        },
+        "schedule_revision": 1,
+        "season": 2027,
+        "season_form": {
+          "competition_scope": "regular_season; previous-season windows retain their original labels",
+          "context_hash": "8b0dbae232b43943d501b237f4c57e07b0749440d37e28425f401ac85c69ba43",
+          "cutoff": "2026-12-19T18:17:57.271966+00:00",
+          "game_id": "espn:401910147",
+          "numeric_model_usage": false,
+          "season_start": 2026,
+          "source": "captured_results_before_cutoff",
+          "status": "available",
+          "teams": {
+            "away": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910144",
+                  "espn:401910124",
+                  "espn:401910108",
+                  "espn:401910101",
+                  "espn:401937108",
+                  "espn:401937105",
+                  "espn:401910087",
+                  "espn:401910071",
+                  "espn:401910048",
+                  "espn:401909318"
+                ],
+                "games": 10,
+                "points_against_per_game": 109.9,
+                "points_for_per_game": 111.6,
+                "status": "available",
+                "win_rate": 0.7
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910144",
+                  "espn:401910124",
+                  "espn:401910108",
+                  "espn:401910101",
+                  "espn:401937108",
+                  "espn:401937105",
+                  "espn:401910087",
+                  "espn:401910071",
+                  "espn:401910048",
+                  "espn:401909318",
+                  "espn:401910041",
+                  "espn:401910032",
+                  "espn:401909309",
+                  "espn:401910011",
+                  "espn:401909995"
+                ],
+                "games": 15,
+                "points_against_per_game": 112.6,
+                "points_for_per_game": 115.26666666666667,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910144",
+                  "espn:401910124",
+                  "espn:401910108",
+                  "espn:401910101",
+                  "espn:401937108"
+                ],
+                "games": 5,
+                "points_against_per_game": 107.2,
+                "points_for_per_game": 116.6,
+                "status": "available",
+                "win_rate": 0.8
+              },
+              "current_schedule_coverage": "complete",
+              "current_season_game_ids": [
+                "espn:401909278",
+                "espn:401909299",
+                "espn:401909309",
+                "espn:401909318",
+                "espn:401909837",
+                "espn:401909848",
+                "espn:401909857",
+                "espn:401909870",
+                "espn:401909886",
+                "espn:401909912",
+                "espn:401909926",
+                "espn:401909945",
+                "espn:401909969",
+                "espn:401909984",
+                "espn:401909995",
+                "espn:401910011",
+                "espn:401910032",
+                "espn:401910041",
+                "espn:401910048",
+                "espn:401910071",
+                "espn:401910087",
+                "espn:401910101",
+                "espn:401910108",
+                "espn:401910124",
+                "espn:401910144",
+                "espn:401937105",
+                "espn:401937108"
+              ],
+              "current_season_games": 27,
+              "last_result": {
+                "away_team_name": "Chicago Bulls",
+                "captured_at": "2026-12-19T18:17:42.865329+00:00",
+                "game_id": "espn:401910144",
+                "home_team_name": "San Antonio Spurs",
+                "key_player_results": [
+                  {
+                    "assists": 1,
+                    "blocks": 0,
+                    "full_name": "Norman Powell",
+                    "minutes": 31.0,
+                    "points": 24,
+                    "rebounds": 1,
+                    "steals": 1,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "assists": 4,
+                    "blocks": 0,
+                    "full_name": "Tre Jones",
+                    "minutes": 19.0,
+                    "points": 15,
+                    "rebounds": 3,
+                    "steals": 1,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "assists": 5,
+                    "blocks": 0,
+                    "full_name": "Isaac Okoro",
+                    "minutes": 35.0,
+                    "points": 14,
+                    "rebounds": 1,
+                    "steals": 3,
+                    "team_id": 1610612741
+                  },
+                  {
+                    "assists": 0,
+                    "blocks": 1,
+                    "full_name": "Jalen Smith",
+                    "minutes": 28.0,
+                    "points": 13,
+                    "rebounds": 5,
+                    "steals": 0,
+                    "team_id": 1610612741
+                  }
+                ],
+                "opponent_name": "San Antonio Spurs",
+                "opponent_score": 107,
+                "opponent_team_id": 1610612759,
+                "played_at": "2026-12-19T01:00:00+00:00",
+                "result_id": "e0ab00dbafdd18703cfbaee3a54c66f8ce348c46c50b8dc5c10f462af28873ec",
+                "source_payload_sha256": "bb4a66736aacf236c26cf943cf3ca5964367d2e4205295f247f056889a38f758",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910144",
+                "team_score": 111,
+                "team_side": "away",
+                "won": true
+              },
+              "previous_last10": {
+                "first_game_date": "2026-03-27T20:00:00",
+                "game_ids": [
+                  "0022501070",
+                  "0022501079",
+                  "0022501094",
+                  "0022501109",
+                  "0022501123",
+                  "0022501134",
+                  "0022501148",
+                  "0022501166",
+                  "0022501177",
+                  "0022501193"
+                ],
+                "games": 10,
+                "last_game_date": "2026-04-12T20:30:00",
+                "point_margin_per_game": -10.6,
+                "points_against_per_game": 126.8,
+                "points_for_per_game": 116.2,
+                "rebounds_per_game": 45.0,
+                "status": "available",
+                "three_pct": 0.2982005141388175,
+                "turnovers_per_game": 16.0,
+                "win_rate": 0.2
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [],
+                "last_observed_round": null,
+                "observed_games": 0,
+                "observed_losses": null,
+                "observed_wins": null,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "no_local_games"
+              },
+              "previous_season_games": 82,
+              "recent_games": [
+                {
+                  "away_team_name": "Chicago Bulls",
+                  "captured_at": "2026-12-19T18:17:42.865329+00:00",
+                  "game_id": "espn:401910144",
+                  "home_team_name": "San Antonio Spurs",
+                  "key_player_results": [
+                    {
+                      "assists": 1,
+                      "blocks": 0,
+                      "full_name": "Norman Powell",
+                      "minutes": 31.0,
+                      "points": 24,
+                      "rebounds": 1,
+                      "steals": 1,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 4,
+                      "blocks": 0,
+                      "full_name": "Tre Jones",
+                      "minutes": 19.0,
+                      "points": 15,
+                      "rebounds": 3,
+                      "steals": 1,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 5,
+                      "blocks": 0,
+                      "full_name": "Isaac Okoro",
+                      "minutes": 35.0,
+                      "points": 14,
+                      "rebounds": 1,
+                      "steals": 3,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 0,
+                      "blocks": 1,
+                      "full_name": "Jalen Smith",
+                      "minutes": 28.0,
+                      "points": 13,
+                      "rebounds": 5,
+                      "steals": 0,
+                      "team_id": 1610612741
+                    }
+                  ],
+                  "opponent_name": "San Antonio Spurs",
+                  "opponent_score": 107,
+                  "opponent_team_id": 1610612759,
+                  "played_at": "2026-12-19T01:00:00+00:00",
+                  "result_id": "e0ab00dbafdd18703cfbaee3a54c66f8ce348c46c50b8dc5c10f462af28873ec",
+                  "source_payload_sha256": "bb4a66736aacf236c26cf943cf3ca5964367d2e4205295f247f056889a38f758",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910144",
+                  "team_score": 111,
+                  "team_side": "away",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Utah Jazz",
+                  "captured_at": "2026-12-19T18:17:43.495087+00:00",
+                  "game_id": "espn:401910124",
+                  "home_team_name": "Chicago Bulls",
+                  "key_player_results": [
+                    {
+                      "assists": 4,
+                      "blocks": 2,
+                      "full_name": "Matas Buzelis",
+                      "minutes": 28.0,
+                      "points": 19,
+                      "rebounds": 3,
+                      "steals": 0,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 3,
+                      "blocks": 0,
+                      "full_name": "Buddy Hield",
+                      "minutes": 16.0,
+                      "points": 16,
+                      "rebounds": 5,
+                      "steals": 0,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 1,
+                      "blocks": 0,
+                      "full_name": "Isaac Okoro",
+                      "minutes": 26.0,
+                      "points": 15,
+                      "rebounds": 2,
+                      "steals": 4,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 2,
+                      "blocks": 1,
+                      "full_name": "Norman Powell",
+                      "minutes": 25.0,
+                      "points": 14,
+                      "rebounds": 2,
+                      "steals": 0,
+                      "team_id": 1610612741
+                    }
+                  ],
+                  "opponent_name": "Utah Jazz",
+                  "opponent_score": 96,
+                  "opponent_team_id": 1610612762,
+                  "played_at": "2026-12-17T01:00:00+00:00",
+                  "result_id": "f7d1147bc7fcd5b497b229046a27642057cd6e314d3f2d91e4af89e1b869fe00",
+                  "source_payload_sha256": "d60c698a4365ab7234e82eb058dd0dbb77b72f45cf096434ec73a9478935677a",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910124",
+                  "team_score": 131,
+                  "team_side": "home",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Miami Heat",
+                  "captured_at": "2026-12-19T18:17:43.005761+00:00",
+                  "game_id": "espn:401910108",
+                  "home_team_name": "Chicago Bulls",
+                  "key_player_results": [
+                    {
+                      "assists": 2,
+                      "blocks": 0,
+                      "full_name": "Norman Powell",
+                      "minutes": 34.0,
+                      "points": 34,
+                      "rebounds": 3,
+                      "steals": 0,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 7,
+                      "blocks": 0,
+                      "full_name": "Josh Giddey",
+                      "minutes": 30.0,
+                      "points": 14,
+                      "rebounds": 8,
+                      "steals": 1,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 4,
+                      "blocks": 1,
+                      "full_name": "Tre Jones",
+                      "minutes": 18.0,
+                      "points": 13,
+                      "rebounds": 3,
+                      "steals": 0,
+                      "team_id": 1610612741
+                    },
+                    {
+                      "assists": 2,
+                      "blocks": 0,
+                      "full_name": "Isaac Okoro",
+                      "minutes": 27.0,
+                      "points": 12,
+                      "rebounds": 4,
+                      "steals": 1,
+                      "team_id": 1610612741
+                    }
+                  ],
+                  "opponent_name": "Miami Heat",
+                  "opponent_score": 125,
+                  "opponent_team_id": 1610612748,
+                  "played_at": "2026-12-15T01:00:00+00:00",
+                  "result_id": "8696c70a163fc037640a85f6229c2e0e6395a10c9a104a00ee1d94b52b668bfb",
+                  "source_payload_sha256": "c7db3a34ef61db394eb0133c98c8afeedbb1301354ab914c686dd19ec15aad7e",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910108",
+                  "team_score": 120,
+                  "team_side": "home",
+                  "won": false
+                }
+              ],
+              "regular_season_game_number": 28,
+              "team_id": 1610612741
+            },
+            "home": {
+              "current_count_semantics": "verified completed games before cutoff",
+              "current_last10": {
+                "game_ids": [
+                  "espn:401910131",
+                  "espn:401910122",
+                  "espn:401910109",
+                  "espn:401938765",
+                  "espn:401909451",
+                  "espn:401910079",
+                  "espn:401910065",
+                  "espn:401909332",
+                  "espn:401909316",
+                  "espn:401910033"
+                ],
+                "games": 10,
+                "points_against_per_game": 111.0,
+                "points_for_per_game": 114.8,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_last15": {
+                "game_ids": [
+                  "espn:401910131",
+                  "espn:401910122",
+                  "espn:401910109",
+                  "espn:401938765",
+                  "espn:401909451",
+                  "espn:401910079",
+                  "espn:401910065",
+                  "espn:401909332",
+                  "espn:401909316",
+                  "espn:401910033",
+                  "espn:401910025",
+                  "espn:401910016",
+                  "espn:401909989",
+                  "espn:401909981",
+                  "espn:401909978"
+                ],
+                "games": 15,
+                "points_against_per_game": 113.0,
+                "points_for_per_game": 111.93333333333334,
+                "status": "available",
+                "win_rate": 0.5333333333333333
+              },
+              "current_last5": {
+                "game_ids": [
+                  "espn:401910131",
+                  "espn:401910122",
+                  "espn:401910109",
+                  "espn:401938765",
+                  "espn:401909451"
+                ],
+                "games": 5,
+                "points_against_per_game": 111.4,
+                "points_for_per_game": 120.4,
+                "status": "available",
+                "win_rate": 0.6
+              },
+              "current_schedule_coverage": "complete",
+              "current_season_game_ids": [
+                "espn:401909283",
+                "espn:401909290",
+                "espn:401909316",
+                "espn:401909332",
+                "espn:401909451",
+                "espn:401909840",
+                "espn:401909844",
+                "espn:401909858",
+                "espn:401909871",
+                "espn:401909891",
+                "espn:401909913",
+                "espn:401909933",
+                "espn:401909948",
+                "espn:401909956",
+                "espn:401909978",
+                "espn:401909981",
+                "espn:401909989",
+                "espn:401910016",
+                "espn:401910025",
+                "espn:401910033",
+                "espn:401910065",
+                "espn:401910079",
+                "espn:401910109",
+                "espn:401910122",
+                "espn:401910131",
+                "espn:401938765"
+              ],
+              "current_season_games": 26,
+              "last_result": {
+                "away_team_name": "Dallas Mavericks",
+                "captured_at": "2026-12-18T06:00:12.365621+00:00",
+                "game_id": "espn:401910131",
+                "home_team_name": "Philadelphia 76ers",
+                "key_player_results": [
+                  {
+                    "assists": 5,
+                    "blocks": 0,
+                    "full_name": "Santi Aldama",
+                    "minutes": 39.0,
+                    "points": 23,
+                    "rebounds": 9,
+                    "steals": 0,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "assists": 13,
+                    "blocks": 2,
+                    "full_name": "Cooper Flagg",
+                    "minutes": 39.0,
+                    "points": 19,
+                    "rebounds": 13,
+                    "steals": 1,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "assists": 0,
+                    "blocks": 0,
+                    "full_name": "Daniel Gafford",
+                    "minutes": 27.0,
+                    "points": 18,
+                    "rebounds": 8,
+                    "steals": 0,
+                    "team_id": 1610612742
+                  },
+                  {
+                    "assists": 1,
+                    "blocks": 0,
+                    "full_name": "Naji Marshall",
+                    "minutes": 25.0,
+                    "points": 15,
+                    "rebounds": 4,
+                    "steals": 1,
+                    "team_id": 1610612742
+                  }
+                ],
+                "opponent_name": "Philadelphia 76ers",
+                "opponent_score": 111,
+                "opponent_team_id": 1610612755,
+                "played_at": "2026-12-18T00:00:00+00:00",
+                "result_id": "77c6b550f0ec7730fa6c1d01fd7c39db73891cf33d4996a0871ea5c04acb1ca8",
+                "source_payload_sha256": "dfb729e47dd2b1c9eef31d25b02886caf95afb0ac36b58465e3a288aa19ddaed",
+                "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910131",
+                "team_score": 108,
+                "team_side": "away",
+                "won": false
+              },
+              "previous_last10": {
+                "first_game_date": "2026-03-25T22:00:00",
+                "game_ids": [
+                  "0022501059",
+                  "0022501074",
+                  "0022501095",
+                  "0022500652",
+                  "0022501127",
+                  "0022501140",
+                  "0022501156",
+                  "0022501164",
+                  "0022501180",
+                  "0022501193"
+                ],
+                "games": 10,
+                "last_game_date": "2026-04-12T20:30:00",
+                "point_margin_per_game": -7.5,
+                "points_against_per_game": 124.3,
+                "points_for_per_game": 116.8,
+                "rebounds_per_game": 45.0,
+                "status": "available",
+                "three_pct": 0.33707865168539325,
+                "turnovers_per_game": 11.1,
+                "win_rate": 0.3
+              },
+              "previous_playoffs": {
+                "championship_clinched": null,
+                "finals_wins": null,
+                "game_ids": [],
+                "last_observed_round": null,
+                "observed_games": 0,
+                "observed_losses": null,
+                "observed_wins": null,
+                "season_start": 2025,
+                "semantics": "observed pre-cutoff playoff games; title confirmed only by four recorded Finals wins",
+                "status": "no_local_games"
+              },
+              "previous_season_games": 82,
+              "recent_games": [
+                {
+                  "away_team_name": "Dallas Mavericks",
+                  "captured_at": "2026-12-18T06:00:12.365621+00:00",
+                  "game_id": "espn:401910131",
+                  "home_team_name": "Philadelphia 76ers",
+                  "key_player_results": [
+                    {
+                      "assists": 5,
+                      "blocks": 0,
+                      "full_name": "Santi Aldama",
+                      "minutes": 39.0,
+                      "points": 23,
+                      "rebounds": 9,
+                      "steals": 0,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 13,
+                      "blocks": 2,
+                      "full_name": "Cooper Flagg",
+                      "minutes": 39.0,
+                      "points": 19,
+                      "rebounds": 13,
+                      "steals": 1,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 0,
+                      "blocks": 0,
+                      "full_name": "Daniel Gafford",
+                      "minutes": 27.0,
+                      "points": 18,
+                      "rebounds": 8,
+                      "steals": 0,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 1,
+                      "blocks": 0,
+                      "full_name": "Naji Marshall",
+                      "minutes": 25.0,
+                      "points": 15,
+                      "rebounds": 4,
+                      "steals": 1,
+                      "team_id": 1610612742
+                    }
+                  ],
+                  "opponent_name": "Philadelphia 76ers",
+                  "opponent_score": 111,
+                  "opponent_team_id": 1610612755,
+                  "played_at": "2026-12-18T00:00:00+00:00",
+                  "result_id": "77c6b550f0ec7730fa6c1d01fd7c39db73891cf33d4996a0871ea5c04acb1ca8",
+                  "source_payload_sha256": "dfb729e47dd2b1c9eef31d25b02886caf95afb0ac36b58465e3a288aa19ddaed",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910131",
+                  "team_score": 108,
+                  "team_side": "away",
+                  "won": false
+                },
+                {
+                  "away_team_name": "Dallas Mavericks",
+                  "captured_at": "2026-12-17T15:24:09.953274+00:00",
+                  "game_id": "espn:401910122",
+                  "home_team_name": "Brooklyn Nets",
+                  "key_player_results": [
+                    {
+                      "assists": 13,
+                      "blocks": 1,
+                      "full_name": "Cooper Flagg",
+                      "minutes": 41.0,
+                      "points": 35,
+                      "rebounds": 7,
+                      "steals": 4,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 1,
+                      "blocks": 0,
+                      "full_name": "Naji Marshall",
+                      "minutes": 29.0,
+                      "points": 24,
+                      "rebounds": 0,
+                      "steals": 3,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 1,
+                      "blocks": 0,
+                      "full_name": "Zaccharie Risacher",
+                      "minutes": 26.0,
+                      "points": 13,
+                      "rebounds": 3,
+                      "steals": 1,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 1,
+                      "blocks": 2,
+                      "full_name": "Morez Johnson Jr.",
+                      "minutes": 30.0,
+                      "points": 12,
+                      "rebounds": 9,
+                      "steals": 2,
+                      "team_id": 1610612742
+                    }
+                  ],
+                  "opponent_name": "Brooklyn Nets",
+                  "opponent_score": 118,
+                  "opponent_team_id": 1610612751,
+                  "played_at": "2026-12-17T00:30:00+00:00",
+                  "result_id": "c463732c871b44fe797c9e64ef669e29720c41b54871077673d85ee08cd5ca79",
+                  "source_payload_sha256": "f9e69a88816207202ba6c98f9b6144c248a61c774e49e599e9f4120eef22da3f",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910122",
+                  "team_score": 124,
+                  "team_side": "away",
+                  "won": true
+                },
+                {
+                  "away_team_name": "Milwaukee Bucks",
+                  "captured_at": "2026-12-16T16:08:53.733417+00:00",
+                  "game_id": "espn:401910109",
+                  "home_team_name": "Dallas Mavericks",
+                  "key_player_results": [
+                    {
+                      "assists": 11,
+                      "blocks": 1,
+                      "full_name": "Cooper Flagg",
+                      "minutes": 38.0,
+                      "points": 35,
+                      "rebounds": 7,
+                      "steals": 2,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 0,
+                      "blocks": 1,
+                      "full_name": "Zaccharie Risacher",
+                      "minutes": 28.0,
+                      "points": 18,
+                      "rebounds": 2,
+                      "steals": 0,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 1,
+                      "blocks": 1,
+                      "full_name": "Daniel Gafford",
+                      "minutes": 29.0,
+                      "points": 16,
+                      "rebounds": 11,
+                      "steals": 3,
+                      "team_id": 1610612742
+                    },
+                    {
+                      "assists": 1,
+                      "blocks": 0,
+                      "full_name": "Walter Clayton Jr.",
+                      "minutes": 21.0,
+                      "points": 16,
+                      "rebounds": 2,
+                      "steals": 1,
+                      "team_id": 1610612742
+                    }
+                  ],
+                  "opponent_name": "Milwaukee Bucks",
+                  "opponent_score": 104,
+                  "opponent_team_id": 1610612749,
+                  "played_at": "2026-12-15T01:00:00+00:00",
+                  "result_id": "bc9e935c4f9343875258f76826f3f7fd992b1235ca0be994ce1fe86905639db1",
+                  "source_payload_sha256": "064b90e7aeb0485a3d40d06a10acef840d2634227b9f1dddf7904384ee4345b4",
+                  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910109",
+                  "team_score": 119,
+                  "team_side": "home",
+                  "won": true
+                }
+              ],
+              "regular_season_game_number": 27,
+              "team_id": 1610612742
+            }
+          }
+        },
+        "season_phase": {
+          "away_current_season_games": 27,
+          "display_label": "本赛季已核实比赛（缺失不等于尚未比赛）",
+          "game_type": "regular_season",
+          "global_opening_night_confirmed": false,
+          "home_current_season_games": 26,
+          "phase": "current_season",
+          "primary_evidence": "verified_current_season_results_then_historical_baseline"
+        },
+        "season_start": 2026,
+        "source": {
+          "schedule_captured_at": "2026-12-19T18:14:06.404358+00:00"
+        },
+        "status": "scheduled",
+        "technical": {
+          "cutoff": "2026-12-19T18:17:57.271966+00:00",
+          "fact_context_cutoff": "2026-12-19T18:17:57.271966+00:00",
+          "source_label": "开发期赛前预测快照"
+        },
+        "tipoff": "2026-12-20T01:00:00+00:00",
+        "venue": "American Airlines Center"
+      },
+      "judgment": {
+        "analysis_article": "独行侠这场少了欧文、华盛顿、莱夫利和霍华德，轮换薄得一眼能看穿。上一场在费城，弗拉格打了39分钟拿19分13篮板13助攻，阿尔达马39分钟23分，加福德27分钟18分，马歇尔25分钟15分——四个人扛了几乎全部产出，最后还是108比111输了。这套残阵能咬住比分，但容错率极低。\n\n公牛那边是另一种累。昨天刚在圣安东尼奥111比107赢球，鲍威尔31分钟24分，奥科罗35分钟14分，特雷·琼斯19分钟15分，杰伦·史密斯28分钟13分。赢是赢了，但背靠背第二晚飞到达拉斯，腿上的账迟早要还。\n\n所以这场球的胜负手其实很清楚：弗拉格能不能在公牛的车轮防守里持续制造机会。公牛有奥科罗和威廉姆斯的侧翼长度，内线还有克拉克斯顿护框，理论上比大多数对手更有本钱消耗弗拉格。但奥科罗和威廉姆斯都不是顶级单防者，公牛能派多少人去夹、夹得多坚决，决定了独行侠的进攻是流畅还是停滞。反过来，吉迪的传球和鲍威尔的得分面对独行侠缺了欧文的后场，同样能找到错位。\n\n我倾向独行侠赢，但赢不了太多。主场加多歇一天是实打实的优势，弗拉格近期的产量也摆在那里——他连续打出高使用率、多面输出的比赛，这种输出不是每场都有，但说明他扛得起高使用率。问题在于，一旦弗拉格效率下滑或者陷入犯规麻烦，独行侠的进攻就只剩阿尔达马和马歇尔的零敲碎打，公牛的健康深度足以把比赛拖进最后五分钟。\n\n市场给独行侠让6.5分，我觉得偏深。残阵球队的领先很难守住，公牛哪怕背靠背，靠轮换厚度咬住分差的能力仍在。总分方面，两队防守都比上赛季收紧，公牛疲劳加独行侠缺人，节奏大概率压下来，228.5附近是合理区间，略偏大但空间不大。\n\n真正会改变走向的变量有两个：公牛的三分能不能维持近期水准，以及独行侠的替补——里萨谢、克莱顿、克里斯蒂——能不能在弗拉格休息的时段顶住。前者决定公牛能不能把分差咬在个位数，后者决定独行侠会不会在第三节被一波流带走。",
+        "analysis_article_evidence_ids": [
+          "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+          "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+          "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+          "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+        ],
+        "confidence": "medium",
+        "core_question": "Can Dallas's rest and Cooper Flagg overcome the loss of three starters against a healthier, deeper Chicago team on a road back-to-back?",
+        "final_prediction": {
+          "evidence_ids": [
+            "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+            "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+            "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+            "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+          ],
+          "expected_margin": 3.5,
+          "expected_total": 228.5,
+          "win_probability": 0.6,
+          "winner_side": "home"
+        },
+        "game_script": "Expect a moderately paced game with Dallas relying on Flagg and home energy, while Chicago spreads scoring but struggles with fatigue. Dallas builds a modest first-half lead; Chicago's depth keeps it within reach, but Flagg's late creation secures a home win by a narrow-to-moderate margin with the total staying in the low 220s.",
+        "key_matchup_variables": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "statement": "Cooper Flagg's shot creation vs Chicago's wing length from Okoro/Williams and Claxton rim protection：Flagg is Dallas's primary and often only reliable creator without Irving; slowing him would expose a thin offense. Flagg should still produce at high volume, but Chicago has more defensive bodies to send at him than most opponents, preventing a blowout."
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0"
+            ],
+            "statement": "Josh Giddey and Norman Powell's backcourt creation vs Dallas's shorthanded perimeter defense without Irving：Dallas lacks its best guard and has thin backcourt depth; Giddey's passing and Powell's scoring could exploit mismatches. Chicago's guards should find consistent offense, keeping the game close or swinging it their way if penetration goes unchecked."
+          }
+        ],
+        "model_risk": "如果Cooper Flagg has an inefficient night or lands in foul trouble.，则Dallas's offense loses its engine, flipping the game toward Chicago.；如果Chicago's three-point shooting regresses toward its prior-season level of 0.298.，则Their spacing stalls, making it easier for Dallas to pack the paint and widen the margin.",
+        "player_analysis": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Cooper Flagg",
+            "statement": "独行侠唯一稳定的持球核心，近期连续打出35分级别的三双产量。他的效率和犯规情况直接决定独行侠进攻的上限。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Santi Aldama",
+            "statement": "上一场39分钟拿23分9篮板5助攻，是弗拉格之外最可靠的第二创造点。他能否在公牛侧翼长度下保持效率，关系到独行侠进攻会不会单点化。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Daniel Gafford",
+            "statement": "独行侠内线的重要支点，上一场27分钟18分8篮板。他对克拉克斯顿的护框对位，决定独行侠内线能不能稳定拿分。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Naji Marshall",
+            "statement": "上一场25分钟15分，打篮网时29分钟24分。他是独行侠替补席上最稳定的得分点，弗拉格休息时段的进攻要靠他撑住。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Zaccharie Risacher",
+            "statement": "近期有26到28分钟、13到18分的输出，是独行侠侧翼轮换里重要的得分补充。他的三分手感影响独行侠空间。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Norman Powell",
+            "statement": "公牛的头号得分手，上一场31分钟24分，此前对热火34分。背靠背第二晚他的体能和效率，是公牛进攻能否维持的关键。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Josh Giddey",
+            "statement": "公牛的主要组织者，上赛季场均9.15次助攻、8.30个篮板。面对独行侠缺了欧文的后场，他的传球能找到错位，是公牛咬住分差的核心。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Isaac Okoro",
+            "statement": "上一场35分钟14分5助攻3抢断，是公牛侧翼防守的主要人选。他被派去消耗弗拉格的效果，直接影响独行侠进攻的流畅度。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f",
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Matas Buzelis",
+            "statement": "得分侧翼，具备一定的得分能力。他的身高和机动性给公牛提供额外的对位选择，也能在转换中得分。"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "9edf78dbb59dce1a01a6d0ffe124c1438a4aa14e6572a21a2587bcc2716476a2"
+            ],
+            "player_name": "Nic Claxton",
+            "statement": "公牛预计的首发中锋，护框能力是限制弗拉格突破的重要一环。他与加福德的内线对位决定禁区归属。"
+          }
+        ],
+        "pregame_story": {
+          "classification": "subjective_analysis",
+          "evidence_ids": [
+            "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+            "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+            "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+            "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+          ],
+          "statement": "独行侠缺了四名主力，公牛刚在圣安东尼奥打完客场，这场球的关键不在谁更强，而在谁先撑不住。",
+          "title": "公牛客场寻胜机\n独行侠坐镇主场"
+        },
+        "roster_analysis": [],
+        "subjective_rationale": "独行侠缺了四名主力，公牛刚在圣安东尼奥打完客场，这场球的关键不在谁更强，而在谁先撑不住。",
+        "supporting_evidence": [],
+        "uncertainty": [],
+        "unresolved_uncertainty": [],
+        "watch_themes": [
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+              "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+              "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+            ],
+            "statement": "独行侠缺了欧文和华盛顿，弗拉格是唯一稳定的持球创造点。公牛用奥科罗、威廉姆斯轮流消耗，还是果断夹击逼他出球，直接决定独行侠进攻是流畅还是停滞。",
+            "title": "弗拉格的负荷与公牛的夹击选择"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+              "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+              "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+            ],
+            "statement": "公牛昨天刚在圣安东尼奥打完客场，今天飞到达拉斯。鲍威尔、奥科罗上一场都打了30分钟以上，下半场体能下滑会不会让独行侠的领先扩大，是分差能否拉开的关键。",
+            "title": "背靠背第二晚的公牛腿"
+          },
+          {
+            "classification": "subjective_analysis",
+            "evidence_ids": [
+              "05b66f60d99b4134793948f16a409daacae65601eb329eb07beb15d82d86bec0",
+              "4e1ae82361d9423377e5858770f3eacb18474d97422a66f9c8c250933a3b8594",
+              "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+              "8d95dfa0065afe5c24df7c1904d7d6e44a1d49af9b0474005bdfe0eafede899f"
+            ],
+            "statement": "弗拉格下场休息的几分钟，独行侠靠里萨谢、克莱顿、克里斯蒂撑进攻。这段如果被公牛打出一波，残阵的容错率会瞬间归零。",
+            "title": "独行侠替补时段的得分荒"
+          }
+        ],
+        "winner_lean": "home"
+      },
+      "public_market_reference": {
+        "away_moneyline": 190.0,
+        "away_spread": 6.5,
+        "captured_at": "2026-12-19T18:23:21.875666+00:00",
+        "eligible_prediction_input": false,
+        "expected_home_margin": 6.5,
+        "game_identity": {
+          "away_team": "Chicago Bulls",
+          "away_team_id": 1610612741,
+          "game_id": "espn:401910147",
+          "game_type": "regular_season",
+          "home_team": "Dallas Mavericks",
+          "home_team_id": 1610612742,
+          "registered_game": true,
+          "scheduled_tipoff": "2026-12-20T01:00Z"
+        },
+        "home_moneyline": -229.0,
+        "home_spread": -6.5,
+        "observed_at": "2026-12-19T18:23:21.875666+00:00",
+        "published_at": null,
+        "source_tier": 1,
+        "source_title": "Draft Kings current odds",
+        "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910147/competitions/401910147/odds",
+        "sportsbook": "Draft Kings",
+        "status": "available",
+        "time_semantics": "observed current sportsbook quote; publication time unknown",
+        "total": 227.5,
+        "usage": "qualified_market_for_ai_review"
+      },
+      "published_at": "2026-12-19T18:26:51.995848+00:00",
+      "schedule_revision": 1,
+      "sources": [
+        {
+          "captured_at": "2026-12-19T18:17:53.897267+00:00",
+          "category": "roster_news",
+          "claim_type": "current_roster",
+          "discovered_via": "EXISTING_FROZEN_STRUCTURED_INPUT_NOT_WEB_SEARCH_RESULT",
+          "id": "48c6a4d0a39000a29ed47888d467256add252ceaee85cf94af826ef0324c330a",
+          "publication_precision": "unknown",
+          "published_at": null,
+          "source_id": "3fb281206be3b8b68fc6e37fedb30fbd3a198497dfe59271b96d604eb450eebb",
+          "temporal_confidence": "observed_current_snapshot",
+          "title": "Dallas Mavericks provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/6/roster?season=2027",
+          "verified_by": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/6/roster?season=2027"
+        },
+        {
+          "captured_at": "2026-12-19T18:17:55.005448+00:00",
+          "category": "roster_news",
+          "claim_type": "current_roster",
+          "discovered_via": "EXISTING_FROZEN_STRUCTURED_INPUT_NOT_WEB_SEARCH_RESULT",
+          "id": "de2dfdcdd6968a087b1a360b2e45b51ecd79c916f9197db12444542ecc110056",
+          "publication_precision": "unknown",
+          "published_at": null,
+          "source_id": "398ba1bc0ded3083c20edb3a530c3ff09288ff4c5f86869a11f88ae3cf2c0895",
+          "temporal_confidence": "observed_current_snapshot",
+          "title": "Chicago Bulls provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027",
+          "verified_by": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027"
+        },
+        {
+          "captured_at": "2026-12-19T18:23:21.875666+00:00",
+          "id": "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+          "published_at": null,
+          "sha256": "25f17a1f4a1cfa7c83e632e7f360d3220aa488f4c2b0c09c3dfed254582ef0ef",
+          "source_type": "qualified_market_snapshot",
+          "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910147/competitions/401910147/odds"
+        }
+      ],
+      "stage": "EARLY_PREVIEW",
+      "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+      "payload_sha256": "6c33d8590af0f13a98dc7321a8ca36a24996cb9ea899f48f1427b33ecf7a45a6",
+      "analyst_context": {
+        "objective_evidence": [
+          {
+            "id": "48c6a4d0a39000a29ed47888d467256add252ceaee85cf94af826ef0324c330a",
+            "section": "web_context",
+            "value": {
+              "claim_type": "current_roster",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612742,
+              "temporal_scope": "current_pregame",
+              "quote": "Santi Aldama"
+            }
+          },
+          {
+            "id": "de2dfdcdd6968a087b1a360b2e45b51ecd79c916f9197db12444542ecc110056",
+            "section": "web_context",
+            "value": {
+              "claim_type": "current_roster",
+              "eligible_for_fact": true,
+              "source_role": "professional",
+              "team_id": 1610612741,
+              "temporal_scope": "current_pregame",
+              "quote": "Tobe Awaka"
+            }
+          },
+          {
+            "id": "5a876c2c30e44d5e782decd27a0e4c9654b68c6e280f72b6e22710de2f699312",
+            "section": "web_context",
+            "value": {
+              "claim_type": "market_reference",
+              "eligible_for_fact": true,
+              "quote": ""
+            }
+          }
+        ]
+      }
+    },
+    "public_contract": "courtvision-public-v1"
+  },
+  "postgame": {
+    "status": "unavailable",
+    "postgame": null
+  },
+  "market": {
+    "status": "available",
+    "public_market_reference": {
+      "away_moneyline": 190.0,
+      "away_spread": 6.5,
+      "captured_at": "2026-12-19T18:23:21.875666+00:00",
+      "eligible_prediction_input": false,
+      "expected_home_margin": 6.5,
+      "game_identity": {
+        "away_team": "Chicago Bulls",
+        "away_team_id": 1610612741,
+        "game_id": "espn:401910147",
+        "game_type": "regular_season",
+        "home_team": "Dallas Mavericks",
+        "home_team_id": 1610612742,
+        "registered_game": true,
+        "scheduled_tipoff": "2026-12-20T01:00Z"
+      },
+      "home_moneyline": -229.0,
+      "home_spread": -6.5,
+      "observed_at": "2026-12-19T18:23:21.875666+00:00",
+      "published_at": null,
+      "source_tier": 1,
+      "source_title": "Draft Kings current odds",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910147/competitions/401910147/odds",
+      "sportsbook": "Draft Kings",
+      "status": "available",
+      "time_semantics": "observed current sportsbook quote; publication time unknown",
+      "total": 227.5,
+      "usage": "qualified_market_for_ai_review"
+    }
+  },
+  "publication": {
+    "exported_at": "2026-12-19T18:26:53.136054+00:00",
+    "source_prediction_version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+    "source_prediction_payload_sha256": "6c33d8590af0f13a98dc7321a8ca36a24996cb9ea899f48f1427b33ecf7a45a6",
+    "mode": "saved-read-only-projection"
+  },
+  "public_sha256": "e0021ee3a06d3c0f55b9fc9974a596534b0ec8e615ae740f42e4800cca1e9d8d"
+}
