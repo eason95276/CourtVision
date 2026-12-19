@@ -2,6 +2,118 @@
   "contract_version": "courtvision-public-v1",
   "games": [
     {
+      "game_id": "espn:401910145",
+      "file": "games/espn_401910145.json",
+      "tipoff": "2026-12-19T23:00:00+00:00",
+      "version_id": "6a7e7f01-ec35-4ed9-bca3-fc208706713b",
+      "public_sha256": "76dfa20bb51bad71d80533f76806626cadf41270cb805416db1f5369c18e3ad6",
+      "home_record": {
+        "game": {
+          "away": {
+            "abbreviation": "POR",
+            "accent": "#E03A3E",
+            "espn_team_id": "22",
+            "id": 1610612757,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+            "name": "Portland Trail Blazers",
+            "name_zh": "开拓者"
+          },
+          "game_type": "regular_season",
+          "home": {
+            "abbreviation": "CHA",
+            "accent": "#1D1160",
+            "espn_team_id": "30",
+            "id": 1610612766,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+            "name": "Charlotte Hornets",
+            "name_zh": "黄蜂"
+          },
+          "id": "espn:401910145",
+          "registered_game": true,
+          "schedule_revision": 1,
+          "season": 2027,
+          "status": "scheduled",
+          "tipoff": "2026-12-19T23:00:00+00:00",
+          "venue": "Spectrum Center",
+          "postgame": null,
+          "homepage_visible": true,
+          "public_summary": true
+        },
+        "prediction": {
+          "status": "current",
+          "game_id": "espn:401910145",
+          "version_id": "6a7e7f01-ec35-4ed9-bca3-fc208706713b",
+          "locked_at": null,
+          "schedule_revision": 1,
+          "state_revision": 2,
+          "version": {
+            "analysis_contract_version": "two-stage-forecast-v1",
+            "base_input_hash": "361b35d486caf3bf0a2406ce161043d80f20cba2152d72bdc102baf31ae1cfec",
+            "game_id": "espn:401910145",
+            "game_identity": {
+              "away_team_id": 1610612757,
+              "game_id": "espn:401910145",
+              "home_team_id": 1610612766,
+              "scheduled_tipoff": "2026-12-19T23:00:00+00:00"
+            },
+            "generated_at": "2026-12-19T18:25:25.670519+00:00",
+            "input_cutoff_at": "2026-12-19T18:24:57.933527+00:00",
+            "published_at": "2026-12-19T18:25:30.271862+00:00",
+            "schedule_revision": 1,
+            "stage": "EARLY_PREVIEW",
+            "version_id": "6a7e7f01-ec35-4ed9-bca3-fc208706713b",
+            "payload_sha256": "1643f92f35ab0466632e44b26c8713963e5f47781582d2519644455b3d13fccf",
+            "input_snapshot": {
+              "away": {
+                "abbreviation": "POR",
+                "accent": "#E03A3E",
+                "espn_team_id": "22",
+                "id": 1610612757,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+                "name": "Portland Trail Blazers",
+                "name_zh": "开拓者"
+              },
+              "home": {
+                "abbreviation": "CHA",
+                "accent": "#1D1160",
+                "espn_team_id": "30",
+                "id": 1610612766,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+                "name": "Charlotte Hornets",
+                "name_zh": "黄蜂"
+              },
+              "id": "espn:401910145",
+              "schedule_revision": 1,
+              "tipoff": "2026-12-19T23:00:00+00:00"
+            },
+            "judgment": {
+              "final_prediction": {
+                "evidence_ids": [
+                  "3a4b766f0b6c2ce75447d942865ef095f2572fc2b84d85fe49ebf406e831808c",
+                  "3e2c37924b25cd2d5892cd0699bdec7f3ed8d9e46e4854f2b273b38dc0a83e30",
+                  "e0df8989b976a99f9f13c71f65c9649eb76908744c583a9782c37d7cfc42920e"
+                ],
+                "expected_margin": 4.5,
+                "expected_total": 222.0,
+                "win_probability": 0.64,
+                "winner_side": "home"
+              },
+              "pregame_story": {
+                "classification": "subjective_analysis",
+                "evidence_ids": [
+                  "3a4b766f0b6c2ce75447d942865ef095f2572fc2b84d85fe49ebf406e831808c",
+                  "3e2c37924b25cd2d5892cd0699bdec7f3ed8d9e46e4854f2b273b38dc0a83e30",
+                  "e0df8989b976a99f9f13c71f65c9649eb76908744c583a9782c37d7cfc42920e"
+                ],
+                "statement": "利拉德和夏普都不打，开拓者只剩莫兰特和阿夫迪亚两把钥匙，黄蜂要做的就是把门锁死。",
+                "title": "双核持球难撑四\n黄蜂主场等来缺"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "game_id": "espn:401910129",
       "file": "games/espn_401910129.json",
       "tipoff": "2026-12-17T02:30:00+00:00",
@@ -4197,5 +4309,5 @@
       }
     }
   ],
-  "published_at": "2026-12-17T10:35:16.319540+00:00"
+  "published_at": "2026-12-19T18:25:31.344091+00:00"
 }
