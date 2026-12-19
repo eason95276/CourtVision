@@ -116,6 +116,120 @@
       }
     },
     {
+      "game_id": "espn:401910146",
+      "file": "games/espn_401910146.json",
+      "tipoff": "2026-12-20T00:00:00+00:00",
+      "version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
+      "public_sha256": "c378416a7df9a0fa2a2fe89be99db10037605bc170b56680618b99c6d329e599",
+      "home_record": {
+        "game": {
+          "away": {
+            "abbreviation": "ORL",
+            "accent": "#0077C0",
+            "espn_team_id": "19",
+            "id": 1610612753,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+            "name": "Orlando Magic",
+            "name_zh": "魔术"
+          },
+          "game_type": "regular_season",
+          "home": {
+            "abbreviation": "ATL",
+            "accent": "#E03A3E",
+            "espn_team_id": "1",
+            "id": 1610612737,
+            "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+            "name": "Atlanta Hawks",
+            "name_zh": "老鹰"
+          },
+          "id": "espn:401910146",
+          "registered_game": true,
+          "schedule_revision": 1,
+          "season": 2027,
+          "status": "scheduled",
+          "tipoff": "2026-12-20T00:00:00+00:00",
+          "venue": "State Farm Arena",
+          "postgame": null,
+          "homepage_visible": true,
+          "public_summary": true
+        },
+        "prediction": {
+          "status": "current",
+          "game_id": "espn:401910146",
+          "version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
+          "locked_at": null,
+          "schedule_revision": 1,
+          "state_revision": 2,
+          "version": {
+            "analysis_contract_version": "two-stage-forecast-v1",
+            "base_input_hash": "484db0e7e64e1f70e5243f12fe90291f91b69f5ef087d6a7b09d8b4dabf71e78",
+            "game_id": "espn:401910146",
+            "game_identity": {
+              "away_team_id": 1610612753,
+              "game_id": "espn:401910146",
+              "home_team_id": 1610612737,
+              "scheduled_tipoff": "2026-12-20T00:00:00+00:00"
+            },
+            "generated_at": "2026-12-19T18:28:14.933757+00:00",
+            "input_cutoff_at": "2026-12-19T18:27:55.697428+00:00",
+            "published_at": "2026-12-19T18:28:19.282221+00:00",
+            "schedule_revision": 1,
+            "stage": "EARLY_PREVIEW",
+            "version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
+            "payload_sha256": "41c52e4f7d93d927340846f3c082cdc6225778d009e70c38f3df826c40af7820",
+            "input_snapshot": {
+              "away": {
+                "abbreviation": "ORL",
+                "accent": "#0077C0",
+                "espn_team_id": "19",
+                "id": 1610612753,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+                "name": "Orlando Magic",
+                "name_zh": "魔术"
+              },
+              "home": {
+                "abbreviation": "ATL",
+                "accent": "#E03A3E",
+                "espn_team_id": "1",
+                "id": 1610612737,
+                "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+                "name": "Atlanta Hawks",
+                "name_zh": "老鹰"
+              },
+              "id": "espn:401910146",
+              "schedule_revision": 1,
+              "tipoff": "2026-12-20T00:00:00+00:00"
+            },
+            "judgment": {
+              "final_prediction": {
+                "evidence_ids": [
+                  "44e0d606100a8f4648639a91c307e043e9371e4f959f3fa4845c8d175b89edd7",
+                  "71aa3774e8c5f05b25488304d1c5ef3b57f1dc0ee775a5bc7aa3f4e24c8b7ebe",
+                  "cc95c842cd438b63c338a02fba4ca3d9cab046e3d97df95bdc9f246c51e33aa7",
+                  "d7618c38899ed6293d14fe727dfde23e9dadb15e0e188964a61bfb9d075b18db"
+                ],
+                "expected_margin": 3.0,
+                "expected_total": 217.5,
+                "win_probability": 0.57,
+                "winner_side": "home"
+              },
+              "pregame_story": {
+                "classification": "subjective_analysis",
+                "evidence_ids": [
+                  "44e0d606100a8f4648639a91c307e043e9371e4f959f3fa4845c8d175b89edd7",
+                  "71aa3774e8c5f05b25488304d1c5ef3b57f1dc0ee775a5bc7aa3f4e24c8b7ebe",
+                  "cc95c842cd438b63c338a02fba4ca3d9cab046e3d97df95bdc9f246c51e33aa7",
+                  "d7618c38899ed6293d14fe727dfde23e9dadb15e0e188964a61bfb9d075b18db"
+                ],
+                "statement": "两队都缺了最会持球的人，魔术还背着客场背靠背，老鹰的主场优势可能只够赢一个回合。",
+                "title": "残阵相逢谁先喘\n主场老鹰略占先"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
       "game_id": "espn:401910145",
       "file": "games/espn_401910145.json",
       "tipoff": "2026-12-19T23:00:00+00:00",
@@ -4423,5 +4537,5 @@
       }
     }
   ],
-  "published_at": "2026-12-19T18:26:53.136054+00:00"
+  "published_at": "2026-12-19T18:28:21.232366+00:00"
 }
