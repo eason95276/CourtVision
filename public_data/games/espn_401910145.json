@@ -8,7 +8,8 @@
       "id": 1610612757,
       "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "name": "Portland Trail Blazers",
-      "name_zh": "开拓者"
+      "name_zh": "开拓者",
+      "score": 119
     },
     "background": {
       "availability": {
@@ -165,7 +166,8 @@
       "id": 1610612766,
       "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "name": "Charlotte Hornets",
-      "name_zh": "黄蜂"
+      "name_zh": "黄蜂",
+      "score": 108
     },
     "id": "espn:401910145",
     "matchup_history": {
@@ -1963,7 +1965,7 @@
     },
     "season_start": 2026,
     "source": {},
-    "status": "scheduled",
+    "status": "final",
     "technical": {
       "cutoff": "2026-12-19T18:17:57.272158+00:00",
       "fact_context_cutoff": "2026-12-19T18:17:57.272158+00:00",
@@ -1971,16 +1973,24 @@
     },
     "tipoff": "2026-12-19T23:00:00+00:00",
     "venue": "Spectrum Center",
-    "postgame": null,
+    "postgame": {
+      "status": "available",
+      "version_id": "3f4999c9-a0c6-42ea-9f71-07621a0784e3",
+      "base_prediction_version_id": "403e9dd6-9913-431c-8325-7bbf48c731ae",
+      "score_text": "开拓者 119 — 108 黄蜂",
+      "summary": "开拓者赢在进攻篮板和三分效率，但赛前设想的“下半场拉开”并未发生，加时才是分差真正形成的地方。",
+      "prediction_summary": "赛前看好开拓者 · 胜率57% · 预计赢2.5分；赛果开拓者赢11分",
+      "market_summary": "让分方向 黄蜂 4.5 · 未命中；总分 大分 · 命中"
+    },
     "homepage_visible": true
   },
   "prediction": {
-    "status": "current",
+    "status": "locked",
     "game_id": "espn:401910145",
     "version_id": "403e9dd6-9913-431c-8325-7bbf48c731ae",
-    "locked_at": null,
+    "locked_at": "2026-12-19T23:00:00.008478+00:00",
     "schedule_revision": 1,
-    "state_revision": 3,
+    "state_revision": 5,
     "version": {
       "analysis_contract_version": "two-stage-forecast-v1",
       "base_input_hash": "7193ef34c91d54949026136f235aa16ff0c7ad5c69658eac8653fdacac2a173d",
@@ -4658,8 +4668,120 @@
     "public_contract": "courtvision-public-v1"
   },
   "postgame": {
-    "status": "unavailable",
-    "postgame": null
+    "status": "available",
+    "postgame": {
+      "game_id": "espn:401910145",
+      "version_id": "3f4999c9-a0c6-42ea-9f71-07621a0784e3",
+      "base_prediction_version_id": "403e9dd6-9913-431c-8325-7bbf48c731ae",
+      "title": "常规时间难分胜\n加时篮板定乾坤",
+      "short_review": "开拓者赢在进攻篮板和三分效率，但赛前设想的“下半场拉开”并未发生，加时才是分差真正形成的地方。",
+      "settlement_summary": "胜负看对，让分看错，大小分看对。开拓者赢在进攻篮板和三分效率，但赛前设想的“下半场拉开”并未发生，加时才是分差真正形成的地方。",
+      "article": "开拓者119比108击败黄蜂，胜负方向看对，但过程与赛前设想并不一致。赛前预计开拓者凭霍勒迪回归补强后场、借黄蜂背靠背的疲劳在下半场取得并保持领先；实际常规时间106平，黄蜂靠科比·怀特30分、纳兹·里德28分把比赛拖进加时，后场并未如预想般被压住。\n\n真正拉开差距的是篮板与三分。开拓者抢下20个前场篮板，黄蜂只有8个；三分41投18中，黄蜂38投13中。莫兰特31分7助攻、卡马拉23分，撑起了客队得分；阿夫迪亚17投5中效率不高，但12篮板9助攻仍参与串联。黄蜂失误更少、盖帽更多，却因二次进攻机会和三分效率的差距被抵消。\n\n加时黄蜂只得2分，开拓者拿到13分，分差在这里才真正形成。赛前“下半场拉开”的判断落空，背靠背疲劳是否在加时被放大，单场样本不足以证明。公开早盘参考黄蜂受让4.5分，开拓者让4.5分方向未命中；大分方向命中，但赛前以防守强度和疲劳为由看小，与两队实际三分效率并不吻合。",
+      "score": {
+        "home": {
+          "name": "黄蜂",
+          "score": 108
+        },
+        "away": {
+          "name": "开拓者",
+          "score": 119
+        },
+        "text": "开拓者 119 — 108 黄蜂"
+      },
+      "prediction": {
+        "winner_name": "开拓者",
+        "winner_probability": 0.57,
+        "expected_winner_margin": 2.5,
+        "expected_total": 216.0,
+        "actual_winner_name": "开拓者",
+        "actual_winner_margin": 11,
+        "actual_total": 227
+      },
+      "market_reference": {
+        "status": "available",
+        "home_spread": 4.5,
+        "away_spread": -4.5,
+        "total": 213.5,
+        "home_team_name": "黄蜂",
+        "away_team_name": "开拓者",
+        "source_title": "Draft Kings current odds",
+        "sportsbook": "Draft Kings",
+        "captured_at": "2026-12-19T22:40:14.672016+00:00",
+        "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910145/competitions/401910145/odds",
+        "spread_review": {
+          "lean_side": "home",
+          "lean_line": 4.5,
+          "settlement": "loss"
+        },
+        "total_review": {
+          "lean": "over",
+          "settlement": "win",
+          "market_total": 213.5
+        }
+      },
+      "sources": [
+        {
+          "label": "比赛结果与球员数据",
+          "title": "ESPN 比赛数据",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910145",
+          "captured_at": "2026-12-20T01:45:36.800325+00:00"
+        },
+        {
+          "label": "公开早盘参考",
+          "title": "Draft Kings current odds",
+          "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910145/competitions/401910145/odds",
+          "captured_at": "2026-12-19T22:40:14.672016+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "Charlotte Hornets provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/30/roster?season=2027",
+          "captured_at": "2026-12-19T18:17:53.639952+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "Portland Trail Blazers provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/22/roster?season=2027",
+          "captured_at": "2026-12-19T18:17:53.870950+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "赛前来源",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/30/roster",
+          "captured_at": "2026-12-19T22:40:22.546137+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "赛前来源",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/22/roster",
+          "captured_at": "2026-12-19T22:40:22.244986+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "赛前来源",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_30PM.pdf",
+          "captured_at": "2026-12-19T22:40:23.339712+00:00"
+        },
+        {
+          "source_id": "coach-32c2014949428b0b13",
+          "url": "https://bbs.hupu.com/644790110.html",
+          "title": "[流言板]诺里采访全文：小伙子们拼得非常凶，很多球员都做出了贡献-NBA新闻-虎扑社区",
+          "published_at": "2026-12-20T05:09:20+00:00",
+          "captured_at": "2026-12-20T12:01:01.116805+00:00",
+          "classification": "source_attributed_coach_statement"
+        },
+        {
+          "source_id": "hupu-d280b2de577504f07c",
+          "url": "https://bbs.hupu.com/644784601.html",
+          "title": "[赛后]开拓者119-108黄蜂，莫兰特31分3板7助，里德28分8板3助-NBA专区-虎扑社区",
+          "published_at": "2026-12-20T01:38:21+00:00",
+          "captured_at": "2026-12-20T12:01:01.116805+00:00",
+          "classification": "community_discussion",
+          "not_a_fact_source": true
+        }
+      ],
+      "generated_at": "2026-12-20T12:01:08.201036+00:00"
+    }
   },
   "market": {
     "status": "available",
@@ -4694,10 +4816,10 @@
     }
   },
   "publication": {
-    "exported_at": "2026-12-19T22:42:22.968500+00:00",
+    "exported_at": "2026-12-20T12:01:09.856660+00:00",
     "source_prediction_version_id": "403e9dd6-9913-431c-8325-7bbf48c731ae",
     "source_prediction_payload_sha256": "9007c21c0e6a09023d38437732dad5944bd53942fb5510cbe3c72c3f5fc994a0",
     "mode": "saved-read-only-projection"
   },
-  "public_sha256": "f9c366f700a92f490a82e5034c3aac1662ec833fe47f5d8f1981d42611429194"
+  "public_sha256": "071cb859eee6d34b33aab86e566eee624756ff752884be852f93299dd2586cc3"
 }

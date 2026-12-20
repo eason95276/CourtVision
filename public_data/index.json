@@ -234,7 +234,7 @@
       "file": "games/espn_401910145.json",
       "tipoff": "2026-12-19T23:00:00+00:00",
       "version_id": "403e9dd6-9913-431c-8325-7bbf48c731ae",
-      "public_sha256": "f9c366f700a92f490a82e5034c3aac1662ec833fe47f5d8f1981d42611429194",
+      "public_sha256": "071cb859eee6d34b33aab86e566eee624756ff752884be852f93299dd2586cc3",
       "home_record": {
         "game": {
           "away": {
@@ -244,7 +244,8 @@
             "id": 1610612757,
             "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
             "name": "Portland Trail Blazers",
-            "name_zh": "开拓者"
+            "name_zh": "开拓者",
+            "score": 119
           },
           "game_type": "regular_season",
           "home": {
@@ -254,26 +255,35 @@
             "id": 1610612766,
             "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
             "name": "Charlotte Hornets",
-            "name_zh": "黄蜂"
+            "name_zh": "黄蜂",
+            "score": 108
           },
           "id": "espn:401910145",
           "registered_game": true,
           "schedule_revision": 1,
           "season": 2027,
-          "status": "scheduled",
+          "status": "final",
           "tipoff": "2026-12-19T23:00:00+00:00",
           "venue": "Spectrum Center",
-          "postgame": null,
+          "postgame": {
+            "status": "available",
+            "version_id": "3f4999c9-a0c6-42ea-9f71-07621a0784e3",
+            "base_prediction_version_id": "403e9dd6-9913-431c-8325-7bbf48c731ae",
+            "score_text": "开拓者 119 — 108 黄蜂",
+            "summary": "开拓者赢在进攻篮板和三分效率，但赛前设想的“下半场拉开”并未发生，加时才是分差真正形成的地方。",
+            "prediction_summary": "赛前看好开拓者 · 胜率57% · 预计赢2.5分；赛果开拓者赢11分",
+            "market_summary": "让分方向 黄蜂 4.5 · 未命中；总分 大分 · 命中"
+          },
           "homepage_visible": true,
           "public_summary": true
         },
         "prediction": {
-          "status": "current",
+          "status": "locked",
           "game_id": "espn:401910145",
           "version_id": "403e9dd6-9913-431c-8325-7bbf48c731ae",
-          "locked_at": null,
+          "locked_at": "2026-12-19T23:00:00.008478+00:00",
           "schedule_revision": 1,
-          "state_revision": 3,
+          "state_revision": 5,
           "version": {
             "analysis_contract_version": "two-stage-forecast-v1",
             "base_input_hash": "7193ef34c91d54949026136f235aa16ff0c7ad5c69658eac8653fdacac2a173d",
@@ -4545,5 +4555,5 @@
       }
     }
   ],
-  "published_at": "2026-12-19T22:42:22.968500+00:00"
+  "published_at": "2026-12-20T12:01:09.856660+00:00"
 }
