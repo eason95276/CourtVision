@@ -6,7 +6,7 @@
       "file": "games/espn_401910147.json",
       "tipoff": "2026-12-20T01:00:00+00:00",
       "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
-      "public_sha256": "e0021ee3a06d3c0f55b9fc9974a596534b0ec8e615ae740f42e4800cca1e9d8d",
+      "public_sha256": "7c427d5b8c0708b14a83bafbd01a344b0efcca55276d4cf1e584735a4b7e73c3",
       "home_record": {
         "game": {
           "away": {
@@ -16,7 +16,8 @@
             "id": 1610612741,
             "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
             "name": "Chicago Bulls",
-            "name_zh": "公牛"
+            "name_zh": "公牛",
+            "score": 107
           },
           "game_type": "regular_season",
           "home": {
@@ -26,26 +27,35 @@
             "id": 1610612742,
             "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
             "name": "Dallas Mavericks",
-            "name_zh": "独行侠"
+            "name_zh": "独行侠",
+            "score": 128
           },
           "id": "espn:401910147",
           "registered_game": true,
           "schedule_revision": 1,
           "season": 2027,
-          "status": "scheduled",
+          "status": "final",
           "tipoff": "2026-12-20T01:00:00+00:00",
           "venue": "American Airlines Center",
-          "postgame": null,
+          "postgame": {
+            "status": "available",
+            "version_id": "878a0947-879b-4a97-8ba8-e5a18c3f4dd3",
+            "base_prediction_version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+            "score_text": "公牛 107 — 128 独行侠",
+            "summary": "独行侠赢球方向看对，但赛前设想的胶着没有出现：弗拉格高效爆发，公牛后场失准，让分判断落空。",
+            "prediction_summary": "赛前看好独行侠 · 胜率60% · 预计赢3.5分；赛果独行侠赢21分",
+            "market_summary": "让分方向 公牛 +6.5 · 未命中；总分 大分 · 命中"
+          },
           "homepage_visible": true,
           "public_summary": true
         },
         "prediction": {
-          "status": "current",
+          "status": "locked",
           "game_id": "espn:401910147",
           "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
-          "locked_at": null,
+          "locked_at": "2026-12-20T01:00:00.483481+00:00",
           "schedule_revision": 1,
-          "state_revision": 2,
+          "state_revision": 4,
           "version": {
             "analysis_contract_version": "two-stage-forecast-v1",
             "base_input_hash": "38d7c3efe5d845f2b505906a4935d0a9bbf137f89e3c91727066332341737092",
@@ -4555,5 +4565,5 @@
       }
     }
   ],
-  "published_at": "2026-12-20T12:01:09.856660+00:00"
+  "published_at": "2026-12-20T12:01:34.733670+00:00"
 }

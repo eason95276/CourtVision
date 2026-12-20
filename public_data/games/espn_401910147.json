@@ -8,7 +8,8 @@
       "id": 1610612741,
       "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "name": "Chicago Bulls",
-      "name_zh": "公牛"
+      "name_zh": "公牛",
+      "score": 107
     },
     "background": {
       "availability": {
@@ -165,7 +166,8 @@
       "id": 1610612742,
       "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "name": "Dallas Mavericks",
-      "name_zh": "独行侠"
+      "name_zh": "独行侠",
+      "score": 128
     },
     "id": "espn:401910147",
     "matchup_history": {
@@ -1778,7 +1780,7 @@
     },
     "season_start": 2026,
     "source": {},
-    "status": "scheduled",
+    "status": "final",
     "technical": {
       "cutoff": "2026-12-19T18:17:57.271966+00:00",
       "fact_context_cutoff": "2026-12-19T18:17:57.271966+00:00",
@@ -1786,16 +1788,24 @@
     },
     "tipoff": "2026-12-20T01:00:00+00:00",
     "venue": "American Airlines Center",
-    "postgame": null,
+    "postgame": {
+      "status": "available",
+      "version_id": "878a0947-879b-4a97-8ba8-e5a18c3f4dd3",
+      "base_prediction_version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+      "score_text": "公牛 107 — 128 独行侠",
+      "summary": "独行侠赢球方向看对，但赛前设想的胶着没有出现：弗拉格高效爆发，公牛后场失准，让分判断落空。",
+      "prediction_summary": "赛前看好独行侠 · 胜率60% · 预计赢3.5分；赛果独行侠赢21分",
+      "market_summary": "让分方向 公牛 +6.5 · 未命中；总分 大分 · 命中"
+    },
     "homepage_visible": true
   },
   "prediction": {
-    "status": "current",
+    "status": "locked",
     "game_id": "espn:401910147",
     "version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
-    "locked_at": null,
+    "locked_at": "2026-12-20T01:00:00.483481+00:00",
     "schedule_revision": 1,
-    "state_revision": 2,
+    "state_revision": 4,
     "version": {
       "analysis_contract_version": "two-stage-forecast-v1",
       "base_input_hash": "38d7c3efe5d845f2b505906a4935d0a9bbf137f89e3c91727066332341737092",
@@ -4102,8 +4112,93 @@
     "public_contract": "courtvision-public-v1"
   },
   "postgame": {
-    "status": "unavailable",
-    "postgame": null
+    "status": "available",
+    "postgame": {
+      "game_id": "espn:401910147",
+      "version_id": "878a0947-879b-4a97-8ba8-e5a18c3f4dd3",
+      "base_prediction_version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
+      "title": "弗拉格独揽四十\n公牛后场哑火难",
+      "short_review": "独行侠赢球方向看对，但赛前设想的胶着没有出现：弗拉格高效爆发，公牛后场失准，让分判断落空。",
+      "settlement_summary": "胜负看对，让分看错，大小分看对。",
+      "article": "独行侠128比107击败公牛，净胜21分。赛前看好主队赢球，方向命中；但预判分差有限、公牛深度能把比赛拖住，这个理由没有兑现。公开早盘参考是独行侠让6.5分，选择公牛受让6.5分，结果未命中。\n\n最直接的差别在库珀·弗拉格。他24投18中拿下48分，另有8次助攻和7个篮板，33分钟里把主队进攻撑得很满。赛前担心公牛用侧翼长度消耗他、逼他出球，但这场他既自己高效终结，也送出全队最高的助攻。独行侠禁区得分78比42领先，进攻篮板率35.9%对21.7%，有效命中率58.2%对51.2%，这些数据共同解释了分差为何被拉开。\n\n公牛的问题在后场。乔什·吉迪11投1中只得2分，诺曼·鲍威尔13投5中得16分，首发后场没能提供赛前预期的持续火力。特雷·琼斯替补9投7中拿23分，马塔斯·布泽利斯19分，但公牛全队有效命中率只有51.2%，三分命中率与独行侠接近，禁区得分却明显落后。赛前说公牛深度能咬住，实际是替补得分62比37占优，仍不足以抵消主队的效率优势。\n\n赛前还担心弗拉格休息时独行侠进攻停滞，这场扎卡里·里萨谢15分、莫雷兹·约翰逊二世14分、沃尔特·克莱顿二世14分，轮换得分没有断档。公牛背靠背的体能影响无法从数据单独证明，但快攻得分5比16落后，至少与赛前“疲劳拖慢客队”的担忧方向一致。\n\n大小分方面，赛前选大分，方向命中。但赛前理由偏向“双方防守改善、总分留在低220s”，实际总分235，主队高效进攻和禁区优势更接近真实成因。让分未命中则提醒：独行侠缺主力、公牛有深度，并不自动等于比赛胶着；弗拉格的高效爆发和公牛后场失准，才是这场球真正的分水岭。",
+      "score": {
+        "home": {
+          "name": "独行侠",
+          "score": 128
+        },
+        "away": {
+          "name": "公牛",
+          "score": 107
+        },
+        "text": "公牛 107 — 128 独行侠"
+      },
+      "prediction": {
+        "winner_name": "独行侠",
+        "winner_probability": 0.6,
+        "expected_winner_margin": 3.5,
+        "expected_total": 228.5,
+        "actual_winner_name": "独行侠",
+        "actual_winner_margin": 21,
+        "actual_total": 235
+      },
+      "market_reference": {
+        "status": "available",
+        "home_spread": -6.5,
+        "away_spread": 6.5,
+        "total": 227.5,
+        "home_team_name": "独行侠",
+        "away_team_name": "公牛",
+        "source_title": "Draft Kings current odds",
+        "sportsbook": "Draft Kings",
+        "captured_at": "2026-12-19T18:23:21.875666+00:00",
+        "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910147/competitions/401910147/odds",
+        "spread_review": {
+          "lean_side": "away",
+          "lean_line": 6.5,
+          "settlement": "loss"
+        },
+        "total_review": {
+          "lean": "over",
+          "settlement": "win",
+          "market_total": 227.5
+        }
+      },
+      "sources": [
+        {
+          "label": "比赛结果与球员数据",
+          "title": "ESPN 比赛数据",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910147",
+          "captured_at": "2026-12-20T03:35:19.116646+00:00"
+        },
+        {
+          "label": "公开早盘参考",
+          "title": "Draft Kings current odds",
+          "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910147/competitions/401910147/odds",
+          "captured_at": "2026-12-19T18:23:21.875666+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "Dallas Mavericks provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/6/roster?season=2027",
+          "captured_at": "2026-12-19T18:17:53.897267+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "Chicago Bulls provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027",
+          "captured_at": "2026-12-19T18:17:55.005448+00:00"
+        },
+        {
+          "source_id": "coach-7ff13dc8b5d524b287",
+          "url": "https://bbs.hupu.com/644791629.html",
+          "title": "[流言板]梅采访全文：弗拉格主动要求下场说明他的性格，只在乎赢球-NBA新闻-虎扑社区",
+          "published_at": "2026-12-20T06:23:26+00:00",
+          "captured_at": "2026-12-20T12:01:01.509749+00:00",
+          "classification": "source_attributed_coach_statement"
+        }
+      ],
+      "generated_at": "2026-12-20T12:01:31.338779+00:00"
+    }
   },
   "market": {
     "status": "available",
@@ -4138,10 +4233,10 @@
     }
   },
   "publication": {
-    "exported_at": "2026-12-19T18:26:53.136054+00:00",
+    "exported_at": "2026-12-20T12:01:34.733670+00:00",
     "source_prediction_version_id": "ea267b37-061c-46fe-b8d5-d6ca40878c2a",
     "source_prediction_payload_sha256": "6c33d8590af0f13a98dc7321a8ca36a24996cb9ea899f48f1427b33ecf7a45a6",
     "mode": "saved-read-only-projection"
   },
-  "public_sha256": "e0021ee3a06d3c0f55b9fc9974a596534b0ec8e615ae740f42e4800cca1e9d8d"
+  "public_sha256": "7c427d5b8c0708b14a83bafbd01a344b0efcca55276d4cf1e584735a4b7e73c3"
 }
