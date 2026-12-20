@@ -8,7 +8,8 @@
       "id": 1610612753,
       "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
       "name": "Orlando Magic",
-      "name_zh": "魔术"
+      "name_zh": "魔术",
+      "score": 91
     },
     "background": {
       "availability": {
@@ -243,7 +244,8 @@
       "id": 1610612737,
       "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "name": "Atlanta Hawks",
-      "name_zh": "老鹰"
+      "name_zh": "老鹰",
+      "score": 99
     },
     "id": "espn:401910146",
     "matchup_history": {
@@ -1929,7 +1931,7 @@
     },
     "season_start": 2026,
     "source": {},
-    "status": "scheduled",
+    "status": "final",
     "technical": {
       "cutoff": "2026-12-19T18:17:57.246372+00:00",
       "fact_context_cutoff": "2026-12-19T18:17:57.246372+00:00",
@@ -1937,16 +1939,24 @@
     },
     "tipoff": "2026-12-20T00:00:00+00:00",
     "venue": "State Farm Arena",
-    "postgame": null,
+    "postgame": {
+      "status": "available",
+      "version_id": "910cef4d-1360-4050-9757-517781fb735f",
+      "base_prediction_version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
+      "score_text": "魔术 91 — 99 老鹰",
+      "summary": "老鹰赢在失误更少、助攻更多和替补得分，魔术的篮板优势没能变成分数；赛前看大分的理由被低效投篮推翻。",
+      "prediction_summary": "赛前看好老鹰 · 胜率57% · 预计赢3分；赛果老鹰赢8分",
+      "market_summary": "让分方向 魔术 +4.5 · 未命中；总分 大分 · 未命中"
+    },
     "homepage_visible": true
   },
   "prediction": {
-    "status": "current",
+    "status": "locked",
     "game_id": "espn:401910146",
     "version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
-    "locked_at": null,
+    "locked_at": "2026-12-20T00:00:01.479963+00:00",
     "schedule_revision": 1,
-    "state_revision": 2,
+    "state_revision": 4,
     "version": {
       "analysis_contract_version": "two-stage-forecast-v1",
       "base_input_hash": "484db0e7e64e1f70e5243f12fe90291f91b69f5ef087d6a7b09d8b4dabf71e78",
@@ -4397,8 +4407,93 @@
     "public_contract": "courtvision-public-v1"
   },
   "postgame": {
-    "status": "unavailable",
-    "postgame": null
+    "status": "available",
+    "postgame": {
+      "game_id": "espn:401910146",
+      "version_id": "910cef4d-1360-4050-9757-517781fb735f",
+      "base_prediction_version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
+      "title": "篮板虽多难换分\n助攻更少却赢球",
+      "short_review": "老鹰赢在失误更少、助攻更多和替补得分，魔术的篮板优势没能变成分数；赛前看大分的理由被低效投篮推翻。",
+      "settlement_summary": "胜负看对，让分看错，大小分看错。老鹰赢在失误更少、助攻更多和替补得分，魔术的篮板优势没能变成分数；赛前看大分的理由被低效投篮推翻。",
+      "article": "老鹰99比91赢下魔术，赛前看好的主胜方向命中，但过程与“小分差、靠主场和体能收尾”的设想并不完全一致。公开早盘参考老鹰让4.5分，选择魔术受让4.5分未命中；大小分选大，同样落空。\n\n最值得回看的是篮板与得分的反差。魔术全场55个篮板、19个前场篮板，老鹰只有42个和12个，可魔术仍只得到91分。篮板优势没有兑现成足够的二次得分，但缺少二次进攻得分和逐回合数据，无法判断是终结差还是防守策略所致。\n\n老鹰的差别在球权与分享。全队33次助攻对魔术23次，失误7次对15次，替补得分40比20。尼基尔·亚历山大-沃克21投7中拿到24分，效率不算好，却送出6次助攻；科里·基斯珀特替补贡献15分5助攻，金斯顿·弗莱明斯12分6助攻。老鹰用更多传球和更少的失误弥补了篮板劣势。\n\n魔术并非没有回应。德斯蒙德·贝恩22分，杰伦·萨格斯21分9篮板，第四节独得12分，把比赛拖到最后阶段。但尼古拉·武切维奇6投1中仅得3分，小温德尔·卡特10投3中得7分，内线得分点没有撑起进攻。\n\n赛前判断魔术半场防守和篮板能把分差压在一两个回合，篮板部分成立，分差却没有。赛前看大分的理由建立在双方持球人缺阵后仍能维持效率，实际两队三分命中率分别只有30.2%和27.3%，有效命中率都低于50%，总分190。低总分说明投篮效率低，不能据此断定节奏慢。",
+      "score": {
+        "home": {
+          "name": "老鹰",
+          "score": 99
+        },
+        "away": {
+          "name": "魔术",
+          "score": 91
+        },
+        "text": "魔术 91 — 99 老鹰"
+      },
+      "prediction": {
+        "winner_name": "老鹰",
+        "winner_probability": 0.57,
+        "expected_winner_margin": 3.0,
+        "expected_total": 217.5,
+        "actual_winner_name": "老鹰",
+        "actual_winner_margin": 8,
+        "actual_total": 190
+      },
+      "market_reference": {
+        "status": "available",
+        "home_spread": -4.5,
+        "away_spread": 4.5,
+        "total": 215.5,
+        "home_team_name": "老鹰",
+        "away_team_name": "魔术",
+        "source_title": "Draft Kings current odds",
+        "sportsbook": "Draft Kings",
+        "captured_at": "2026-12-19T18:25:06.119188+00:00",
+        "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910146/competitions/401910146/odds",
+        "spread_review": {
+          "lean_side": "away",
+          "lean_line": 4.5,
+          "settlement": "loss"
+        },
+        "total_review": {
+          "lean": "over",
+          "settlement": "loss",
+          "market_total": 215.5
+        }
+      },
+      "sources": [
+        {
+          "label": "比赛结果与球员数据",
+          "title": "ESPN 比赛数据",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910146",
+          "captured_at": "2026-12-20T02:35:18.444707+00:00"
+        },
+        {
+          "label": "公开早盘参考",
+          "title": "Draft Kings current odds",
+          "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910146/competitions/401910146/odds",
+          "captured_at": "2026-12-19T18:25:06.119188+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "Atlanta Hawks provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/1/roster?season=2027",
+          "captured_at": "2026-12-19T18:17:54.315647+00:00"
+        },
+        {
+          "label": "赛前信息来源",
+          "title": "Orlando Magic provider roster snapshot",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/19/roster?season=2027",
+          "captured_at": "2026-12-19T18:17:54.546886+00:00"
+        },
+        {
+          "source_id": "coach-ce15f16e2f94a1e1a5",
+          "url": "https://bbs.hupu.com/644790935.html",
+          "title": "[流言板]斯威尼采访全文：球队全员拼抢防守，次节三分防守出现漏洞",
+          "published_at": "2026-12-20T05:46:27+00:00",
+          "captured_at": "2026-12-20T12:01:07.804015+00:00",
+          "classification": "source_attributed_coach_statement"
+        }
+      ],
+      "generated_at": "2026-12-20T12:02:08.585659+00:00"
+    }
   },
   "market": {
     "status": "available",
@@ -4433,10 +4528,10 @@
     }
   },
   "publication": {
-    "exported_at": "2026-12-19T18:28:21.232366+00:00",
+    "exported_at": "2026-12-20T12:02:12.134105+00:00",
     "source_prediction_version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
     "source_prediction_payload_sha256": "41c52e4f7d93d927340846f3c082cdc6225778d009e70c38f3df826c40af7820",
     "mode": "saved-read-only-projection"
   },
-  "public_sha256": "c378416a7df9a0fa2a2fe89be99db10037605bc170b56680618b99c6d329e599"
+  "public_sha256": "d4e7d10d9beb017dede0b6bcc83b5ba9bc3747c6df677b985b8329c8eebc9fbf"
 }

@@ -130,7 +130,7 @@
       "file": "games/espn_401910146.json",
       "tipoff": "2026-12-20T00:00:00+00:00",
       "version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
-      "public_sha256": "c378416a7df9a0fa2a2fe89be99db10037605bc170b56680618b99c6d329e599",
+      "public_sha256": "d4e7d10d9beb017dede0b6bcc83b5ba9bc3747c6df677b985b8329c8eebc9fbf",
       "home_record": {
         "game": {
           "away": {
@@ -140,7 +140,8 @@
             "id": 1610612753,
             "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
             "name": "Orlando Magic",
-            "name_zh": "魔术"
+            "name_zh": "魔术",
+            "score": 91
           },
           "game_type": "regular_season",
           "home": {
@@ -150,26 +151,35 @@
             "id": 1610612737,
             "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
             "name": "Atlanta Hawks",
-            "name_zh": "老鹰"
+            "name_zh": "老鹰",
+            "score": 99
           },
           "id": "espn:401910146",
           "registered_game": true,
           "schedule_revision": 1,
           "season": 2027,
-          "status": "scheduled",
+          "status": "final",
           "tipoff": "2026-12-20T00:00:00+00:00",
           "venue": "State Farm Arena",
-          "postgame": null,
+          "postgame": {
+            "status": "available",
+            "version_id": "910cef4d-1360-4050-9757-517781fb735f",
+            "base_prediction_version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
+            "score_text": "魔术 91 — 99 老鹰",
+            "summary": "老鹰赢在失误更少、助攻更多和替补得分，魔术的篮板优势没能变成分数；赛前看大分的理由被低效投篮推翻。",
+            "prediction_summary": "赛前看好老鹰 · 胜率57% · 预计赢3分；赛果老鹰赢8分",
+            "market_summary": "让分方向 魔术 +4.5 · 未命中；总分 大分 · 未命中"
+          },
           "homepage_visible": true,
           "public_summary": true
         },
         "prediction": {
-          "status": "current",
+          "status": "locked",
           "game_id": "espn:401910146",
           "version_id": "cf8ba181-8474-48b6-a96c-3752e88a72ff",
-          "locked_at": null,
+          "locked_at": "2026-12-20T00:00:01.479963+00:00",
           "schedule_revision": 1,
-          "state_revision": 2,
+          "state_revision": 4,
           "version": {
             "analysis_contract_version": "two-stage-forecast-v1",
             "base_input_hash": "484db0e7e64e1f70e5243f12fe90291f91b69f5ef087d6a7b09d8b4dabf71e78",
@@ -4565,5 +4575,5 @@
       }
     }
   ],
-  "published_at": "2026-12-20T12:01:34.733670+00:00"
+  "published_at": "2026-12-20T12:02:12.134105+00:00"
 }
