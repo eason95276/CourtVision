@@ -39,7 +39,8 @@ def public_verdicts(context):
 
 
 def validate_article(editorial,context):
-    issues=[];game=context['game'];market=context.get('public_market_reference_review')or{};quote=market.get('quote')or{}
+    from .decision_consistency import explicit_conflicts
+    issues=explicit_conflicts(editorial,context);game=context['game'];market=context.get('public_market_reference_review')or{};quote=market.get('quote')or{}
     body=editorial.get('article','');whole='\n'.join(str(editorial.get(k,''))for k in ('title','short_review','article'))
     if len(re.sub(r'\s+','',body))>900:issues.append({'code':'article_too_long','limit':900})
     if re.search(r'\bavailability\b|payload|\bQA\b|hash',whole,re.I):issues.append({'code':'internal_audit_language'})

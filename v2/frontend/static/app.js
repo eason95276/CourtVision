@@ -264,7 +264,10 @@ function statusLabel(game) {
     const tipoff = Date.parse(game.tipoff || "");
     return Number.isFinite(tipoff) && tipoff <= Date.now() ? "赛况待更新" : "未开始";
   }
-  if (["in", "in_progress", "live"].includes(game.status)) return "进行中";
+  if (["in", "in_progress", "live"].includes(game.status)) {
+    const age = Date.now() - Date.parse(state.data?.schedule_updated);
+    return state.data?.public_archive && (!Number.isFinite(age) || age > 45 * 60000) ? "赛况待更新" : "进行中";
+  }
   if (["post", "final", "completed", "finished"].includes(game.status)) return "已结束";
   if (["cancelled", "canceled"].includes(game.status)) return "已取消";
   if (["postponed", "suspended"].includes(game.status)) return "已改期";
@@ -848,8 +851,8 @@ function renderPregameStory(story = null, status = "idle") {
   if (dek && game) {
     title.textContent = story?.title ? analystCopy(story.title) : `${game.away.name_zh}对阵${game.home.name_zh}`;
     dek.textContent = story?.statement ? analystCopy(story.statement) : "本场尚无已发布的完整分析，先查看已确认的比赛资料。";
-    byId("cover-eyebrow").textContent = hasVisibleScore(game) ? "赛前焦点 · 回看当时的判断" : story ? "本场焦点" : "比赛资料";
-    const recap = state.data?.public_archive && game.postgame?.status === "available" && scoreNote(game);
+    byId("cover-eyebrow").textContent = hasVisibleScore(game) ? (story ? "赛前焦点 · 回看当时的判断" : "终场比分") : story ? "本场焦点" : "比赛资料";
+    const recap = state.data?.public_archive && game.postgame?.status === "available" && (scoreNote(game) || reviewedCopy(game));
     if (recap) {
       title.textContent = recap.headline;
       dek.textContent = recap.deck || game.postgame.summary || "";
@@ -2640,7 +2643,9 @@ function renderJudgment(payload) {
   refresh.disabled = locked;
   if (!locked) refresh.addEventListener("click", () => requestAiAnalysis(true));
   verdict.append(refresh);
+  const preEdit = state.data?.public_archive && reviewedCopy(state.activeGame);
   const shortReviewTitle =
+    (preEdit && preEdit.base === payload.version_id && preEdit.before) ||
     displayedStoryTitle(payload) ||
     judgment.core_question ||
     `${state.activeGame.away.name_zh}对${state.activeGame.home.name_zh}`;
@@ -2653,6 +2658,10 @@ function renderJudgment(payload) {
   container.replaceChildren(shortReview, verdict);
   const article = document.createElement("article");
   article.className = "analysis-block analysis-article";
+  if (preEdit && preEdit.base === payload.version_id) {
+    const type = preEdit.history ? "临场简报" : "赛前初稿";
+    shortReview.append(text("p", type+" · 标题经编辑整理，以下保留当时的判断。", "archive-timing"));
+  }
   const correction = state.data?.edition?.[state.activeGame.id]?.line?.pregame_correction;
   analystCopy(judgment.analysis_article || "")
     .split(/\n\s*\n/)
@@ -2690,8 +2699,10 @@ function renderJudgment(payload) {
   ).forEach((section) => {
     sourceBlock.append(text("p", labels[section] || "赛前结构化数据"));
   });
+  const seenURLs = new Set();
   (payload.sources || [])
-    .filter((source) => typeof source.url === "string" && /^https?:\/\//.test(source.url))
+    .filter((source) => typeof source.url === "string" && /^https?:\/\//.test(source.url) &&
+      !seenURLs.has(source.url) && seenURLs.add(source.url))
     .slice(0, 12)
     .forEach((source) => {
       const link = document.createElement("a");
@@ -2944,16 +2955,22 @@ function renderPostgameReader(postgame, game) {
   rail.append(marketBlock);
   const entry = state.data?.edition?.[game?.id]?.line;
   const note = entry && entry.version === postgame.version_id ? entry : null;
-  const railReview = note?.recap ? note.deck : postgame.settlement_summary || postgame.short_review || "";
+  const check = state.data?.public_archive && reviewedCopy(game);
+  const revision = check && check.post === postgame.version_id &&
+    check.base === postgame.base_prediction_version_id && useOriginal ? check : null;
+  const railReview = revision ? revision.deck : note?.recap ? note.deck : postgame.settlement_summary || postgame.short_review || "";
   rail.append(text("p", railReview, "postgame-short-review"));
 
   const article = document.createElement("article");
   article.className = "postgame-reader-article analysis-block";
   article.append(text("p", basicReview ? "基础复核 · 暂无完整分析文章" : "终场复盘", "postgame-article-kicker"));
-  article.append(text("h1", note?.headline || postgame.title || "这场比赛怎么打成这样"));
+  article.append(text("h1", revision?.headline || note?.headline || postgame.title || "这场比赛怎么打成这样"));
   if (basicReview) article.append(text("p", "这里只核对赛果和赛前判断；球员表现与胜负原因等待正式复盘。"));
   let articleText = String(postgame.article || "");
-  if (note?.recap) {
+  if (revision) {
+    articleText = revision.paragraphs.join("\n\n");
+    article.append(text("p", "编辑校订 · "+revision.correction, "line-edit"));
+  } else if (note?.recap) {
     articleText = note.recap.paragraphs.join("\n\n");
     article.append(text("p", "数据校订 · " + note.recap.correction, "line-edit"));
   } else if (note?.edit && articleText.includes(note.edit[0])) {
@@ -2969,7 +2986,10 @@ function renderPostgameReader(postgame, game) {
   const sources = document.createElement("details");
   sources.className = "postgame-reader-sources analysis-block";
   sources.append(text("summary", "来源与数据"));
+  const seenPostSources = new Set();
   (postgame.sources || []).forEach((source) => {
+    if (seenPostSources.has(source.url)) return;
+    seenPostSources.add(source.url);
     if (typeof source.url !== "string" || !/^https:\/\//.test(source.url)) return;
     const row = document.createElement("div");
     row.className = "postgame-source-row";

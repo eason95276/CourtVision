@@ -190,7 +190,10 @@
               ? entry.linescore : undefined;
             // A rescheduled tip invalidates the forecast, not a separately verified final score.
             if (prediction?.status === 'schedule_changed') return [entry.game_id, {line, rescheduled:true}];
-            return [entry.game_id, {outcome:entry.outcome,title:entry.review_title,line}];
+            const edit = entry.reading;
+            const reading = edit && edit.source === entry.public_sha256 &&
+              edit.base === prediction?.version_id && edit.post === g.postgame?.version_id ? edit : undefined;
+            return [entry.game_id, {outcome:entry.outcome,title:entry.review_title,line,reading}];
           })),
           published_dates:dates,
           schedule_window:{today,tomorrow,status:board?.complete && board.coverage_dates.includes(today) && board.coverage_dates.includes(tomorrow)?'ready':'stale',

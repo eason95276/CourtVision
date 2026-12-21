@@ -42,12 +42,46 @@ def comparison(record):
                 margin_error=abs(home-away-signed), total_error=abs(home+away-total))
 
 
+def verified_reading(record, checksum, note):
+    """Never overlay an editor's text on another game's or another run's record."""
+    g, v = record['game'], record['prediction']['version']
+    post = record['postgame']['postgame']
+    patch = note['reading']
+    if patch['source'] != checksum or patch['base'] != v['version_id']:
+        return None
+    if (post.get('base_prediction_version_id') != patch['base']
+            or post['version_id'] != note['version']
+            or g['postgame']['version_id'] != note['version']
+            or not patch['paragraphs'] or not all(isinstance(p, str) and p.strip()
+                                                  for p in patch['paragraphs'])):
+        raise ValueError('Unbound editorial revision')
+    if 'history' in patch:
+        trail = patch['history']
+        digest = hashlib.sha256(json.dumps(trail, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        early, final = trail
+        prediction = v['judgment']['final_prediction']
+        if (patch['proof'] != digest or patch['tip'] != g['tipoff']
+                or early['stage'] != 'EARLY_PREVIEW' or final['stage'] != v['stage']
+                or v['stage'] != 'FINAL_PREGAME' or final['version'] != v['version_id']
+                or final['at'] != v['published_at'] or final['cutoff'] != v['input_cutoff_at']
+                or early['version'] == final['version']
+                or not instant(early['cutoff']) <= instant(early['at']) < instant(final['cutoff'])
+                <= instant(final['at']) < instant(g['tipoff'])
+                or final['side'] != prediction['winner_side']
+                or final['margin'] != prediction['expected_margin']
+                or final['total'] != prediction['expected_total']
+                or final['prob'] != prediction['win_probability']):
+            raise ValueError('Invalid history or changed prediction')
+    return dict(patch, post=post['version_id'], reviewed=post['generated_at'])
+
+
 def prepare(directory, notes=None):
     root = Path(directory)
     index = json.loads((root/'index.json').read_text(encoding='utf-8'))
     seen = set()
     for row in index['games']:
         row.pop('linescore', None)
+        row.pop('reading', None)
         gid = row['game_id']
         path = (root/row['file']).resolve()
         if (gid in seen or path.parent != (root/'games').resolve()
@@ -95,9 +129,18 @@ def prepare(directory, notes=None):
                 raise ValueError(f'Mismatched overview {gid}')
         row['outcome'] = comparison(record)
         if post:
+            if 'base_prediction_version_id' in post and (
+                    not version or post['base_prediction_version_id'] != version['version_id']):
+                raise ValueError(f'Wrong pregame binding {gid}')
             row['review_title'] = post.get('title')
             note = (notes or {}).get(gid)
             if note and note.get('version') == post['version_id']:
+                if 'reading' in note:
+                    reading = verified_reading(record, checksum, note)
+                    if reading:
+                        row['reading'] = reading
+                        row['review_title'] = reading['headline']
+                    continue
                 periods = [note.get('away'), note.get('home')]
                 if (not all(isinstance(values, list) for values in periods)
                         or len(periods[0]) != len(periods[1]) or len(periods[0]) < 4

@@ -106,6 +106,14 @@ function drawSchedule() {
     bar.append(btn);
   });
   const games=groups[editionState.day];
+  document.getElementById("matchday-rewind")?.remove();
+  const featured=state.data.games.find(g=>reviewedCopy(g)?.history);
+  if (featured) {
+    const link=fixtureLink(featured,"rewind-teaser");
+    link.id="matchday-rewind";
+    link.append(text("b","比赛回放"),text("span","黄蜂赢 4.5 分？开赛前，判断变了"),text("small","初稿 → 临场 → 复盘"),text("strong","↗"));
+    bar.after(link);
+  }
   list.replaceChildren();
   if (!games.length) list.append(text("p",state.data.schedule_window.status === "ready" ?
     "这一天暂无比赛" : "赛程尚未同步，请稍后再试","court-quiet"));
@@ -122,9 +130,9 @@ function scheduleMatch(game) {
   clock.dateTime = game.archive_entry?.observed_tipoff || game.tipoff;
   const label = game.postgame?.status==="available" ? "赛后复盘" : stage ? stageName(game) : "";
   head.append(clock,text("span",scored?"终场":status,"match-status"));
-  if (["in","in_progress","live"].includes(game.status)) a.classList.add("playing");
+  if (status==="进行中") a.classList.add("playing");
   if (isFavorite(game)) a.classList.add("favorite-game");
-  if (label) head.append(text("span",label,"match-label"));
+  head.append(text("span",label || (scored ? "比分" : "赛程"),label ? "match-label" : "schedule-only"));
   const arrow=text("span","›","match-arrow");
   arrow.setAttribute("aria-hidden","true");
   head.append(arrow);
@@ -256,7 +264,9 @@ function renderArchive() {
       chart.append(strip);
       byId("court-metrics").append(chart);
     }
-    msg.textContent = "仅统计公开档案中开赛前已发布预测、且有终场比分的比赛。分差按主队得分减客队得分计算。";
+    const excluded=rows.length-eligible.length;
+    msg.textContent = "仅统计公开档案中开赛前已发布预测、且有终场比分的比赛。按比赛选取最后有效的赛前版本，初稿与临场不是同一组对照。分差按主队得分减客队得分计算。"+
+      (excluded ? " 本次筛选另有 "+excluded+" 场未计入，包括赛后收录的初稿或缺少可用预测的比赛。" : "");
     rows = eligible;
   } else msg.textContent = "共 "+rows.length+" 场 · 按北京时间倒序";
   const grid = byId("court-grid");
@@ -286,7 +296,7 @@ function renderArchive() {
       stageName(g)+" · 分差误差 "+outcome.margin_error+" 分 · 总分误差 "+outcome.total_error+" 分" :
       (g.postgame?.summary || savedStory(g)?.statement || "查看比赛详情");
     const note=scoreNote(g);
-    card.append(text("p",page==="results"?summary:note?.headline || summary));
+    card.append(text("p",page==="results"?summary:reviewedCopy(g)?.headline || note?.headline || summary));
     if (note) card.append(leadChart(g,note,true));
     else if(g.archive_entry) card.append(text("span","阅读初稿 ›","archive-read"));
     grid.append(card);
@@ -296,6 +306,7 @@ function renderArchive() {
 function renderScoreComparison(g) {
   renderRelated(g);
   const splits=byId("court-splits");
+  renderRewind(g,splits);
   const note=scoreNote(g);
   splits.hidden=!note;
   splits.replaceChildren();
@@ -308,7 +319,7 @@ function renderScoreComparison(g) {
     byId("ai-analysis").querySelector("small").textContent="赛后收录 · 未作临场更新";
   }
   const recapButton = byId("cover-recap");
-  recapButton.hidden = !showPost || !note;
+  recapButton.hidden = !showPost || !(note || reviewedCopy(g));
   recapButton.onclick = () => byId("postgame-entry").querySelector("button").click();
   if (!recapButton.hidden) byId("ai-analysis").querySelector("strong").textContent="回看赛前分析";
   panel.hidden = !result && !showPost;
@@ -359,4 +370,65 @@ function renderRelated(game) {
     columns.append(group);
   }
   section.append(heading,caption,columns);
+}
+
+function reviewedCopy(game) {
+  const record=state.data?.edition?.[game?.id]?.reading;
+  return record && record.post===game.postgame?.version_id &&
+    record.base===state.predictionStates.get(game.id)?.version_id ? record : null;
+}
+
+function renderRewind(game,anchor) {
+  document.getElementById("match-rewind")?.remove();
+  const revision=reviewedCopy(game);
+  const panel=text("section","","rewind");
+  panel.id="match-rewind";
+  if(!revision?.history) {
+    if(!state.currentAnalyses.has(game.id)) {
+      const featured=state.data.games.find(g=>reviewedCopy(g)?.history);
+      if(featured) {
+        const link=fixtureLink(featured,"rewind-teaser");
+        link.append(text("b","完整案例"),text("span","回看开拓者对黄蜂的两次赛前判断"),text("strong","↗"));
+        panel.append(link);
+        anchor.before(panel);
+      }
+    }
+    return;
+  }
+  const [first,last]=revision.history;
+  const stages=[first,last,{at:revision.reviewed,commit:revision.recapCommit}];
+  const controls=text("div","","rewind-steps");
+  const detail=text("div","","rewind-body");
+  detail.setAttribute("aria-live","polite");
+  const label=["赛前初稿","临场调整","终场复盘"];
+  panel.setAttribute("aria-label","这场球的判断是怎么变的");
+  panel.append(text("h2","为什么临场改看开拓者？"),controls,detail);
+  const times=stages.map((s,i)=>{
+    const b=text("button","");
+    b.type="button";
+    const margin=i===2?game.away.score-game.home.score:s.margin;
+    const team=i===2?game.away:game[s.side];
+    b.append(text("small",displayClock(s.at)+"  ·  "+label[i]),text("strong",team.name_zh+"赢 "+margin+" 分"),
+      text("span",i===2?"总分 "+(game.away.score+game.home.score)+" · 加时":"胜率 "+Math.round(s.prob*100)+"% · 总分 "+s.total));
+    b.onclick=()=>pick(i);
+    controls.append(b);
+    return b;
+  });
+  function pick(i) {
+    times.forEach((el,j)=>el.setAttribute("aria-pressed",String(i===j)));
+    const s=stages[i];
+    const line=[
+      "霍勒迪出战存疑。我更看好黄蜂靠轮换深度取胜。初稿也记了一条可能改变判断的消息，霍勒迪如果能正常出场，黄蜂的优势就会缩小。",
+      "临场稿按霍勒迪回归的情形重估后场防守和持球，黄蜂又是背靠背。胜负判断从黄蜂换到开拓者，预计总分从 222 降到 216。首发和出场负荷仍是预计。",
+      "常规时间 106 平，加时开拓者打了个 13 比 2。临场选对了胜方，但比赛没有按预想在下半场拉开。总分算上加时才超过临场参考线。"
+    ][i];
+    const stamp=i===2?"记录时间为复盘生成时间":"资料截止 "+displayClock(s.cutoff)+" · 开赛 "+displayClock(game.tipoff);
+    detail.replaceChildren(text("p",line),text("small",stamp+" · 北京时间"));
+    if(/^[0-9a-f]{40}$/.test(s.commit)){
+      const link=text("a","核对存档 ↗");
+      link.href="https://github.com/eason95276/CourtVision/blob/"+s.commit+"/public_data/games/"+game.id.replace(":","_")+".json";
+      link.target="_blank";link.rel="noopener noreferrer";detail.append(link);
+    }
+  }
+  anchor.before(panel);pick(1);
 }

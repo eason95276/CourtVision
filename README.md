@@ -1,10 +1,20 @@
 # CourtVision · 第25秒
 
-[网站](https://nba.weitao.si/) · [架构](docs/ARCHITECTURE.md) · [评测记录](evaluation/reports/FINAL_AI_HANDOFF.md) · [发布说明](docs/PUBLIC_DEPLOYMENT.md)
+[看比赛](https://nba.weitao.si/) · [看一次真实改判](https://nba.weitao.si/#game/espn%3A401910145) · [代码与复现](docs/ENGINEERING.md) · [架构](docs/ARCHITECTURE.md) · [评测](evaluation/reports/FINAL_AI_HANDOFF.md)
 
-第25秒是一个 NBA 比赛分析项目。它把球队和球员历史数据、赛前情报、独立预测与市场参考整理成比赛分析，比赛结束后再对照赛前判断复盘。页面先呈现本场值得关注的问题，再给出胜率、分差、总分和依据。
+我想让一个篮球分析 Agent 既能读懂历史数据，又能随阵容变化修正判断。比赛结束后，还得说清自己当时看到了什么、哪条推理没成立。第25秒把数据处理、模型实验、Agent 编排和网页交付放进同一条工作流。
 
-报告在本地生成，公开网站读取已发布的结果。浏览页面不会调用模型。
+**12 月 20 日，开拓者客战黄蜂。** 北京时间 02:25，初稿看好黄蜂赢 4.5 分。06:42，临场稿改看开拓者赢 2.5 分。常规时间打平，开拓者加时赢了 11 分。两版判断的输入时点和证据可以[逐项核对](docs/ENGINEERING.md#一次改判)。
+
+| 想核对什么 | 实现与证据 |
+|---|---|
+| 什么时候查资料，什么时候停 | [LangGraph 八个节点和条件边](v2/pregame_system/agent.py#L196-L204) · [补查规则](v2/pregame_system/agent.py#L385) |
+| 复杂模型是否值得换 | [15,472 场历史数据、85 项特征的离线对比](experiments/predictive_benchmark/RESULTS.md) · [代码与实验设置](experiments/predictive_benchmark/README.md) |
+| 怎么避免赛后解释改变赛前结论 | [版本绑定](scripts/edition.py) · [标题与结算核对](v2/postgame_system/decision_consistency.py) · [回归用例](v2/postgame_system/test_decision_consistency.py) |
+| 模型答了，为什么交不出文章 | [错误归因](evaluation/finalization/RCA_STORIES.md) · [0.56 误拒修复](evaluation/candidate_v4/contracts_v4.py) |
+| 怎么在本地复现 | [构建和测试](#本地运行) · [只读导出](docs/PUBLIC_DATA_CONTRACT.md) · [GitHub Actions](.github/workflows/pages.yml) |
+
+分析任务在本机执行，官网只读取已发布版本。可在公开仓库复现展示页、静态校验与部分实验，私有数据、模型凭据和个人调度服务不随仓库分发。
 
 <!-- daily-picks:start -->
 ## 明日预测名单 · 2026-12-22

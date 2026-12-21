@@ -890,6 +890,11 @@ def generate_postgame_editorial(
                 title=normalize_poem_title(TitleRevision.model_validate(value).rendered_title());title_policy['revision_calls']=1
             if title is None:raise ValueError('postgame_poem_title_invalid')
             editorial['title']=title
+        if title_policy["revision_calls"]:
+            # The last title repair happens after the ordinary fact checks.
+            remaining = validate_article(editorial, context)
+            if remaining:
+                raise ValueError('postgame_article_contract:'+json.dumps(remaining,ensure_ascii=False))
         title_policy['status']='passed'if require_poem_title else'legacy_fixture'
         artifact = {
             "schema_version": SCHEMA_VERSION,

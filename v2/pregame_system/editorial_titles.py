@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import os
 import unicodedata
 
 from pydantic import BaseModel, ConfigDict, Field,model_validator
@@ -34,5 +35,13 @@ def normalize_poem_title(value: str) -> str | None:
     """Normalize separators only. Never truncate, pad, rename, or invent words."""
     if not isinstance(value, str):
         return None
+    # Existing replay protocols keep their couplet requirement. The desktop
+    # matchday writer may instead provide an intact, one-line news headline.
+    if os.environ.get("COURTVISION_AUTONOMOUS") == "1":
+        headline = unicodedata.normalize("NFC", value).strip()
+        if (5 <= len(headline) <= 38 and re.search(HAN, headline)
+                and all(ch.isprintable() for ch in headline)
+                and not re.search(r"[<>{}\[\]]|https?://", headline, re.I)):
+            return headline
     match = COUPLET.fullmatch(unicodedata.normalize("NFC", value).strip())
     return "\n".join(match.groups()) if match else None

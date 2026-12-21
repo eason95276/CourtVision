@@ -170,3 +170,32 @@
 .court-site .is-fallback .logo-fallback {opacity:1}
 @media(max-width:600px){
 }
+
+/* Three timestamps from the same fixture. Kept separate from today's schedule. */
+.court-site .schedule-only {color:var(--muted);font-size:12px;margin-left:auto}
+.court-site .rewind-teaser {display:flex;align-items:center;gap:14px;margin:8px 0 15px;padding:12px 16px;color:var(--ice);background:var(--paper);border-left:3px solid var(--ball);text-decoration:none}
+.court-site .rewind-teaser b {font-size:12px;color:var(--ball);white-space:nowrap}
+.court-site .rewind-teaser span {font-size:15px;font-weight:650;flex:1}
+.court-site .rewind-teaser small,.rewind small {color:var(--muted)}
+.court-site .rewind-teaser:hover span,.rewind a {color:var(--blue)}
+.rewind {margin:20px 0 28px;min-width:0}
+.rewind h2 {font-size:22px;letter-spacing:0;margin:0 0 14px}
+.rewind-steps {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.rewind-steps button {color:var(--ice);font:inherit;text-align:left;border:0;border-top:3px solid var(--edge);cursor:pointer;background:var(--paper);display:grid;gap:6px;padding:16px}
+.rewind-steps button[aria-pressed=true] {border-color:var(--ball);background:#292821}
+.rewind-steps button[aria-pressed=true] strong {color:var(--ball)}
+.rewind-steps button strong {font-size:20px}
+.rewind-steps span,.rewind-body small,.rewind-body a {font-size:13px}
+.rewind-body {padding:14px 16px 17px;border-bottom:1px solid var(--edge)}
+.rewind-body p {font-size:16px;max-width:56em;line-height:1.74;margin:0 0 8px}
+.rewind-body a {display:inline-block;margin-left:14px}
+@media(max-width:660px) {
+ .court-site .rewind-teaser {padding:10px;gap:9px}
+ .court-site .rewind-teaser small {display:none}
+ .court-site .rewind-teaser span {font-size:13px}
+ .rewind-steps button {padding:10px 7px;font-size:12px;gap:5px}
+ .rewind-steps button strong {font-size:14px}
+ .rewind-steps span,.rewind-steps small {font-size:11px}
+ .rewind-body {padding:12px 0}
+ .rewind-body a {margin-left:6px}
+}
