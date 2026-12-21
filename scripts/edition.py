@@ -108,7 +108,19 @@ def prepare(directory, notes=None):
                     original, revised = note['edit']
                     if not original or not revised or post['article'].count(original) != 1:
                         raise ValueError(f'Unmatched score correction {gid}')
-                row['linescore'] = {k: note[k] for k in ('away','home','headline','deck','edit','version') if k in note}
+                row['linescore'] = {k: note[k] for k in ('away','home','headline','deck','edit','version','edit_basis') if k in note}
+                correction = note.get('pregame_correction')
+                if correction and version and correction['version'] == version['version_id']:
+                    display = record['prediction']['display_projection']
+                    pick = display['market_interpretation']['spread']['ats_lean_reference']
+                    side = correction['side']
+                    if (display['version_id'] != version['version_id'] or side not in ('away', 'home')
+                            or pick['side'] != side or pick['team_id'] != game[side]['id']
+                            or pick['line'] != correction['line']
+                            or version['public_market_reference'][side+'_spread'] != correction['line']
+                            or version['judgment']['analysis_article'].count(correction['quote']) != 1):
+                        raise ValueError(f'Unmatched pregame correction {gid}')
+                    row['linescore']['pregame_correction'] = correction
                 recap = note.get('recap')
                 if recap and recap['source'] == checksum:
                     paragraphs = recap.get('paragraphs')

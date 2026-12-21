@@ -979,11 +979,13 @@ function appendMarketJudgment(game) {
   if (spread?.status === "available" && ["home", "away"].includes(spread.ats_lean) &&
       Number.isFinite(spread.ats_lean_reference?.line)) {
     block.append(contextStat("第25秒让分判断",
-      game[spread.ats_lean].name_zh + " " + signedNumber(spread.ats_lean_reference.line)));
+      teamLine(game[spread.ats_lean].name_zh, spread.ats_lean_reference.line)));
   }
   const total = interpretation.total;
   if (total?.status === "available" && ["over", "under", "aligned"].includes(total.total_lean)) {
-    block.append(contextStat("第25秒大小分判断", {over:"大分", under:"小分", aligned:"与市场一致"}[total.total_lean]));
+    const direction = {over:"大分", under:"小分", aligned:"压线 · 未选方向"}[total.total_lean];
+    const line = Number.isFinite(total.market_total) ? " " + postgameNumber(total.market_total) : "";
+    block.append(contextStat("第25秒大小分判断", direction + line));
   }
   if (block.childElementCount) {
     host.hidden = false;
@@ -2651,11 +2653,19 @@ function renderJudgment(payload) {
   container.replaceChildren(shortReview, verdict);
   const article = document.createElement("article");
   article.className = "analysis-block analysis-article";
+  const correction = state.data?.edition?.[state.activeGame.id]?.line?.pregame_correction;
   analystCopy(judgment.analysis_article || "")
     .split(/\n\s*\n/)
     .map((item) => item.trim())
     .filter(Boolean)
-    .forEach((paragraph) => article.append(text("p", paragraph)));
+    .forEach((paragraph) => {
+      article.append(text("p", paragraph));
+      if (correction && correction.version === payload.version_id && paragraph.includes(correction.quote)) {
+        const team = state.activeGame[correction.side].name_zh;
+        article.append(text("p", "赛前勘误 · 原文让分符号写反，同版记录为" +
+          teamLine(team, correction.line) + "。上方保留原文。", "line-edit"));
+      }
+    });
   container.append(article);
   const labels = {
     roster_context: "官方名单与赛季窗口",
@@ -2819,6 +2829,12 @@ function signedNumber(value) {
   return (numeric > 0 ? "+" : "") + number(numeric);
 }
 
+function teamLine(name, line) {
+  if (!Number.isFinite(line)) return name;
+  if (line === 0) return name + " 0（平手）";
+  return name + " " + signedNumber(line) + (line > 0 ? "（受让）" : "（让分）");
+}
+
 function postgameNumber(value) {
   const formatted = number(value);
   return formatted.endsWith(".0") ? formatted.slice(0, -2) : formatted;
@@ -2845,13 +2861,34 @@ function renderPostgameReader(postgame, game) {
   const prediction = postgame.prediction || {};
   const forecastBlock = document.createElement("section");
   forecastBlock.className = "postgame-rail-block";
-  forecastBlock.append(text("p", "赛前判断", "postgame-rail-label"));
+  const selectedForecast = state.predictionStates.get(game.id);
+  const frozen = selectedForecast?.version;
+  const linked = frozen?.game_id === game.id && frozen.version_id === selectedForecast.version_id &&
+    postgame.game_id === game.id && postgame.version_id === game.postgame?.version_id &&
+    Date.parse(frozen.published_at) < Date.parse(game.tipoff);
+  const recapOnly = state.data?.public_archive && !linked;
+  const original = linked ? frozen.judgment?.final_prediction : null;
+  const useOriginal = state.data?.public_archive && original &&
+    game[original.winner_side]?.name_zh === prediction.winner_name &&
+    original.expected_margin === prediction.expected_winner_margin &&
+    original.expected_total === prediction.expected_total &&
+    Number.isFinite(original.win_probability) && original.win_probability >= 0 && original.win_probability <= 1;
+  const chance = useOriginal ? original.win_probability : prediction.winner_probability;
+  forecastBlock.append(text("p", recapOnly ? "复盘留存的预测" : "赛前判断", "postgame-rail-label"));
+  if (recapOnly) {
+    forecastBlock.append(text("p", "缺少可核对的赛前版本，以下为复盘记录。", "archive-gap"));
+  }
   forecastBlock.append(text(
     "strong",
     (prediction.winner_name || "赛前方向") + "胜" +
-      (prediction.winner_probability != null ? " · 胜率 " + percent(prediction.winner_probability) : ""),
+      (chance != null ? " · 胜率 " + percent(chance) : ""),
     "postgame-rail-winner",
   ));
+  if (useOriginal && Number.isFinite(prediction.winner_probability) &&
+      percent(chance) !== percent(prediction.winner_probability)) {
+    forecastBlock.append(text("p", "胜率按赛前原稿显示。旧复盘记为 " +
+      percent(prediction.winner_probability) + "，与原稿不符。", "archive-discrepancy"));
+  }
   if (prediction.expected_winner_margin != null && prediction.actual_winner_margin != null) {
     forecastBlock.append(text(
       "p",
@@ -2872,7 +2909,7 @@ function renderPostgameReader(postgame, game) {
   const market = postgame.market_reference || {};
   const marketBlock = document.createElement("section");
   marketBlock.className = "postgame-rail-block postgame-market-block";
-  marketBlock.append(text("p", "公开早盘参考", "postgame-rail-label"));
+  marketBlock.append(text("p", recapOnly ? "复盘留存的参考线" : "赛前参考线", "postgame-rail-label"));
   if (market.status === "available") {
     const homeName = market.home_team_name || game.home.name_zh;
     const awayName = market.away_team_name || game.away.name_zh;
@@ -2884,10 +2921,9 @@ function renderPostgameReader(postgame, game) {
     if (spread) {
       const sideName = spread.lean_side === "home" ? homeName
         : spread.lean_side === "away" ? awayName : "接近盘口";
-      const sideLine = spread.lean_line == null ? "" : " " + signedNumber(spread.lean_line);
       marketBlock.append(text(
         "p",
-        "让分方向 " + sideName + sideLine + " · " + settlementLabel(spread.settlement),
+        "让分方向 " + teamLine(sideName, spread.lean_line) + " · " + settlementLabel(spread.settlement),
         "postgame-settlement",
       ));
     }
@@ -2897,7 +2933,8 @@ function renderPostgameReader(postgame, game) {
       marketBlock.append(text(
         "p",
         totalDirection === "未给方向" ? "大小分未给方向 · 不计命中率"
-          : "总分方向 " + totalDirection + " · " + settlementLabel(market.total_review.settlement),
+          : "总分方向 " + totalDirection + (Number.isFinite(market.total_review.market_total)
+            ? " " + postgameNumber(market.total_review.market_total) : "") + " · " + settlementLabel(market.total_review.settlement),
         "postgame-settlement",
       ));
     }
@@ -2921,7 +2958,7 @@ function renderPostgameReader(postgame, game) {
     article.append(text("p", "数据校订 · " + note.recap.correction, "line-edit"));
   } else if (note?.edit && articleText.includes(note.edit[0])) {
     articleText = articleText.replace(note.edit[0], () => note.edit[1]);
-    article.append(text("p", "比分校订 · 原文“" + note.edit[0] + "”已按分节得分更正为“" + note.edit[1] + "”。", "line-edit"));
+    article.append(text("p", "数据校订 · 原文“" + note.edit[0] + "”已按" + (note.edit_basis || "分节得分") + "更正为“" + note.edit[1] + "”。", "line-edit"));
   }
   articleText
     .split(/\n\s*\n/)

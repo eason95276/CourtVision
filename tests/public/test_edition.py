@@ -107,3 +107,31 @@ class EditionTest(unittest.TestCase):
                          ['0投4中','13 投 20 中','1罚2中'])
         for line in ['三分4投0中','20投13中，11罚11中','场均3.5投6中','上场20分钟抢下8个篮板','0罚0中']:
             self.assertFalse(impossible_shots(line))
+
+    def test_johnson_source_preserved_and_display_fixed(self):
+        row = next(r for r in prepare(self.root / "public_data", self.notes)["games"]
+                   if r["game_id"] == "espn:401909843")
+        raw = json.loads((self.root / "public_data" / row["file"]).read_bytes())["postgame"]["postgame"]["article"]
+        original, replacement = row["linescore"]["edit"]
+        self.assertEqual(impossible_shots(raw)[0]["quote"],"9投16中")
+        self.assertIn("16投9中", replacement)
+        self.assertFalse(impossible_shots(raw.replace(original, replacement)))
+        self.assertEqual(row["linescore"]["edit_basis"],"球员技术统计")
+
+    def test_pregame_note_requires_the_same_version_reference_and_text(self):
+        gid = 'espn:401909838'
+        def active():
+            game = next(r for r in prepare(self.root / 'public_data', self.notes)['games']
+                        if r['game_id'] == gid)
+            return game['linescore'].get('pregame_correction')
+
+        original = self.notes[gid]['pregame_correction'].copy()
+        self.assertEqual(active(), original)
+        self.notes[gid]['pregame_correction'] = dict(original, version='obsolete')
+        self.assertIsNone(active())
+        for bad_field in ({'line': -original['line']}, {'side': 'home'},
+                          {'quote': 'missing from this article'}):
+            with self.subTest(bad_field=bad_field):
+                self.notes[gid]['pregame_correction'] = {**original, **bad_field}
+                with self.assertRaisesRegex(ValueError, 'Unmatched pregame correction'):
+                    active()
